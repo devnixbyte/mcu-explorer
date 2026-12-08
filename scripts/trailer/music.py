@@ -9,8 +9,9 @@ and its cues: a hit on the title, risers into the closing, a whoosh on each scen
 interface click wherever the footage shows a real click, tap or keystroke.
 
 Arrangement: D minor at 100 bpm. Warm detuned pads and a sub bass throughout; a plucked arpeggio
-enters with the map; a soft pulse from the timeline on; light ticks under the database and Watch
-Guide; everything resolves to a held D minor chord on the end card.
+enters with the map; a soft pulse from the first page scene on (the project page, or the timeline in
+the short cuts); light ticks under the database and Watch Guide. A bell melody carries the second
+half; everything resolves to a held D minor chord on the end card.
 """
 import json
 import sys
@@ -108,6 +109,14 @@ def pluck(freq, dur=0.9, decay=0.2):
     t = np.arange(n) / SR
     v = np.sin(2 * np.pi * freq * t) + 0.35 * np.sin(4 * np.pi * freq * t) + 0.12 * np.sin(6 * np.pi * freq * t)
     return v * np.exp(-t / decay) * np.minimum(1, t / 0.004)
+
+
+def bell(freq, dur=1.6):
+    """Soft bell: a sine with an inharmonic partial, slow decay."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    v = np.sin(2 * np.pi * freq * t) + 0.28 * np.sin(2 * np.pi * freq * 2.76 * t) * np.exp(-t / 0.25) + 0.12 * np.sin(4 * np.pi * freq * t)
+    return v * np.exp(-t / 0.55) * np.minimum(1, t / 0.006)
 
 
 def kick(gain=1.0):
@@ -239,9 +248,10 @@ def render(spec):
         tt = np.arange(int(length * SR)) / SR
         b_sig = (np.sin(2 * np.pi * note(root) * tt) + 0.25 * np.sin(4 * np.pi * note(root) * tt)) * env_adsr(len(tt), 0.5, 1.4)
         add(bass, a, np.stack([b_sig, b_sig]))
-    pad_gain = level(sec, dur, {"intro": 0.85, "map": 1, "timeline": 1, "data": 1, "watch": 1, "outro": 1.1})
+    full = {k: 1 for k in ("map", "project", "timeline", "data", "earths", "legacy", "tools", "watch")}
+    pad_gain = level(sec, dur, {**full, "intro": 0.85, "loader": 0.9, "mobile": 1.05, "outro": 1.1})
     pad_gain[: int(1.0 * SR)] *= np.linspace(0.2, 1, int(1.0 * SR))
-    music += pads * 0.5 * pad_gain + bass * 0.2 * level(sec, dur, {"intro": 0.5, "map": 0.9, "timeline": 1, "data": 1, "watch": 1, "outro": 1.2})
+    music += pads * 0.5 * pad_gain + bass * 0.2 * level(sec, dur, {**full, "intro": 0.5, "loader": 0.7, "map": 0.9, "mobile": 1, "outro": 1.2})
 
     # Arpeggio on eighths from the current chord, with a ping-pong delay.
     arp = np.zeros((2, n))
@@ -258,7 +268,11 @@ def render(spec):
         add(arp, t + BEAT * 1.5, pan(s * 0.14, -0.8))
         t += BEAT / 2
         k += 1
-    arp_gain = level(sec, dur, {"map": 0.55, "timeline": 0.75, "data": 0.9, "watch": 1.0, "outro": 0.5})
+    arp_gain = level(
+        sec,
+        dur,
+        {"map": 0.55, "project": 0.65, "timeline": 0.75, "data": 0.9, "earths": 0.9, "legacy": 0.85, "tools": 0.95, "watch": 1.0, "mobile": 1.0, "outro": 0.5},
+    )
     o0 = int(outro * SR)
     fade_len = int(min(3.5, (dur - outro) * 0.6) * SR)
     arp_gain[o0 : o0 + fade_len] *= np.linspace(1, 0, fade_len)
@@ -267,7 +281,7 @@ def render(spec):
 
     # Pulse and ticks.
     perc = np.zeros((2, n))
-    t = sec["timeline"][0]
+    t = sec.get("project", sec["timeline"])[0]
     beat = 0
     while t < outro - BEAT:
         if beat % 2 == 0:
@@ -283,8 +297,24 @@ def render(spec):
         add(hats, t, pan(tick() * g, 0.35 if s % 2 else -0.2))
         t += BEAT / 4
         s += 1
-    music += perc * 0.32 * level(sec, dur, {"timeline": 0.6, "data": 0.85, "watch": 1.0})
-    music += hats * 0.035 * level(sec, dur, {"data": 0.7, "watch": 1.0})
+    music += perc * 0.32 * level(sec, dur, {"project": 0.45, "timeline": 0.6, "data": 0.85, "earths": 0.9, "legacy": 0.8, "tools": 0.9, "watch": 1.0, "mobile": 1.05})
+    music += hats * 0.035 * level(sec, dur, {"data": 0.7, "earths": 0.8, "legacy": 0.6, "tools": 0.8, "watch": 1.0, "mobile": 1.1})
+
+    # Bell melody over the second half (edits with a Legacy & Lineage section).
+    if "legacy" in sec:
+        lead = np.zeros((2, n))
+        shape = [(0, -1), (1.5, -2), (3, -1), (4.5, -3), (6, -2)]  # (beat in the 2-bar phrase, chord tone from the top)
+        t = np.floor(sec["legacy"][0] / bar2) * bar2  # on the chord grid
+        while t < outro - BEAT:
+            tones = next((c[2] for c in chords if c[0] <= t < c[1]), chords[-1][2])
+            top = sorted(tones[1:])
+            for at, idx in shape:
+                when = t + at * BEAT
+                if when < outro - 0.3:
+                    add(lead, when, pan(bell(note(top[idx] + 12)) * (1.0 if at == 0 else 0.7), 0.15 if at % 3 else -0.15))
+                    add(lead, when + BEAT * 0.75, pan(bell(note(top[idx] + 12)) * 0.22, 0.7))
+            t += BEAT * 8
+        music += lead * 0.05 * level(sec, dur, {"legacy": 0.8, "tools": 0.9, "watch": 0.7, "mobile": 1.0})
 
     # Cues.
     for c in spec["cues"]:

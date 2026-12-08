@@ -272,9 +272,9 @@ function frameAt(meta, t) {
 /** Interface sounds and edit points for the soundtrack, from the footage marks actually shown. */
 function cues(spec) {
   const out = [...(spec.cues ?? [])];
-  for (const L of spec.layers) {
+  for (const L of layers) {
     if (L.type !== "clip") continue;
-    const meta = clipMeta[L.clip];
+    const meta = L.meta;
     const rate = L.rate ?? 1;
     for (const m of meta.marks) {
       const at = L.t0 + (m.t - L.src) / rate;
@@ -286,6 +286,15 @@ function cues(spec) {
     }
   }
   return out.sort((a, b) => a.t - b.t);
+}
+
+/** A clip's start: seconds into the footage, or "mark:<label>:<offset>" relative to a recorded mark. */
+function resolveSrc(L, meta) {
+  if (typeof L.src !== "string") return L.src ?? 0;
+  const [, label, offset = "0"] = L.src.split(":");
+  const m = meta.marks.find((x) => x.label === label);
+  if (!m) throw new Error(`no mark "${label}" in clip ${L.clip}`);
+  return Math.max(0, m.t + Number(offset));
 }
 
 window.setup = async (spec) => {
@@ -314,7 +323,7 @@ window.setup = async (spec) => {
         top: (L.top ?? (H - fh) / 2) + "px",
       });
       stage.append(wrap);
-      layers.push({ ...L, el: wrap, img, meta, src: L.src ?? 0, current: null });
+      layers.push({ ...L, el: wrap, img, meta, src: resolveSrc(L, meta), current: null });
     } else if (L.type === "text") {
       const el = document.createElement("div");
       el.className = "text " + (L.cls ?? "");
@@ -393,7 +402,7 @@ window.renderFrame = async (t) => {
 // ---------------------------------------------------------------------------------------------
 // The edits. Times are seconds in the output; `src` is the time in the recorded clip.
 
-const SITE = "mcu-universe-explorer.vercel.app";
+const SITE = "mcu-explorer-devnix.vercel.app";
 const REPO = "github.com/devnixbyte/mcu-explorer";
 
 /** A caption block: eyebrow, headline (with an <em> accent), optional detail. */
@@ -436,276 +445,444 @@ const endCard = (t0, t1, vertical = false) => [
     t1,
     cls: "endcard" + (vertical ? " v" : ""),
     html: `<div class="logo"><span class="badge">MCU</span><span>EXPLORER</span></div>
-      <div class="name" data-delay="0.15">Marvel <em>Universe</em> Explorer</div>
-      <div class="desc" data-delay="0.3">An interactive map of every Marvel film and series</div>
+      <div class="name" data-delay="0.15">The Marvel multiverse, <em>mapped</em></div>
+      <div class="desc" data-delay="0.3">Films, series, characters and family trees, every link sourced</div>
       <div class="links" data-delay="0.55"><div><span class="k">Explore</span>${SITE}</div><div><span class="k">Source</span>${REPO}</div></div>
-      <div class="fine" data-delay="0.8">Unofficial fan project · Not affiliated with Marvel Studios or Disney</div>`,
+      <div class="by" data-delay="0.75">Made by <b>devnix</b></div>
+      <div class="fine" data-delay="0.9">Unofficial fan project · Not affiliated with Marvel Studios or Disney</div>`,
     opts: { inDur: 0.9, outDur: 0.01 },
   },
 ];
 
+const statement = (t0, t1, html, extra = {}) => ({
+  type: "text",
+  anim: "title",
+  t0,
+  t1,
+  cls: "closing " + (extra.cls ?? ""),
+  html,
+  opts: { inDur: 1.1, outDur: 0.6, ...(extra.opts ?? {}) },
+});
+
+// The phone triptych: three phones side by side, the outer two turned slightly inward.
+const TRIO = { w: 430, top: 236, gap: 500 };
+const trio = (clip, src, t0, t1, i, rate = 1) => {
+  const x = (i - 1) * TRIO.gap;
+  const ry = (1 - i) * 10;
+  const d = i * 0.16;
+  return {
+    type: "clip",
+    clip,
+    src,
+    rate,
+    t0: t0 + d,
+    t1,
+    w: TRIO.w,
+    top: TRIO.top,
+    glow: "#e54855",
+    kf: [
+      [0, { radius: 34, glow: 1, x }],
+      [t0 + d, { o: 0, s: 0.86, y: 60, ry: ry * 1.8, blur: 8 }],
+      [t0 + d + 0.5, { o: 1, blur: 0 }],
+      [t0 + d + 0.9, { s: 1, y: 0, ry }],
+      [t1 - 0.7, { o: 1, s: 1.02, y: -6, blur: 0 }],
+      [t1, { o: 0, s: 0.94, blur: 6 }],
+    ],
+  };
+};
+
 const TRAILER = {
   W: 1920,
   H: 1080,
-  duration: 60,
+  duration: 120,
   fade: [
     [0, { o: 1 }],
-    [0.5, { o: 0 }],
-    [59.2, { o: 0 }],
-    [60, { o: 1 }],
+    [0.6, { o: 0 }],
+    [119.1, { o: 0 }],
+    [120, { o: 1 }],
   ],
   cues: [
-    { type: "rise", t: 0.2, until: 1.2 },
-    { type: "hit", t: 1.2 },
-    { type: "whoosh", t: 5.4 },
-    { type: "whoosh", t: 17.2 },
-    { type: "whoosh", t: 26.4 },
-    { type: "whoosh", t: 36.6 },
-    { type: "rise", t: 45.2, until: 47.0 },
-    { type: "hit", t: 47.0 },
-    { type: "hit", t: 48.25, soft: true },
-    { type: "hit", t: 53.4, soft: true },
+    { type: "hit", t: 0.7, soft: true },
+    { type: "rise", t: 5.4, until: 7.2 },
+    { type: "hit", t: 7.2 },
+    { type: "whoosh", t: 12.2 },
+    { type: "whoosh", t: 17.4 },
+    { type: "whoosh", t: 33.6 },
+    { type: "whoosh", t: 42.0 },
+    { type: "whoosh", t: 50.4 },
+    { type: "whoosh", t: 58.8 },
+    { type: "whoosh", t: 64.8 },
+    { type: "whoosh", t: 84.0 },
+    { type: "whoosh", t: 92.4 },
+    { type: "whoosh", t: 101.6 },
+    { type: "rise", t: 106.2, until: 108.0 },
+    { type: "hit", t: 108.0 },
+    { type: "hit", t: 109.4, soft: true },
+    { type: "hit", t: 113.8, soft: true },
   ],
   sections: {
-    intro: [0, 6],
-    map: [6, 17.6],
-    timeline: [17.6, 26.8],
-    data: [26.8, 37],
-    watch: [37, 47],
-    outro: [47, 60],
+    intro: [0, 12],
+    loader: [12, 17.4],
+    map: [17.4, 33.6],
+    project: [33.6, 42],
+    timeline: [42, 50.4],
+    data: [50.4, 58.8],
+    earths: [58.8, 64.8],
+    legacy: [64.8, 84],
+    tools: [84, 92.4],
+    watch: [92.4, 101.6],
+    mobile: [101.6, 108],
+    outro: [108, 120],
   },
   layers: [
     {
       type: "bg",
       kf: [
-        [0, { o: 0, z: 1, core: 0.6 }],
-        [1.4, { o: 1, core: 1 }],
-        [4.8, { z: 1.18 }],
-        [6.4, { z: 3.2, o: 0 }],
-        [17.0, { o: 0, z: 1.3 }],
-        [17.8, { o: 0.75, z: 1.15 }],
-        [19.0, { o: 0.75 }],
-        [26.2, { o: 0.75 }],
-        [26.8, { o: 0.7 }],
-        [36.4, { o: 0.7 }],
-        [47.4, { o: 0.7, z: 1 }],
-        [53.0, { o: 0.7, core: 1 }],
-        [55.0, { o: 1, z: 1.12, core: 0.3 }],
+        [0, { o: 0, z: 1, core: 0.5 }],
+        [1.6, { o: 1, core: 0.8 }],
+        [7.0, { z: 1.08, core: 0.8 }],
+        [7.4, { core: 1.25 }],
+        [9.0, { core: 1 }],
+        [11.4, { z: 1.22, o: 1 }],
+        [12.8, { z: 3.4, o: 0 }],
+        [33.2, { o: 0, z: 1.3 }],
+        [33.8, { o: 0.7, z: 1.15 }],
+        [70.0, { o: 0.7, z: 1.25 }],
+        [101.2, { o: 0.7, z: 1.1 }],
+        [102.2, { o: 0.95, z: 1.0 }],
+        [107.6, { o: 0.95, z: 1.06 }],
+        [108.4, { o: 0.7 }],
+        [113.0, { o: 0.7, z: 1, core: 1 }],
+        [115.0, { o: 1, z: 1.12, core: 0.3 }],
       ],
     },
 
-    // 1 · Introduction
+    // 1 · Cold open
+    statement(0.8, 4.0, `<span>ONE </span><span class="acc">MULTIVERSE.</span>`, { cls: "mid" }),
+    statement(3.9, 7.0, `<span>COUNTLESS </span><span class="acc">STORIES.</span>`, { cls: "mid" }),
     {
       type: "text",
       anim: "title",
-      t0: 1.1,
-      t1: 5.5,
+      t0: 7.15,
+      t1: 12.2,
       cls: "hero",
-      html: `<span>MARVEL </span><span class="acc">UNIVERSE</span><span> EXPLORER</span>`,
+      html: `<span>MCU </span><span class="acc">EXPLORER</span>`,
+      opts: { inDur: 1.2, outDur: 0.6 },
     },
-    { type: "text", anim: "track", t0: 2.5, t1: 5.5, cls: "tagline", html: "ONE MULTIVERSE. COUNTLESS STORIES." },
+    {
+      type: "text",
+      anim: "track",
+      t0: 8.0,
+      t1: 12.2,
+      cls: "tagline",
+      html: "THE MARVEL MULTIVERSE, MAPPED",
+      opts: { inDur: 1.4, outDur: 0.6 },
+    },
     {
       type: "text",
       anim: "rise",
-      t0: 3.4,
-      t1: 5.5,
+      t0: 8.9,
+      t1: 12.2,
       cls: "descriptor",
-      html: "An interactive map of every Marvel film and series",
+      html: "Every film, series and family tree in one interactive guide",
+      opts: { outDur: 0.6 },
     },
 
-    // 2 · The multiverse map
+    // 2 · Into the site: its own loading screen hands over to the map
+    {
+      type: "clip",
+      clip: "loader",
+      src: 0.7,
+      t0: 12.0,
+      t1: 17.8,
+      kf: [
+        [12.0, { o: 0, s: 1.25, blur: 16 }],
+        [12.9, { o: 1, blur: 0 }],
+        [13.8, { s: 1.0 }],
+      ],
+    },
+
+    // 3 · The multiverse map
     {
       type: "clip",
       clip: "graph",
       src: 1.0,
-      t0: 5.5,
-      t1: 10.6,
-      kf: [
-        [5.5, { o: 0, s: 1.14, blur: 14 }],
-        [6.5, { o: 1, blur: 0 }],
-        [7.2, { s: 1.0 }],
-        [10.6, { s: 1.03 }],
-      ],
+      t0: 17.4,
+      t1: 22.6,
+      kf: [...xfade(17.4, 0.5), [17.4, { s: 1.0 }], [22.6, { s: 1.03 }]],
     },
     {
       type: "clip",
       clip: "graph",
-      src: 7.9,
-      t0: 10.2,
-      t1: 14.6,
-      kf: [...xfade(10.2), [10.2, { s: 1.0 }], [14.6, { s: 1.025 }]],
+      src: "mark:endgame:-1.6",
+      t0: 22.4,
+      t1: 26.8,
+      kf: [...xfade(22.4), [22.4, { s: 1.0 }], [26.8, { s: 1.025 }]],
     },
     {
       type: "clip",
       clip: "graph",
-      src: 12.6,
-      t0: 14.2,
-      t1: 18.2,
-      kf: [...xfade(14.2), [14.2, { s: 1.0 }], [16.9, { s: 1.03 }], ...cardOut(17.2)],
+      src: "mark:no-way-home:-1.4",
+      t0: 26.6,
+      t1: 34.2,
+      kf: [...xfade(26.6), [26.6, { s: 1.0 }], [33.2, { s: 1.05 }], ...cardOut(33.4)],
     },
-    scrim(6.4, 17.2),
+    scrim(18.0, 33.4),
     caption(
-      6.6,
-      10.1,
+      18.3,
+      22.2,
       "The multiverse map",
       "Every film and series, <em>mapped</em>",
-      "141 projects · 18 universes · 252 connections",
+      "141 projects · 18 universes · 239 connections",
     ),
     caption(
-      10.9,
-      14.0,
+      22.8,
+      26.4,
       "Story connections",
       "Select a project to trace <em>what leads in and out</em>",
       "Avengers: Endgame · story links, timeline position and sources",
     ),
     caption(
-      14.6,
-      17.1,
+      27.0,
+      33.2,
       "Across continuities",
       "Follow the <em>crossovers</em>",
-      "No Way Home links the Raimi, Webb and Sony Spider-Man universes",
+      "Spider-Man, the X-Men and the multiverse, linked by the films that cross over",
     ),
 
-    // 3 · Timeline
+    // 4 · A project page
+    {
+      type: "clip",
+      clip: "project",
+      src: 0.4,
+      t0: 33.4,
+      t1: 42.4,
+      rate: 1.12,
+      kf: [...cardIn(33.4, 1.0, { ry: 9 }), [34.4, { s: 1 }], [41.4, { s: 1.03 }], ...cardOut(41.6)],
+    },
+    scrim(34.2, 41.6),
+    caption(
+      34.5,
+      37.9,
+      "Every project",
+      "The details, <em>with their sources</em>",
+      "Release, runtime, director, and a canon classification for each",
+    ),
+    caption(
+      38.3,
+      41.5,
+      "What connects",
+      "What leads in, <em>what comes after</em>",
+      "Story links drawn from the films and series themselves",
+    ),
+
+    // 5 · Timeline
     {
       type: "clip",
       clip: "timeline",
       src: 0.6,
-      t0: 17.4,
-      t1: 27.2,
-      kf: [...cardIn(17.4), [18.4, { s: 1 }], [26.2, { s: 1.03 }], ...cardOut(26.4)],
+      rate: 1.15,
+      t0: 41.8,
+      t1: 50.8,
+      kf: [...cardIn(41.8), [42.8, { s: 1 }], [49.8, { s: 1.03 }], ...cardOut(50.0)],
     },
-    scrim(18.2, 26.4),
-    caption(18.4, 22.0, "The timeline", "Release order…", "Posters, release dates, and what to watch before and after"),
-    caption(
-      22.7,
-      26.3,
-      "The timeline",
-      "…or the <em>chronological</em> story",
-      "Switch order in one click: in-universe, theatrical, essential only",
-    ),
+    scrim(42.6, 50.0),
+    caption(42.8, 46.2, "The timeline", "Release order…", "Posters, release dates, and what to watch before and after"),
+    caption(46.6, 49.9, "The timeline", "…or the <em>chronological</em> story", "Switch order in one click"),
 
-    // 4 · Projects and characters
+    // 6 · Database and characters
     {
       type: "clip",
       clip: "projects",
-      src: 0.4,
-      t0: 26.6,
-      t1: 29.6,
-      kf: [...cardIn(26.6, 1.0, { ry: 9 }), [29.6, { s: 1.02 }]],
+      src: 0.6,
+      t0: 50.2,
+      t1: 52.8,
+      kf: [...cardIn(50.2, 1.0, { ry: -9 }), [52.8, { s: 1.02 }]],
     },
     {
       type: "clip",
       clip: "projects",
-      src: 5.2,
-      t0: 29.3,
-      t1: 32.0,
-      kf: [...xfade(29.3), [29.3, { s: 1.0 }], [32, { s: 1.02 }]],
+      src: 5.0,
+      t0: 52.6,
+      t1: 55.0,
+      kf: [...xfade(52.6), [52.6, { s: 1.0 }], [55, { s: 1.02 }]],
     },
     {
       type: "clip",
       clip: "characters",
       src: 3.2,
-      t0: 31.7,
-      t1: 34.5,
-      kf: [...xfade(31.7), [31.7, { s: 1.02 }], [34.5, { s: 1.0 }]],
+      t0: 54.8,
+      t1: 56.8,
+      kf: [...xfade(54.8), [54.8, { s: 1.02 }], [56.8, { s: 1.0 }]],
     },
     {
       type: "clip",
       clip: "characters",
       src: 7.6,
-      t0: 34.2,
-      t1: 37.4,
-      kf: [...xfade(34.2), [34.2, { s: 1.0 }], [36.4, { s: 1.025 }], ...cardOut(36.6)],
+      t0: 56.6,
+      t1: 59.2,
+      kf: [...xfade(56.6), [56.6, { s: 1.0 }], [58.2, { s: 1.025 }], ...cardOut(58.4)],
     },
-    scrim(27.2, 36.6),
+    scrim(51.0, 58.4),
     caption(
-      27.4,
-      31.6,
+      51.2,
+      54.6,
       "The database",
       "141 films, series <em>and specials</em>",
       "Each with a status, a canon classification and its sources",
     ),
     caption(
-      32.0,
-      36.5,
+      55.0,
+      58.3,
       "Characters",
-      "86 characters, <em>every universe</em>",
-      "Portraits, appearances and where each one belongs",
+      "102 characters, <em>every universe</em>",
+      "Appearances, status and where each one belongs",
     ),
 
-    // 5 · Watch Guide
+    // 7 · Earths
+    {
+      type: "clip",
+      clip: "earths",
+      src: 0.6,
+      rate: 1.3,
+      t0: 58.6,
+      t1: 65.0,
+      kf: [...cardIn(58.6, 1.0, { ry: 9 }), [59.6, { s: 1 }], [63.8, { s: 1.03 }], ...cardOut(64.2)],
+    },
+    scrim(59.4, 64.2),
+    caption(
+      59.6,
+      64.1,
+      "Earth designations",
+      "Every Earth number, <em>sourced</em>",
+      "20 universes audited, and 13 Earths from the Spider-Verse films",
+    ),
+
+    // 8 · Family trees
+    {
+      type: "clip",
+      clip: "legacy",
+      src: 0.4,
+      t0: 64.6,
+      t1: 68.4,
+      kf: [...cardIn(64.6, 1.0, { ry: -9 }), [65.6, { s: 1 }], [68.4, { s: 1.02 }]],
+    },
+    {
+      type: "clip",
+      clip: "legacy",
+      src: "mark:family:-0.9",
+      t0: 68.2,
+      t1: 84.2,
+      kf: [...xfade(68.2), [68.2, { s: 1.0 }], [83.0, { s: 1.035 }], ...cardOut(83.4)],
+    },
+    scrim(65.4, 83.4),
+    caption(
+      65.6,
+      69.4,
+      "Legacy &amp; Lineage",
+      "23 family trees, <em>106 characters</em>",
+      "Seven continuities, kept strictly apart",
+    ),
+    caption(
+      69.9,
+      74.6,
+      "Family trees",
+      "Generations, marriages <em>and adoptions</em>",
+      "Every relationship linked to the film or series that shows it",
+    ),
+    caption(
+      75.2,
+      83.3,
+      "Trace the bloodline",
+      "Ancestors and descendants, <em>in one click</em>",
+      "Loki: born to Laufey, raised by Odin and Frigga",
+    ),
+
+    // 9 · Connection finder
+    {
+      type: "clip",
+      clip: "lineageTools",
+      src: 1.4,
+      rate: 1.1,
+      t0: 83.8,
+      t1: 89.2,
+      kf: [...cardIn(83.8, 1.0, { ry: 9 }), [84.8, { s: 1 }], [89.2, { s: 1.02 }]],
+    },
+    {
+      type: "clip",
+      clip: "lineageTools",
+      src: "mark:show:-0.7",
+      t0: 89.0,
+      t1: 92.8,
+      kf: [...xfade(89.0), [89.0, { s: 1.0 }], [91.8, { s: 1.03 }], ...cardOut(92.0)],
+    },
+    scrim(84.6, 92.0),
+    caption(
+      84.8,
+      88.8,
+      "Find a connection",
+      "How are two characters <em>related?</em>",
+      "Love → Thor → Odin → Bor: three steps, each shown on screen",
+    ),
+    caption(89.3, 91.9, "Find a connection", "…and see the path <em>in the tree</em>", ""),
+
+    // 10 · Watch Guide
     {
       type: "clip",
       clip: "watch",
-      src: 2.6,
-      t0: 36.8,
-      t1: 47.4,
-      kf: [
-        ...cardIn(36.8, 1.0, { ry: -9 }),
-        [37.8, { s: 1 }],
-        [46.4, { s: 1.03 }],
-        [46.6, { o: 1, s: 1.03, blur: 0 }],
-        [47.4, { o: 0, s: 1.12, blur: 10 }],
-      ],
+      src: 3.0,
+      t0: 92.2,
+      t1: 97.6,
+      kf: [...cardIn(92.2, 1.0, { ry: -9 }), [93.2, { s: 1 }], [97.6, { s: 1.02 }]],
     },
-    scrim(37.6, 46.6),
+    {
+      type: "clip",
+      clip: "watch",
+      src: "mark:watched:-1.6",
+      t0: 97.4,
+      t1: 102.0,
+      kf: [...xfade(97.4), [97.4, { s: 1.0 }], [100.8, { s: 1.03 }], ...cardOut(101.2)],
+    },
+    scrim(93.0, 101.2),
     caption(
-      37.8,
-      40.8,
+      93.2,
+      97.0,
       "Watch Guide",
       "A watch plan for <em>any goal</em>",
       "Built from confirmed story connections, never fan theories",
     ),
     caption(
-      41.1,
-      44.1,
-      "Watch Guide",
-      "Essential, recommended, <em>optional</em>",
-      "Every title graded by how much it matters to your goal",
-    ),
-    caption(
-      44.4,
-      46.6,
+      97.6,
+      101.1,
       "Watch Guide",
       "Track your <em>progress</em>",
       "Saved in your browser · pick up where you left off",
     ),
 
-    // 6 · Closing
+    // 11 · On any screen
+    trio("mGraph", 1.4, 101.6, 108.2, 0, 1.1),
+    trio("mLegacy", 1.6, 101.6, 108.2, 1, 1.0),
+    trio("mWatch", 2.4, 101.6, 108.2, 2, 1.0),
+    caption(102.2, 107.6, "On any screen", "Made for your <em>phone</em> too", "", { cls: "top" }),
+
+    // 12 · Closing
     {
       type: "clip",
       clip: "graphOut",
       src: 0.3,
-      t0: 47.0,
-      t1: 60,
+      t0: 107.8,
+      t1: 120,
       kf: [
-        [47.0, { o: 0, s: 1.1, blur: 8 }],
-        [47.8, { o: 1, blur: 0, s: 1.04 }],
-        [53.0, { s: 1.0, dim: 0, blur: 0 }],
-        [54.6, { dim: 0.72, blur: 5, s: 0.97 }],
+        [107.8, { o: 0, s: 1.1, blur: 8 }],
+        [108.6, { o: 1, blur: 0, s: 1.04 }],
+        [113.0, { s: 1.0, dim: 0, blur: 0 }],
+        [114.6, { dim: 0.74, blur: 6, s: 0.97 }],
       ],
     },
-    scrim(47.8, 53.4, "center"),
-    {
-      type: "text",
-      anim: "title",
-      t0: 48.25,
-      t1: 53.4,
-      cls: "closing",
-      html: `<span>EXPLORE EVERY </span><span class="acc">UNIVERSE.</span>`,
-      opts: { inDur: 1.1, outDur: 0.6 },
-    },
-    {
-      type: "text",
-      anim: "title",
-      t0: 49.7,
-      t1: 53.4,
-      cls: "closing two",
-      html: `<span>DISCOVER EVERY </span><span class="acc">CONNECTION.</span>`,
-      opts: { inDur: 1.1, outDur: 0.6 },
-    },
-    ...endCard(53.8, 60),
+    scrim(108.4, 113.6, "center"),
+    statement(108.1, 113.6, `<span>EXPLORE EVERY </span><span class="acc">UNIVERSE.</span>`),
+    statement(109.4, 113.6, `<span>DISCOVER EVERY </span><span class="acc">CONNECTION.</span>`, { cls: "two" }),
+    ...endCard(113.8, 120),
   ],
 };
 
@@ -721,19 +898,20 @@ const SHORT = {
   ],
   cues: [
     { type: "hit", t: 0.45 },
-    { type: "whoosh", t: 2.7 },
-    { type: "whoosh", t: 10.6 },
-    { type: "whoosh", t: 13.8 },
-    { type: "whoosh", t: 17.1 },
+    { type: "whoosh", t: 2.8 },
+    { type: "whoosh", t: 8.6 },
+    { type: "whoosh", t: 14.6 },
+    { type: "whoosh", t: 17.4 },
     { type: "rise", t: 19.6, until: 20.6 },
     { type: "hit", t: 20.6 },
     { type: "hit", t: 22.4, soft: true },
   ],
   sections: {
     intro: [0, 3],
-    map: [3, 11],
-    timeline: [11, 14.2],
-    data: [14.2, 17.4],
+    map: [3, 8.6],
+    legacy: [8.6, 14.6],
+    timeline: [14.6, 16.0],
+    data: [16.0, 17.4],
     watch: [17.4, 20.6],
     outro: [20.6, 25],
   },
@@ -745,8 +923,8 @@ const SHORT = {
         [0.6, { o: 1 }],
         [2.4, { z: 1.2 }],
         [3.4, { z: 3.0, o: 0 }],
-        [10.6, { o: 0, z: 1.2 }],
-        [11.2, { o: 0.7, z: 1.1 }],
+        [8.0, { o: 0, z: 1.2 }],
+        [8.6, { o: 0.7, z: 1.1 }],
         [20.4, { o: 0.7, z: 1, core: 1 }],
         [22.4, { o: 1, z: 1.1, core: 0.3 }],
       ],
@@ -757,7 +935,7 @@ const SHORT = {
       t0: 0.3,
       t1: 3.0,
       cls: "hero",
-      html: `<span>MARVEL </span><span class="acc">UNIVERSE</span><span> EXPLORER</span>`,
+      html: `<span>MCU </span><span class="acc">EXPLORER</span>`,
       opts: { inDur: 0.9, outDur: 0.4 },
     },
     {
@@ -766,7 +944,7 @@ const SHORT = {
       t0: 0.9,
       t1: 3.0,
       cls: "tagline",
-      html: "ONE MULTIVERSE. COUNTLESS STORIES.",
+      html: "THE MARVEL MULTIVERSE, MAPPED",
       opts: { inDur: 1.0, outDur: 0.4 },
     },
     {
@@ -775,81 +953,99 @@ const SHORT = {
       t0: 1.4,
       t1: 3.0,
       cls: "descriptor",
-      html: "An interactive map of every Marvel film and series",
+      html: "Every film, series and family tree in one interactive guide",
       opts: { outDur: 0.4 },
     },
 
+    // Map
     {
       type: "clip",
       clip: "graph",
       src: 1.6,
       rate: 1.3,
       t0: 2.8,
-      t1: 6.6,
+      t1: 6.0,
       kf: [
         [2.8, { o: 0, s: 1.14, blur: 14 }],
         [3.6, { o: 1, blur: 0, s: 1 }],
       ],
     },
-    { type: "clip", clip: "graph", src: 8.1, t0: 6.3, t1: 8.9, kf: [...xfade(6.3, 0.35)] },
     {
       type: "clip",
       clip: "graph",
-      src: 13.0,
-      t0: 8.6,
-      t1: 11.2,
-      kf: [...xfade(8.6, 0.35), [8.6, { s: 1 }], [10.4, { s: 1.03 }], ...cardOut(10.6, 0.6)],
+      src: "mark:endgame:-1.2",
+      t0: 5.8,
+      t1: 9.0,
+      kf: [...xfade(5.8, 0.35), [5.8, { s: 1 }], [8.2, { s: 1.03 }], ...cardOut(8.4, 0.6)],
     },
-    scrim(3.4, 10.6),
+    scrim(3.4, 8.4),
     caption(
       3.6,
-      6.3,
+      5.9,
       "The multiverse map",
       "Every film and series, <em>mapped</em>",
-      "141 projects · 18 universes · 252 connections",
+      "141 projects · 18 universes · 239 connections",
     ),
     caption(
-      6.6,
-      10.5,
+      6.1,
+      8.3,
       "Story connections",
-      "Follow every <em>crossover</em>",
-      "Select a project to trace what leads in and out",
+      "Trace <em>what leads in and out</em>",
+      "Select any project to follow its links",
     ),
 
-    { type: "clip", clip: "timeline", src: 4.4, t0: 10.8, t1: 14.4, kf: [...cardIn(10.8, 0.7), ...cardOut(13.8, 0.6)] },
-    scrim(11.2, 13.9),
-    caption(11.3, 13.9, "The timeline", "Release order or the <em>chronological</em> story", ""),
+    // Family trees
+    {
+      type: "clip",
+      clip: "legacy",
+      src: "mark:family:-0.6",
+      rate: 1.55,
+      t0: 8.4,
+      t1: 14.8,
+      kf: [...cardIn(8.4, 0.7, { ry: 9 }), [9.1, { s: 1 }], [14.0, { s: 1.03 }], ...cardOut(14.2, 0.6)],
+    },
+    scrim(9.0, 14.2),
+    caption(
+      9.2,
+      14.1,
+      "Legacy &amp; Lineage",
+      "23 family trees, <em>traced</em>",
+      "Seven continuities, every relationship sourced",
+    ),
 
-    { type: "clip", clip: "projects", src: 5.4, t0: 14.0, t1: 15.9, kf: [...cardIn(14.0, 0.7, { ry: 9 })] },
+    // Timeline and characters
+    { type: "clip", clip: "timeline", src: 4.8, rate: 1.2, t0: 14.4, t1: 16.2, kf: [...cardIn(14.4, 0.7, { ry: -9 })] },
     {
       type: "clip",
       clip: "characters",
       src: 3.4,
-      t0: 15.6,
-      t1: 17.6,
-      kf: [...xfade(15.6, 0.35), ...cardOut(17.0, 0.6)],
+      t0: 15.9,
+      t1: 17.8,
+      kf: [...xfade(15.9, 0.35), ...cardOut(17.2, 0.6)],
     },
-    scrim(14.4, 17.1),
+    scrim(14.8, 17.2),
     caption(
-      14.5,
+      14.9,
       17.1,
-      "The database",
-      "141 projects · <em>86 characters</em>",
-      "Canon classification and sources for every entry",
+      "Timeline · characters",
+      "141 projects · <em>102 characters</em>",
+      "Release or story order, and where everyone belongs",
     ),
 
-    { type: "clip", clip: "watch", src: 5.7, t0: 17.2, t1: 19.1, kf: [...cardIn(17.2, 0.7, { ry: -9 })] },
+    // Watch Guide
+    { type: "clip", clip: "watch", src: 5.4, t0: 17.4, t1: 19.1, kf: [...cardIn(17.4, 0.7, { ry: 9 })] },
     {
       type: "clip",
       clip: "watch",
-      src: 9.4,
+      src: "mark:watched:-0.8",
       t0: 18.8,
       t1: 20.9,
       kf: [...xfade(18.8, 0.35), [20.1, { o: 1, s: 1, blur: 0 }], [20.9, { o: 0, s: 1.12, blur: 10 }]],
     },
-    scrim(17.6, 20.3),
-    caption(17.7, 20.3, "Watch Guide", "A watch plan for <em>any goal</em>", "Track your progress as you go"),
+    scrim(17.8, 20.3),
+    caption(17.9, 20.3, "Watch Guide", "A watch plan for <em>any goal</em>", "Track your progress as you go"),
 
+    // Closing
     {
       type: "clip",
       clip: "graphOut",
@@ -860,7 +1056,7 @@ const SHORT = {
         [20.5, { o: 0, s: 1.08, blur: 8 }],
         [21.1, { o: 1, blur: 0, s: 1.02 }],
         [22.0, { dim: 0, blur: 0 }],
-        [23.0, { dim: 0.72, blur: 5, s: 0.97 }],
+        [23.0, { dim: 0.74, blur: 6, s: 0.97 }],
       ],
     },
     scrim(20.8, 22.6, "center"),
@@ -913,17 +1109,18 @@ const VERTICAL = {
   cues: [
     { type: "hit", t: 0.45 },
     { type: "whoosh", t: 2.8 },
-    { type: "whoosh", t: 9.7 },
-    { type: "whoosh", t: 13.5 },
-    { type: "whoosh", t: 16.9 },
+    { type: "whoosh", t: 8.4 },
+    { type: "whoosh", t: 13.6 },
+    { type: "whoosh", t: 17.2 },
     { type: "rise", t: 20.4, until: 21.4 },
     { type: "hit", t: 21.4 },
   ],
   sections: {
     intro: [0, 3],
-    map: [3, 10],
-    timeline: [10, 13.8],
-    data: [13.8, 17.2],
+    map: [3, 8.4],
+    legacy: [8.4, 13.6],
+    timeline: [13.6, 15.4],
+    data: [15.4, 17.2],
     watch: [17.2, 21.4],
     outro: [21.4, 25],
   },
@@ -945,7 +1142,7 @@ const VERTICAL = {
       t0: 0.3,
       t1: 3.1,
       cls: "hero v",
-      html: `<span>MARVEL</span><br><span class="acc">UNIVERSE</span><br><span>EXPLORER</span>`,
+      html: `<span>MCU</span><br><span class="acc">EXPLORER</span>`,
       opts: { inDur: 0.9, outDur: 0.4 },
     },
     {
@@ -954,7 +1151,7 @@ const VERTICAL = {
       t0: 0.9,
       t1: 3.1,
       cls: "tagline v",
-      html: "ONE MULTIVERSE.<br>COUNTLESS STORIES.",
+      html: "THE MARVEL<br>MULTIVERSE, MAPPED",
       opts: { inDur: 1.0, outDur: 0.4, from: 0.5, to: 0.24 },
     },
 
@@ -963,42 +1160,54 @@ const VERTICAL = {
       clip: "mGraph",
       src: 1.0,
       t0: 2.9,
-      t1: 10.0,
+      t1: 8.6,
       w: PHONE.w,
       top: PHONE.top,
-      kf: [[0, card], ...phoneIn(2.9), ...phoneOut(9.6)],
+      kf: [[0, card], ...phoneIn(2.9), ...phoneOut(8.0)],
     },
-    vcap(3.2, 7.0, "The multiverse map", "Every Marvel film and series, <em>mapped</em>"),
-    vcap(7.2, 9.7, "Story connections", "Tap a project to trace its <em>connections</em>"),
+    vcap(3.2, 5.8, "The multiverse map", "Every Marvel film and series, <em>mapped</em>"),
+    vcap(6.0, 8.1, "Story connections", "Tap a project to trace its <em>connections</em>"),
+
+    {
+      type: "clip",
+      clip: "mLegacy",
+      src: 0.4,
+      t0: 8.2,
+      t1: 13.8,
+      w: PHONE.w,
+      top: PHONE.top,
+      kf: [[0, card], ...phoneIn(8.2), ...phoneOut(13.2)],
+    },
+    vcap(8.4, 13.3, "Legacy &amp; Lineage", "23 family trees, <em>every continuity</em>"),
 
     {
       type: "clip",
       clip: "mTimeline",
-      src: 0.6,
-      t0: 9.8,
-      t1: 13.8,
+      src: 1.4,
+      rate: 1.3,
+      t0: 13.4,
+      t1: 15.6,
       w: PHONE.w,
       top: PHONE.top,
-      kf: [[0, card], ...phoneIn(9.8), ...phoneOut(13.4)],
+      kf: [[0, card], ...phoneIn(13.4)],
     },
-    vcap(10.0, 13.5, "The timeline", "Release order or <em>chronological</em>"),
-
     {
       type: "clip",
       clip: "mCharacters",
-      src: 0.5,
-      t0: 13.6,
-      t1: 17.2,
+      src: 1.2,
+      rate: 1.3,
+      t0: 15.3,
+      t1: 17.4,
       w: PHONE.w,
       top: PHONE.top,
-      kf: [[0, card], ...phoneIn(13.6), ...phoneOut(16.8)],
+      kf: [[0, card], ...xfade(15.3, 0.35), ...phoneOut(16.9, 0.5)],
     },
-    vcap(13.8, 16.9, "Characters", "86 characters, <em>every universe</em>"),
+    vcap(13.6, 17.0, "Timeline · characters", "141 projects, <em>102 characters</em>"),
 
     {
       type: "clip",
       clip: "mWatch",
-      src: 2.3,
+      src: 1.2,
       t0: 17.0,
       t1: 21.4,
       w: PHONE.w,

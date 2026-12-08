@@ -65,7 +65,7 @@ const browserFor = async (mobile) =>
     args: mobile ? [...GPU_ARGS, "--force-device-scale-factor=2.5"] : GPU_ARGS,
   }));
 
-async function open(path, { mobile = false, seed = {} } = {}) {
+async function newPage(mobile) {
   const ctx = await (
     await browserFor(mobile)
   ).newContext(
@@ -73,6 +73,11 @@ async function open(path, { mobile = false, seed = {} } = {}) {
       ? { viewport: { width: 432, height: 768 }, deviceScaleFactor: 2.5, isMobile: true, hasTouch: true }
       : { viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 },
   );
+  return ctx;
+}
+
+async function open(path, { mobile = false, seed = {} } = {}) {
+  const ctx = await newPage(mobile);
   await ctx.addInitScript((seed) => {
     try {
       // A returning visitor in the same session: no loading screen in the footage.
@@ -345,7 +350,7 @@ const clips = {
     await pause(p, 600);
     await scroll(p, 380, 1100);
     await pause(p, 600);
-    const goal = p.getByPlaceholder("Search for a goal…");
+    const goal = p.getByPlaceholder("Or search any film or series…");
     await clickEl(p, rec, goal, "goal");
     await pause(p, 250);
     for (const ch of "Brand New") {
@@ -366,6 +371,131 @@ const clips = {
     await pause(p, 1600);
     await scroll(p, 500, 1400);
     await pause(p, 900);
+    return [p, rec];
+  },
+
+  /** Cold open: a first visit, the site's own loading sequence handing over to the map (live). */
+  async loader() {
+    const ctx = await newPage(false);
+    await ctx.addInitScript(POINTER);
+    const p = await ctx.newPage();
+    p.errors = [];
+    p.on("pageerror", (e) => p.errors.push(e.message));
+    await p.setContent('<body style="margin:0;background:#090a0f"></body>');
+    const rec = await startRecording(p, `${WORK}/clips/loader`, { width: 1920, height: 1080 });
+    rec.mark("start");
+    await p.goto(BASE + "/", { waitUntil: "commit" });
+    await p.waitForFunction(() => !document.querySelector("[data-app-loader]"), null, { timeout: 60000 });
+    rec.mark("end");
+    await wait(p, 3000);
+    return [p, rec];
+  },
+  /** A project page: Avengers: Endgame, its canon classification, and what connects to it. */
+  async project() {
+    const p = await open("/projects/endgame");
+    await prewarm(p);
+    const rec = (film = await startStepping(p, `${WORK}/clips/project`));
+    await glide(p, 1180, 520, 900);
+    await pause(p, 500);
+    const canon = await p.getByRole("heading", { name: "Canon classification" }).boundingBox();
+    await scroll(p, canon.y - 600, 1800);
+    await pause(p, 900);
+    const links = await p.getByRole("heading", { name: "What connects to this project?" }).boundingBox();
+    await glide(p, 1240, 640, 500);
+    await scroll(p, links.y - 150, 2200);
+    await pause(p, 500);
+    // Hover two of the connected projects, as a reader would.
+    const items = p.locator('[aria-label^="Projects connected to"] a');
+    const n = await items.count();
+    for (const i of [0, Math.min(n - 1, 3)]) {
+      const b = await items.nth(i).boundingBox();
+      if (b && b.y > 80 && b.y < 1000) {
+        await glide(p, b.x + b.width / 2, b.y + b.height / 2, 650);
+        await pause(p, 1000);
+      }
+    }
+    await pause(p, 600);
+    return [p, rec];
+  },
+  /** Earth designations: every universe and where its number comes from. */
+  async earths() {
+    const p = await open("/universes");
+    await prewarm(p);
+    const rec = (film = await startStepping(p, `${WORK}/clips/earths`));
+    await glide(p, 1100, 600, 800);
+    await pause(p, 900);
+    // Down to the Spider-Verse Earths, one card per Earth.
+    const sv = await p.getByTestId("spider-verse-earths").boundingBox();
+    await scroll(p, sv.y - 110, 3200);
+    await pause(p, 800);
+    await scroll(p, 520, 2000);
+    await pause(p, 900);
+    return [p, rec];
+  },
+  /**
+   * Legacy & Lineage (live: the tree's own entrance animation plays in real time). The hero, a
+   * featured family opening into its tree, a person selected, and their bloodline traced.
+   */
+  async legacy() {
+    const p = await open("/legacy");
+    await prewarm(p);
+    // Load the Asgardian tree once so its portraits are cached, then return to the default.
+    const card = (id) => p.locator(`[data-family-card="${id}"]`);
+    await card("asgard").click();
+    await wait(p, 2500);
+    await card("maximoff").click();
+    await wait(p, 2000);
+    await p.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+    await p.mouse.move(mouse.x, mouse.y);
+    await wait(p, 800);
+    const rec = await startRecording(p, `${WORK}/clips/legacy`, { width: 1920, height: 1080 });
+    rec.mark("start");
+    await wait(p, 600);
+    await glide(p, 640, 470, 900);
+    await wait(p, 700);
+    await scroll(p, 400, 1500);
+    await wait(p, 500);
+    await clickEl(p, rec, card("asgard"), "family");
+    await wait(p, 3000);
+    const node = (id) => p.locator(`[data-person="${id}"] button[aria-pressed]`);
+    await clickEl(p, rec, node("loki"), "loki");
+    await wait(p, 1700);
+    const panel = p.getByTestId("lineage-panel");
+    await clickEl(p, rec, panel.getByRole("button", { name: "Both", exact: true }), "trace");
+    await wait(p, 2200);
+    await clickEl(p, rec, node("odin"), "odin");
+    await wait(p, 1200);
+    await clickEl(p, rec, panel.getByRole("button", { name: "Descendants", exact: true }), "trace");
+    await wait(p, 2600);
+    rec.mark("end");
+    return [p, rec];
+  },
+  /** The connection finder: how two people are related, then the path shown in the tree (live). */
+  async lineageTools() {
+    const p = await open("/legacy?family=asgard");
+    await prewarm(p);
+    const tool = p.getByTestId("connection-tool");
+    await tool.scrollIntoViewIfNeeded();
+    await p.evaluate(() => scrollBy({ top: 260, behavior: "instant" }));
+    await wait(p, 600);
+    await p.mouse.move(mouse.x, mouse.y);
+    const rec = await startRecording(p, `${WORK}/clips/lineageTools`, { width: 1920, height: 1080 });
+    rec.mark("start");
+    await wait(p, 700);
+    for (const [id, value] of [
+      ["link-a", "love"],
+      ["link-b", "bor"],
+    ]) {
+      await clickEl(p, rec, p.getByTestId(id), id);
+      await wait(p, 250);
+      await p.getByTestId(id).selectOption(value);
+      await wait(p, 900);
+    }
+    await glide(p, 1180, (await p.getByTestId("connection-result").boundingBox()).y + 12, 700);
+    await wait(p, 1600);
+    await clickEl(p, rec, p.getByRole("button", { name: "Show the path in the tree" }), "show");
+    await wait(p, 3600);
+    rec.mark("end");
     return [p, rec];
   },
 
@@ -422,6 +552,18 @@ const clips = {
     await pause(p, 1600);
     await scroll(p, 420, 1400);
     await pause(p, 500);
+    return [p, rec];
+  },
+  async mLegacy() {
+    const p = await open("/legacy?family=maximoff", { mobile: true });
+    await prewarm(p);
+    const rec = (film = await startStepping(p, `${WORK}/clips/mLegacy`));
+    await pause(p, 700);
+    const tree = await p.getByTestId("lineage-tree").boundingBox();
+    await scroll(p, tree.y - 120, 2400);
+    await pause(p, 600);
+    await tapEl(p, rec, p.locator('[data-person="wanda-maximoff"] button[aria-pressed]'), "wanda");
+    await pause(p, 1800);
     return [p, rec];
   },
 };
