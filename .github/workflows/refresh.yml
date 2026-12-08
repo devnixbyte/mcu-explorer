@@ -1,0 +1,43 @@
+name: Refresh data
+# Daily refresh from the references. Changes arrive as a pull request for review, so nothing
+# reaches the live site without a human looking at the diff and the review queue.
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Refresh
+        run: pnpm sync
+      - name: Refresh streaming availability
+        # Wikidata title links always; regional availability when the TMDB_API_KEY secret is set.
+        run: pnpm streaming --check-links --from=US # GitHub runners are in the US
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - name: Validate
+        run: pnpm test
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/refresh
+          commit-message: "data: scheduled refresh"
+          title: "Data refresh"
+          body: |
+            Automated refresh from the reference sources.
+            Check data/review.json for conflicts, new titles and flagged streaming links before merging.
+            Streaming changes are logged in data/history.json as entity "availability".
+          add-paths: data/
