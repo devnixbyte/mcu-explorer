@@ -1,0 +1,2715 @@
+{
+ "note": "Family trees shown on screen, one universe per family. See scripts/migrations/2026-12-08-legacy-lineage.mts.",
+ "checked": "2026-12-08",
+ "people": [
+  {
+   "id": "howard-stark",
+   "name": "Howard Stark",
+   "actor": "John Slattery",
+   "universe": "earth-616",
+   "died": "civil-war",
+   "note": "Killed with Maria on 16 December 1991.",
+   "image": {
+    "src": "/artwork/characters/howard-stark.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Howard_Stark",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Howard_Stark_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "maria-stark",
+   "name": "Maria Stark",
+   "actor": "Hope Davis",
+   "universe": "earth-616",
+   "died": "civil-war",
+   "image": {
+    "src": "/artwork/characters/maria-stark.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Maria_Stark",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Maria_Stark_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "tony-stark",
+   "character": "tony-stark",
+   "universe": "earth-616",
+   "died": "endgame",
+   "image": {
+    "src": "/artwork/characters/tony-stark.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Iron_Man",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Iron_Man_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "pepper-potts",
+   "character": "pepper-potts",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/pepper-potts.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Pepper_Potts",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Rescue_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "morgan-stark",
+   "name": "Morgan Stark",
+   "actor": "Lexi Rabe",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/morgan-stark.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Morgan_Stark",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Morgan_H._Stark.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "bor",
+   "name": "Bor",
+   "actor": "Tony Curran",
+   "universe": "earth-616",
+   "note": "Odin's father, who fought the Dark Elves.",
+   "image": {
+    "src": "/artwork/characters/bor.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Bor",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Bor.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09",
+    "note": "brightened (dark still)"
+   }
+  },
+  {
+   "id": "odin",
+   "name": "Odin",
+   "alias": "Allfather",
+   "actor": "Anthony Hopkins",
+   "universe": "earth-616",
+   "died": "thor-ragnarok",
+   "image": {
+    "src": "/artwork/characters/odin.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Odin",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Odin_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "frigga",
+   "name": "Frigga",
+   "actor": "Rene Russo",
+   "universe": "earth-616",
+   "died": "thor-dark-world",
+   "image": {
+    "src": "/artwork/characters/frigga.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Frigga",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Frigga_Profile.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "hela",
+   "name": "Hela",
+   "alias": "Goddess of Death",
+   "actor": "Cate Blanchett",
+   "universe": "earth-616",
+   "note": "Odin's firstborn; her mother is not identified on screen.",
+   "image": {
+    "src": "/artwork/characters/hela.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Hela",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Hela_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "thor",
+   "character": "thor",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/thor.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Thor",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Thor_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "loki",
+   "character": "loki",
+   "universe": "earth-616",
+   "note": "A Frost Giant, adopted by Odin and Frigga as a baby.",
+   "image": {
+    "src": "/artwork/characters/loki.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Loki",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Loki_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "laufey",
+   "name": "Laufey",
+   "alias": "King of the Frost Giants",
+   "actor": "Colm Feore",
+   "universe": "earth-616",
+   "died": "thor",
+   "image": {
+    "src": "/artwork/characters/laufey.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Laufey",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Laufey_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09",
+    "note": "brightened (dark still)"
+   }
+  },
+  {
+   "id": "gorr",
+   "name": "Gorr",
+   "alias": "the God Butcher",
+   "actor": "Christian Bale",
+   "universe": "earth-616",
+   "died": "love-and-thunder",
+   "image": {
+    "src": "/artwork/characters/gorr.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Gorr_the_God_Butcher",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Gorr_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "love",
+   "name": "Love",
+   "actor": "India Rose Hemsworth",
+   "universe": "earth-616",
+   "note": "Gorr's daughter, revived by Eternity and raised by Thor.",
+   "image": {
+    "src": "/artwork/characters/love.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Love",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "LoveTLAT.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "wanda-maximoff",
+   "character": "wanda-maximoff",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/wanda-maximoff.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Scarlet_Witch",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Scarlet_Witch_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "pietro-maximoff",
+   "name": "Pietro Maximoff",
+   "alias": "Quicksilver",
+   "actor": "Aaron Taylor-Johnson",
+   "universe": "earth-616",
+   "died": "age-of-ultron",
+   "identity": "quicksilver",
+   "image": {
+    "src": "/artwork/characters/pietro-maximoff.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Quicksilver",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Quicksilver_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "vision",
+   "character": "vision",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/vision.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Vision",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Vision_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "billy-maximoff",
+   "character": "billy-maximoff",
+   "universe": "earth-616",
+   "note": "Created in the Westview Hex; his soul later lives on as William Kaplan (Agatha All Along).",
+   "image": {
+    "src": "/artwork/characters/billy-maximoff.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Wiccan",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Wiccan_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "tommy-maximoff",
+   "character": "tommy-maximoff",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/tommy-maximoff.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Speed",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Speed_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "tchaka",
+   "name": "T'Chaka",
+   "actor": "John Kani",
+   "universe": "earth-616",
+   "died": "civil-war",
+   "image": {
+    "src": "/artwork/characters/tchaka.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/T'Chaka",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "T-chaka.PNG",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "ramonda",
+   "name": "Ramonda",
+   "actor": "Angela Bassett",
+   "universe": "earth-616",
+   "died": "wakanda-forever",
+   "image": {
+    "src": "/artwork/characters/ramonda.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Ramonda",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Ramonda_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09",
+    "note": "brightened (dark still)"
+   }
+  },
+  {
+   "id": "tchalla",
+   "character": "tchalla",
+   "universe": "earth-616",
+   "note": "Dies of an illness before Wakanda Forever.",
+   "image": {
+    "src": "/artwork/characters/tchalla.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/T'Challa",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "T'Challa_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "shuri",
+   "character": "shuri",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/shuri.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Black_Panther",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Black_Panther_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "njobu",
+   "name": "N'Jobu",
+   "actor": "Sterling K. Brown",
+   "universe": "earth-616",
+   "died": "black-panther",
+   "image": {
+    "src": "/artwork/characters/njobu.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/N'Jobu",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "N'Jobu.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09",
+    "note": "brightened (dark still)"
+   }
+  },
+  {
+   "id": "killmonger",
+   "name": "Erik \"Killmonger\" Stevens",
+   "alias": "N'Jadaka",
+   "actor": "Michael B. Jordan",
+   "universe": "earth-616",
+   "died": "black-panther",
+   "image": {
+    "src": "/artwork/characters/killmonger.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Erik_Killmonger",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Black_Panther_Textless_Character_Poster_03.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "nakia",
+   "name": "Nakia",
+   "actor": "Lupita Nyong'o",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/nakia.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Nakia",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Black_Panther_Wakanda_Forever_poster_025_Textless.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "toussaint",
+   "name": "Toussaint",
+   "alias": "Prince T'Challa",
+   "actor": "Divine Love Konadu-Sun",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/toussaint.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/T'Challa_II",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Toussaint_T'Challa_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "hank-pym",
+   "name": "Hank Pym",
+   "alias": "Ant-Man (original)",
+   "actor": "Michael Douglas",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/hank-pym.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Hank_Pym",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Hank_Pym_Quantumania.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "janet-van-dyne",
+   "name": "Janet van Dyne",
+   "alias": "The Wasp (original)",
+   "actor": "Michelle Pfeiffer",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/janet-van-dyne.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Janet_van_Dyne",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Janet_van_Dyne_Quantumania.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "hope-van-dyne",
+   "character": "hope-van-dyne",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/hope-van-dyne.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Wasp_Quantumania.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "scott-lang",
+   "character": "scott-lang",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/scott-lang.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Ant-Man",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Ant-Man_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "maggie-lang",
+   "name": "Maggie Lang",
+   "actor": "Judy Greer",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/maggie-lang.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Maggie_Lang",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Maggie_Ant-Man_and_the_Wasp.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "cassie-lang",
+   "character": "cassie-lang",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/cassie-lang.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Cassie_Lang",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Cassie_Lang_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "ego",
+   "name": "Ego",
+   "alias": "the Living Planet",
+   "actor": "Kurt Russell",
+   "universe": "earth-616",
+   "died": "guardians-vol-2",
+   "image": {
+    "src": "/artwork/characters/ego.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Ego",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Ego_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "meredith-quill",
+   "name": "Meredith Quill",
+   "actor": "Laura Haddock",
+   "universe": "earth-616",
+   "died": "guardians-of-the-galaxy",
+   "image": {
+    "src": "/artwork/characters/meredith-quill.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Meredith_Quill",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Meredith_Quill_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "peter-quill",
+   "character": "peter-quill",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/peter-quill.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Star-Lord",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Star-Lord_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "yondu",
+   "name": "Yondu Udonta",
+   "actor": "Michael Rooker",
+   "universe": "earth-616",
+   "died": "guardians-vol-2",
+   "image": {
+    "src": "/artwork/characters/yondu.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Yondu",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Yondu_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "thanos",
+   "character": "thanos",
+   "universe": "earth-616",
+   "died": "endgame",
+   "image": {
+    "src": "/artwork/characters/thanos.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Thanos",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Thanos_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "gamora",
+   "character": "gamora",
+   "universe": "earth-616",
+   "note": "The Gamora who loved Quill died on Vormir; a 2014 variant survives.",
+   "image": {
+    "src": "/artwork/characters/gamora.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Gamora",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Gamora_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "nebula",
+   "character": "nebula",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/nebula.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Nebula",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Nebula_Vol._3.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "wenwu",
+   "name": "Xu Wenwu",
+   "alias": "the Mandarin",
+   "actor": "Tony Leung Chiu-wai",
+   "universe": "earth-616",
+   "died": "shang-chi",
+   "image": {
+    "src": "/artwork/characters/wenwu.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Xu_Wenwu",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Wenwu_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "ying-li",
+   "name": "Ying Li",
+   "actor": "Fala Chen",
+   "universe": "earth-616",
+   "died": "shang-chi",
+   "image": {
+    "src": "/artwork/characters/ying-li.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Ying_Li",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Ying_Li.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "shang-chi",
+   "character": "shang-chi",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/shang-chi.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Shang-Chi",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Shang-Chi_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "xialing",
+   "name": "Xu Xialing",
+   "actor": "Meng'er Zhang",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/xialing.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Xu_Xialing",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Xialing_infobox_poster.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "ying-nan",
+   "name": "Ying Nan",
+   "actor": "Michelle Yeoh",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/ying-nan.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Ying_Nan",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Ying_Nan_Textless_Poster.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "aisha",
+   "name": "Aisha",
+   "actor": "Mehwish Hayat",
+   "universe": "earth-616",
+   "died": "ms-marvel",
+   "note": "A Clandestine, killed in 1942.",
+   "image": {
+    "src": "/artwork/characters/aisha.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Aisha",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Aisha_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "hasan",
+   "name": "Hasan",
+   "actor": "Fawad Khan",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/hasan.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Hasan",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Hasan_infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "sana-ali",
+   "name": "Sana Ali",
+   "actor": "Samina Ahmad",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/sana-ali.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Sana_Ali",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Sana_Ali.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "muneeba-khan",
+   "name": "Muneeba Khan",
+   "actor": "Zenobia Shroff",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/muneeba-khan.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Muneeba_Khan",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Muneeba_Khan.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "yusuf-khan",
+   "name": "Yusuf Khan",
+   "actor": "Mohan Kapur",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/yusuf-khan.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Yusuf_Khan",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Yusuf_Khan.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "kamala-khan",
+   "character": "kamala-khan",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/kamala-khan.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Ms._Marvel",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Ms._Marvel_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "aamir-khan",
+   "name": "Aamir Khan",
+   "actor": "Saagar Shaikh",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/aamir-khan.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Aamir_Khan",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Aamir_Khan_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "tyesha-hillman",
+   "name": "Tyesha Hillman",
+   "actor": "Travina Springer",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/tyesha-hillman.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Tyesha_Hillman",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Tyesha_Profile.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "clint-barton",
+   "character": "clint-barton",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/clint-barton.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Hawkeye",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Hawkeye_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "laura-barton",
+   "name": "Laura Barton",
+   "actor": "Linda Cardellini",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/laura-barton.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Laura_Barton",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Laura_Barton_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "lila-barton",
+   "name": "Lila Barton",
+   "actor": "Ava Russo",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/lila-barton.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Lila_Barton",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Lila_Barton_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "cooper-barton",
+   "name": "Cooper Barton",
+   "actor": "Ben Sakamoto",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/cooper-barton.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Cooper_Barton",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Cooper_Barton.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "nathaniel-barton",
+   "name": "Nathaniel Barton",
+   "actor": "Cade Woodward",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/nathaniel-barton.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Nathaniel_Barton",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Nathaniel_Pietro_Barton_Profile.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "alexei-shostakov",
+   "character": "alexei-shostakov",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/alexei-shostakov.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Red_Guardian",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Red_Guardian_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "melina-vostokoff",
+   "name": "Melina Vostokoff",
+   "actor": "Rachel Weisz",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/melina-vostokoff.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Melina_Vostokoff",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "MelinaVostokoffProfilePic.jpeg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "natasha-romanoff",
+   "character": "natasha-romanoff",
+   "universe": "earth-616",
+   "died": "endgame",
+   "image": {
+    "src": "/artwork/characters/natasha-romanoff.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Natasha_Romanoff",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Natasha_Romanoff_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "yelena-belova",
+   "character": "yelena-belova",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/yelena-belova.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Black_Widow",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Black_Widow_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "may-parker-mcu",
+   "name": "May Parker",
+   "actor": "Marisa Tomei",
+   "universe": "earth-616",
+   "died": "no-way-home",
+   "identity": "may-parker",
+   "image": {
+    "src": "/artwork/characters/may-parker-mcu.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/May_Parker",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "May_Parker.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "peter-parker",
+   "character": "peter-parker",
+   "universe": "earth-616",
+   "identity": "peter-parker",
+   "image": {
+    "src": "/artwork/characters/peter-parker.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Spider-Man",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Spider-Man_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "mj",
+   "character": "mj",
+   "universe": "earth-616",
+   "image": {
+    "src": "/artwork/characters/mj.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Michelle_Jones",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Michelle_Jones_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "reed-richards",
+   "character": "reed-richards",
+   "universe": "earth-828",
+   "image": {
+    "src": "/artwork/characters/reed-richards.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Mister_Fantastic",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Mister_Fantastic_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "sue-storm",
+   "character": "sue-storm",
+   "universe": "earth-828",
+   "image": {
+    "src": "/artwork/characters/sue-storm.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Invisible_Woman",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Invisible_Woman_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "johnny-storm",
+   "character": "johnny-storm",
+   "universe": "earth-828",
+   "image": {
+    "src": "/artwork/characters/johnny-storm.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Human_Torch",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Human_Torch_Infobox.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "franklin-richards",
+   "name": "Franklin Richards",
+   "universe": "earth-828",
+   "note": "Born during the Galactus crisis.",
+   "image": {
+    "src": "/artwork/characters/franklin-richards.webp",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Franklin_Richards",
+    "credit": "Marvel Cinematic Universe Wiki",
+    "file": "Baby_Franklin_Infobox.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "erik-lehnsherr",
+   "character": "erik-lehnsherr",
+   "universe": "fox-x-men",
+   "image": {
+    "src": "/artwork/characters/erik-lehnsherr.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Magneto",
+    "credit": "X-Men Movies Wiki",
+    "file": "Magneto_XMFC_Textless.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "magda",
+   "name": "Magda",
+   "actor": "Carolina Bartczak",
+   "universe": "fox-x-men",
+   "died": "x-men-apocalypse",
+   "image": {
+    "src": "/artwork/characters/magda.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Magda",
+    "credit": "X-Men Movies Wiki",
+    "file": "Magda.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "nina",
+   "name": "Nina",
+   "actor": "T'Shan Williams",
+   "universe": "fox-x-men",
+   "died": "x-men-apocalypse",
+   "image": {
+    "src": "/artwork/characters/nina.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Nina",
+    "credit": "X-Men Movies Wiki",
+    "file": "Nina.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "peter-maximoff-fox",
+   "name": "Peter Maximoff",
+   "alias": "Quicksilver",
+   "actor": "Evan Peters",
+   "universe": "fox-x-men",
+   "identity": "quicksilver",
+   "image": {
+    "src": "/artwork/characters/peter-maximoff-fox.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Quicksilver",
+    "credit": "X-Men Movies Wiki",
+    "file": "Xmen014.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "charles-xavier",
+   "character": "charles-xavier",
+   "universe": "fox-x-men",
+   "image": {
+    "src": "/artwork/characters/charles-xavier.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Professor_X",
+    "credit": "X-Men Movies Wiki",
+    "file": "Xavier_promo.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "raven-darkholme",
+   "character": "raven-darkholme",
+   "universe": "fox-x-men",
+   "image": {
+    "src": "/artwork/characters/raven-darkholme.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Mystique",
+    "credit": "X-Men Movies Wiki",
+    "file": "Raven_promo.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "scott-summers",
+   "character": "scott-summers",
+   "universe": "fox-x-men",
+   "identity": "scott-summers",
+   "image": {
+    "src": "/artwork/characters/scott-summers.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Cyclops",
+    "credit": "X-Men Movies Wiki",
+    "file": "Scott_Summers_(XMOW_-_Infobox).png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "alex-summers",
+   "name": "Alex Summers",
+   "alias": "Havok",
+   "actor": "Lucas Till",
+   "universe": "fox-x-men",
+   "died": "x-men-apocalypse",
+   "image": {
+    "src": "/artwork/characters/alex-summers.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Havok%2FRevised_Timeline",
+    "credit": "X-Men Movies Wiki",
+    "file": "Ead56b5c0d0058ac4f9a910f3523d4ed.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "jean-grey-fox",
+   "name": "Jean Grey",
+   "alias": "Phoenix",
+   "actor": "Famke Janssen",
+   "universe": "fox-x-men",
+   "identity": "jean-grey",
+   "image": {
+    "src": "/artwork/characters/jean-grey-fox.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Jean_Grey",
+    "credit": "X-Men Movies Wiki",
+    "file": "Phoenix_18.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "logan",
+   "character": "logan",
+   "universe": "fox-x-men",
+   "image": {
+    "src": "/artwork/characters/logan.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Wolverine",
+    "credit": "X-Men Movies Wiki",
+    "file": "Wolverine_(DoFP_Promotional_Image).jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "laura-kinney",
+   "name": "Laura",
+   "alias": "X-23",
+   "actor": "Dafne Keen",
+   "universe": "fox-x-men",
+   "note": "Grown from Logan's DNA by Transigen (2029).",
+   "image": {
+    "src": "/artwork/characters/laura-kinney.webp",
+    "page": "https://xmenmovies.fandom.com/wiki/Laura",
+    "credit": "X-Men Movies Wiki",
+    "file": "X-23_Laura.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "scott-summers-97",
+   "name": "Scott Summers",
+   "alias": "Cyclops",
+   "actor": "Ray Chase",
+   "universe": "x-men-animated",
+   "identity": "scott-summers",
+   "image": {
+    "src": "/artwork/characters/scott-summers-97.webp",
+    "page": "https://marvel.fandom.com/wiki/Scott_Summers_(Earth-92131)",
+    "credit": "Marvel Database",
+    "file": "X-Men_'97_Promotional_006.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "jean-grey-97",
+   "name": "Jean Grey",
+   "alias": "Marvel Girl",
+   "actor": "Jennifer Hale",
+   "universe": "x-men-animated",
+   "identity": "jean-grey",
+   "image": {
+    "src": "/artwork/characters/jean-grey-97.webp",
+    "page": "https://marvel.fandom.com/wiki/Jean_Grey_(Earth-92131)",
+    "credit": "Marvel Database",
+    "file": "X-Men_'97_Promotional_004.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "madelyne-pryor",
+   "name": "Madelyne Pryor",
+   "alias": "Goblin Queen",
+   "actor": "Jennifer Hale",
+   "universe": "x-men-animated",
+   "note": "A clone of Jean made by Mister Sinister.",
+   "image": {
+    "src": "/artwork/characters/madelyne-pryor.webp",
+    "page": "https://marvel.fandom.com/wiki/Madelyne_Pryor_(Earth-92131)",
+    "credit": "Marvel Database",
+    "file": "Madelyne_Pryor_(Earth-92131)_from_X-Men_'97_Concept_Art_001.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "nathan-summers",
+   "name": "Nathan Summers",
+   "alias": "Cable",
+   "actor": "Chris Potter",
+   "universe": "x-men-animated",
+   "image": {
+    "src": "/artwork/characters/nathan-summers.webp",
+    "page": "https://marvel.fandom.com/wiki/Nathan_Summers_(Earth-92131)",
+    "credit": "Marvel Database",
+    "file": "Nathan_Summers_(Earth-92131)_from_X-Men_'97_Concept_Art_001.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "peter-parker-raimi",
+   "character": "peter-parker-raimi",
+   "universe": "raimi",
+   "identity": "peter-parker",
+   "image": {
+    "src": "/artwork/characters/peter-parker-raimi.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Spider-Man_(Tobey_Maguire)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Spider-Man_-_Profile_Pic.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "may-parker-raimi",
+   "character": "may-parker-raimi",
+   "universe": "raimi",
+   "identity": "may-parker",
+   "image": {
+    "src": "/artwork/characters/may-parker-raimi.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Aunt_May_(Rosemary_Harris)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "S2_Aunt_May.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "ben-parker-raimi",
+   "character": "ben-parker-raimi",
+   "universe": "raimi",
+   "died": "spider-man-2002",
+   "identity": "ben-parker",
+   "image": {
+    "src": "/artwork/characters/ben-parker-raimi.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Uncle_Ben_(Cliff_Robertson)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Uncle_Ben.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "mary-jane-watson-raimi",
+   "character": "mary-jane-watson-raimi",
+   "universe": "raimi",
+   "identity": "mary-jane-watson",
+   "image": {
+    "src": "/artwork/characters/mary-jane-watson-raimi.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Mary_Jane_Watson_(Kirsten_Dunst)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Mary_Jane_Watson_(Kirsten_Dunst).jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "norman-osborn-raimi",
+   "character": "norman-osborn-raimi",
+   "universe": "raimi",
+   "died": "spider-man-2002",
+   "identity": "norman-osborn",
+   "image": {
+    "src": "/artwork/characters/norman-osborn-raimi.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Green_Goblin_(Willem_Dafoe)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Official_Green_Goblin_No_Way_Home_Poster.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "harry-osborn-raimi",
+   "character": "harry-osborn-raimi",
+   "universe": "raimi",
+   "died": "spider-man-3",
+   "identity": "harry-osborn",
+   "image": {
+    "src": "/artwork/characters/harry-osborn-raimi.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Harry_Osborn_(James_Franco)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "New_Goblin_Poster_2.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "richard-parker-webb",
+   "character": "richard-parker-webb",
+   "universe": "webb",
+   "image": {
+    "src": "/artwork/characters/richard-parker-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Richard_Parker_(Campbell_Scott)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Richard_Parker.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "mary-parker-webb",
+   "name": "Mary Parker",
+   "actor": "Embeth Davidtz",
+   "universe": "webb",
+   "image": {
+    "src": "/artwork/characters/mary-parker-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Mary_Parker_(Embeth_Davidtz)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Mary_Parker.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "peter-parker-webb",
+   "character": "peter-parker-webb",
+   "universe": "webb",
+   "identity": "peter-parker",
+   "image": {
+    "src": "/artwork/characters/peter-parker-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Spider-Man_(Andrew_Garfield)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Spider-Man_(Andrew_Garfield)_Profile_Pic.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "may-parker-webb",
+   "character": "may-parker-webb",
+   "universe": "webb",
+   "identity": "may-parker",
+   "image": {
+    "src": "/artwork/characters/may-parker-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Aunt_May_(Sally_Field)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "TASM_Aunt_May.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "ben-parker-webb",
+   "character": "ben-parker-webb",
+   "universe": "webb",
+   "died": "amazing-spider-man",
+   "identity": "ben-parker",
+   "image": {
+    "src": "/artwork/characters/ben-parker-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Uncle_Ben_(Martin_Sheen)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "2012_Ben_Parker.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "gwen-stacy-webb",
+   "character": "gwen-stacy-webb",
+   "universe": "webb",
+   "died": "amazing-spider-man-2",
+   "image": {
+    "src": "/artwork/characters/gwen-stacy-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Gwen_Stacy_(Emma_Stone)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "Stone_Gwen_Stacy.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "george-stacy-webb",
+   "character": "george-stacy-webb",
+   "universe": "webb",
+   "died": "amazing-spider-man",
+   "image": {
+    "src": "/artwork/characters/george-stacy-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/George_Stacy_(Denis_Leary)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "George_Stacy_TASM.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "harry-osborn-webb",
+   "character": "harry-osborn-webb",
+   "universe": "webb",
+   "identity": "harry-osborn",
+   "image": {
+    "src": "/artwork/characters/harry-osborn-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Green_Goblin_(Dane_DeHaan)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "TASM2_Harry.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "norman-osborn-webb",
+   "name": "Norman Osborn",
+   "actor": "Chris Cooper",
+   "universe": "webb",
+   "died": "amazing-spider-man-2",
+   "identity": "norman-osborn",
+   "image": {
+    "src": "/artwork/characters/norman-osborn-webb.webp",
+    "page": "https://spiderman-films.fandom.com/wiki/Norman_Osborn_(Chris_Cooper)",
+    "credit": "Spider-Man Films Wiki",
+    "file": "2014_Osborn.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09",
+    "note": "page's second image; the lead image is an Oscorp logo"
+   }
+  },
+  {
+   "id": "jefferson-davis",
+   "name": "Jefferson Davis",
+   "actor": "Brian Tyree Henry",
+   "universe": "spider-verse",
+   "image": {
+    "src": "/artwork/characters/jefferson-davis.webp",
+    "page": "https://spiderverse.fandom.com/wiki/Jefferson_Morales_(Earth-1610)",
+    "credit": "Spider-Verse Wiki",
+    "file": "Jefferson_Morales_(Earth-1610)_from_Spider-Man_Across_the_Spider-Verse_001.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "rio-morales",
+   "name": "Rio Morales",
+   "actor": "Luna Lauren Vélez",
+   "universe": "spider-verse",
+   "image": {
+    "src": "/artwork/characters/rio-morales.webp",
+    "page": "https://spiderverse.fandom.com/wiki/Rio_Morales_(Earth-1610)",
+    "credit": "Spider-Verse Wiki",
+    "file": "Riomoraless.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "aaron-davis",
+   "name": "Aaron Davis",
+   "alias": "Prowler",
+   "actor": "Mahershala Ali",
+   "universe": "spider-verse",
+   "died": "into-the-spider-verse",
+   "image": {
+    "src": "/artwork/characters/aaron-davis.webp",
+    "page": "https://spiderverse.fandom.com/wiki/Aaron_Davis_(Earth-1610)",
+    "credit": "Spider-Verse Wiki",
+    "file": "Aaron_Davis_(E-1610)_001.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "miles-morales",
+   "character": "miles-morales",
+   "universe": "spider-verse",
+   "image": {
+    "src": "/artwork/characters/miles-morales.webp",
+    "page": "https://spiderverse.fandom.com/wiki/Miles_Morales_(Earth-1610)",
+    "credit": "Spider-Verse Wiki",
+    "file": "MilesStare.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "peter-b-parker",
+   "name": "Peter B. Parker",
+   "alias": "Spider-Man (Earth-616B)",
+   "actor": "Jake Johnson",
+   "universe": "spider-verse",
+   "image": {
+    "src": "/artwork/characters/peter-b-parker.webp",
+    "page": "https://spiderverse.fandom.com/wiki/Peter_Parker_(Earth-616)",
+    "credit": "Spider-Verse Wiki",
+    "file": "Peterbparkeratsv.jpg",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "mary-jane-watson-sv",
+   "name": "Mary Jane Watson",
+   "alias": "Earth-616B",
+   "actor": "Zoë Kravitz",
+   "universe": "spider-verse",
+   "identity": "mary-jane-watson",
+   "image": {
+    "src": "/artwork/characters/mary-jane-watson-sv.webp",
+    "page": "https://spiderverse.fandom.com/wiki/Mary_Jane_Watson_(Earth-616)",
+    "credit": "Spider-Verse Wiki",
+    "file": "Screenshot_2023-04-06_8.23.49_PM.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  },
+  {
+   "id": "mayday-parker",
+   "name": "Mayday Parker",
+   "universe": "spider-verse",
+   "image": {
+    "src": "/artwork/characters/mayday-parker.webp",
+    "page": "https://spiderverse.fandom.com/wiki/May_Parker_(Earth-616)",
+    "credit": "Spider-Verse Wiki",
+    "file": "Screenshot_2023-04-11_11.49.42_AM.png",
+    "license": "Promotional or production image of the character, used for identification under fair use",
+    "verified": "2026-12-09"
+   }
+  }
+ ],
+ "families": [
+  {
+   "id": "stark",
+   "name": "The Stark Family",
+   "universe": "earth-616",
+   "featured": true,
+   "focus": "tony-stark",
+   "tagline": "Three generations of genius, from Stark Industries to Morgan.",
+   "members": [
+    "howard-stark",
+    "maria-stark",
+    "tony-stark",
+    "pepper-potts",
+    "morgan-stark"
+   ]
+  },
+  {
+   "id": "asgard",
+   "name": "The Asgardian Royal Family",
+   "universe": "earth-616",
+   "featured": true,
+   "focus": "thor",
+   "tagline": "The House of Odin: kings, gods of death and a Frost Giant prince.",
+   "members": [
+    "bor",
+    "odin",
+    "frigga",
+    "hela",
+    "thor",
+    "loki",
+    "laufey",
+    "gorr",
+    "love"
+   ]
+  },
+  {
+   "id": "maximoff",
+   "name": "The Maximoff Family",
+   "universe": "earth-616",
+   "featured": true,
+   "focus": "wanda-maximoff",
+   "tagline": "Sokovian twins, a synthezoid and the sons born of chaos magic.",
+   "members": [
+    "wanda-maximoff",
+    "pietro-maximoff",
+    "vision",
+    "billy-maximoff",
+    "tommy-maximoff"
+   ]
+  },
+  {
+   "id": "wakanda",
+   "name": "The Royal Family of Wakanda",
+   "universe": "earth-616",
+   "featured": true,
+   "focus": "tchalla",
+   "tagline": "The Golden City's royal line, and the cousin raised in Oakland.",
+   "members": [
+    "tchaka",
+    "ramonda",
+    "njobu",
+    "tchalla",
+    "shuri",
+    "killmonger",
+    "nakia",
+    "toussaint"
+   ]
+  },
+  {
+   "id": "pym-lang",
+   "name": "The Pym, van Dyne and Lang Families",
+   "universe": "earth-616",
+   "featured": false,
+   "focus": "hope-van-dyne",
+   "tagline": "Two generations of Ant-Men and Wasps.",
+   "members": [
+    "hank-pym",
+    "janet-van-dyne",
+    "hope-van-dyne",
+    "scott-lang",
+    "maggie-lang",
+    "cassie-lang"
+   ]
+  },
+  {
+   "id": "quill-thanos",
+   "name": "The Quills and the Children of Thanos",
+   "universe": "earth-616",
+   "featured": false,
+   "focus": "peter-quill",
+   "tagline": "A Celestial's son, a Ravager's foster child and Thanos's adopted daughters.",
+   "members": [
+    "ego",
+    "meredith-quill",
+    "yondu",
+    "peter-quill",
+    "thanos",
+    "gamora",
+    "nebula"
+   ]
+  },
+  {
+   "id": "xu",
+   "name": "The Xu Family",
+   "universe": "earth-616",
+   "featured": false,
+   "focus": "shang-chi",
+   "tagline": "The Ten Rings and the guardians of Ta Lo.",
+   "members": [
+    "wenwu",
+    "ying-li",
+    "ying-nan",
+    "shang-chi",
+    "xialing"
+   ]
+  },
+  {
+   "id": "khan",
+   "name": "The Khan Family",
+   "universe": "earth-616",
+   "featured": true,
+   "focus": "kamala-khan",
+   "tagline": "Four generations, from Aisha's bangle to Ms. Marvel.",
+   "members": [
+    "aisha",
+    "hasan",
+    "sana-ali",
+    "muneeba-khan",
+    "yusuf-khan",
+    "kamala-khan",
+    "aamir-khan",
+    "tyesha-hillman"
+   ]
+  },
+  {
+   "id": "barton",
+   "name": "The Barton Family",
+   "universe": "earth-616",
+   "featured": false,
+   "focus": "clint-barton",
+   "tagline": "The farm Hawkeye kept secret from the world.",
+   "members": [
+    "clint-barton",
+    "laura-barton",
+    "cooper-barton",
+    "lila-barton",
+    "nathaniel-barton"
+   ]
+  },
+  {
+   "id": "red-room",
+   "name": "The Red Room Family",
+   "universe": "earth-616",
+   "featured": false,
+   "focus": "yelena-belova",
+   "tagline": "A fake family on a Soviet mission that became real.",
+   "members": [
+    "alexei-shostakov",
+    "melina-vostokoff",
+    "natasha-romanoff",
+    "yelena-belova"
+   ]
+  },
+  {
+   "id": "parker-mcu",
+   "name": "The Parker Family (MCU)",
+   "universe": "earth-616",
+   "featured": false,
+   "focus": "peter-parker",
+   "tagline": "Peter and the aunt who raised him. His parents and Uncle Ben are never shown.",
+   "members": [
+    "may-parker-mcu",
+    "peter-parker",
+    "mj"
+   ]
+  },
+  {
+   "id": "richards-storm",
+   "name": "The Fantastic Four Family",
+   "universe": "earth-828",
+   "featured": true,
+   "focus": "franklin-richards",
+   "tagline": "Reed, Sue, Johnny and the newborn Franklin. Valeria exists only in the comics.",
+   "members": [
+    "reed-richards",
+    "sue-storm",
+    "johnny-storm",
+    "franklin-richards"
+   ]
+  },
+  {
+   "id": "magneto-fox",
+   "collection": "x-men-bloodlines",
+   "name": "Magneto's Family (Fox films)",
+   "universe": "fox-x-men",
+   "featured": true,
+   "focus": "erik-lehnsherr",
+   "tagline": "Erik, the family he lost in Poland, and the son who never told him.",
+   "members": [
+    "erik-lehnsherr",
+    "magda",
+    "nina",
+    "peter-maximoff-fox"
+   ]
+  },
+  {
+   "id": "xavier-fox",
+   "collection": "x-men-bloodlines",
+   "name": "Xavier and Raven (Fox films)",
+   "universe": "fox-x-men",
+   "featured": false,
+   "focus": "charles-xavier",
+   "tagline": "Raised together in the Xavier mansion.",
+   "members": [
+    "charles-xavier",
+    "raven-darkholme"
+   ]
+  },
+  {
+   "id": "summers-fox",
+   "collection": "x-men-bloodlines",
+   "name": "The Summers Brothers (Fox films)",
+   "universe": "fox-x-men",
+   "featured": false,
+   "focus": "scott-summers",
+   "tagline": "Scott, his brother Alex, and Jean.",
+   "members": [
+    "scott-summers",
+    "alex-summers",
+    "jean-grey-fox"
+   ]
+  },
+  {
+   "id": "logan-fox",
+   "collection": "x-men-bloodlines",
+   "name": "Logan and Laura (Fox films)",
+   "universe": "fox-x-men",
+   "featured": false,
+   "focus": "logan",
+   "tagline": "A girl grown from Wolverine's DNA.",
+   "members": [
+    "logan",
+    "laura-kinney"
+   ]
+  },
+  {
+   "id": "summers-97",
+   "collection": "x-men-bloodlines",
+   "name": "The Summers Family (X-Men '97)",
+   "universe": "x-men-animated",
+   "featured": true,
+   "focus": "scott-summers-97",
+   "tagline": "Cyclops, Jean, her clone Madelyne and their son Nathan, the future Cable.",
+   "members": [
+    "scott-summers-97",
+    "jean-grey-97",
+    "madelyne-pryor",
+    "nathan-summers"
+   ]
+  },
+  {
+   "id": "parker-raimi",
+   "name": "The Parker Family (Raimi films)",
+   "universe": "raimi",
+   "featured": true,
+   "focus": "peter-parker-raimi",
+   "tagline": "Raised by Ben and May in Queens.",
+   "members": [
+    "ben-parker-raimi",
+    "may-parker-raimi",
+    "peter-parker-raimi",
+    "mary-jane-watson-raimi"
+   ]
+  },
+  {
+   "id": "osborn-raimi",
+   "name": "The Osborn Family (Raimi films)",
+   "universe": "raimi",
+   "featured": false,
+   "focus": "harry-osborn-raimi",
+   "tagline": "Norman, the Green Goblin, and his son Harry.",
+   "members": [
+    "norman-osborn-raimi",
+    "harry-osborn-raimi"
+   ]
+  },
+  {
+   "id": "parker-webb",
+   "name": "The Parker Family (Webb films)",
+   "universe": "webb",
+   "featured": false,
+   "focus": "peter-parker-webb",
+   "tagline": "Richard and Mary's secret, and the Stacys.",
+   "members": [
+    "richard-parker-webb",
+    "mary-parker-webb",
+    "ben-parker-webb",
+    "may-parker-webb",
+    "peter-parker-webb",
+    "george-stacy-webb",
+    "gwen-stacy-webb"
+   ]
+  },
+  {
+   "id": "osborn-webb",
+   "name": "The Osborn Family (Webb films)",
+   "universe": "webb",
+   "featured": false,
+   "focus": "harry-osborn-webb",
+   "tagline": "Norman Osborn and the son who inherits his illness.",
+   "members": [
+    "norman-osborn-webb",
+    "harry-osborn-webb"
+   ]
+  },
+  {
+   "id": "morales",
+   "name": "The Morales and Davis Family (Spider-Verse)",
+   "universe": "spider-verse",
+   "featured": true,
+   "focus": "miles-morales",
+   "tagline": "Miles, his parents and his uncle Aaron, the Prowler, on Earth-1610.",
+   "members": [
+    "jefferson-davis",
+    "rio-morales",
+    "aaron-davis",
+    "miles-morales"
+   ]
+  },
+  {
+   "id": "parker-616b",
+   "name": "Peter B. Parker's Family (Spider-Verse)",
+   "universe": "spider-verse",
+   "featured": false,
+   "focus": "peter-b-parker",
+   "tagline": "Peter B., Mary Jane and their daughter Mayday, from Earth-616B.",
+   "members": [
+    "peter-b-parker",
+    "mary-jane-watson-sv",
+    "mayday-parker"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "from": "howard-stark",
+   "to": "maria-stark",
+   "type": "spouse",
+   "project": "civil-war",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "howard-stark",
+   "to": "tony-stark",
+   "type": "parent",
+   "project": "iron-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "maria-stark",
+   "to": "tony-stark",
+   "type": "parent",
+   "project": "civil-war",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tony-stark",
+   "to": "pepper-potts",
+   "type": "spouse",
+   "project": "endgame",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tony-stark",
+   "to": "morgan-stark",
+   "type": "parent",
+   "project": "endgame",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "pepper-potts",
+   "to": "morgan-stark",
+   "type": "parent",
+   "project": "endgame",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "bor",
+   "to": "odin",
+   "type": "parent",
+   "project": "thor-dark-world",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "odin",
+   "to": "frigga",
+   "type": "spouse",
+   "project": "thor",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "odin",
+   "to": "thor",
+   "type": "parent",
+   "project": "thor",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "frigga",
+   "to": "thor",
+   "type": "parent",
+   "project": "thor",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "odin",
+   "to": "hela",
+   "type": "parent",
+   "project": "thor-ragnarok",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "hela",
+   "to": "thor",
+   "type": "sibling",
+   "project": "thor-ragnarok",
+   "confidence": "confirmed",
+   "label": "Older sister"
+  },
+  {
+   "from": "laufey",
+   "to": "loki",
+   "type": "parent",
+   "project": "thor",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "odin",
+   "to": "loki",
+   "type": "adoptive",
+   "project": "thor",
+   "confidence": "confirmed",
+   "label": "Adoptive father"
+  },
+  {
+   "from": "frigga",
+   "to": "loki",
+   "type": "adoptive",
+   "project": "thor",
+   "confidence": "confirmed",
+   "label": "Adoptive mother"
+  },
+  {
+   "from": "gorr",
+   "to": "love",
+   "type": "parent",
+   "project": "love-and-thunder",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "thor",
+   "to": "love",
+   "type": "adoptive",
+   "project": "love-and-thunder",
+   "confidence": "confirmed",
+   "label": "Adoptive father"
+  },
+  {
+   "from": "wanda-maximoff",
+   "to": "pietro-maximoff",
+   "type": "sibling",
+   "project": "age-of-ultron",
+   "confidence": "confirmed",
+   "label": "Twin brother"
+  },
+  {
+   "from": "wanda-maximoff",
+   "to": "vision",
+   "type": "partner",
+   "project": "wandavision",
+   "confidence": "confirmed",
+   "label": "Partner (married within the Hex)"
+  },
+  {
+   "from": "wanda-maximoff",
+   "to": "billy-maximoff",
+   "type": "parent",
+   "project": "wandavision",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "vision",
+   "to": "billy-maximoff",
+   "type": "parent",
+   "project": "wandavision",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "wanda-maximoff",
+   "to": "tommy-maximoff",
+   "type": "parent",
+   "project": "wandavision",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "vision",
+   "to": "tommy-maximoff",
+   "type": "parent",
+   "project": "wandavision",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "billy-maximoff",
+   "to": "tommy-maximoff",
+   "type": "sibling",
+   "project": "wandavision",
+   "confidence": "confirmed",
+   "label": "Twin brother"
+  },
+  {
+   "from": "tchaka",
+   "to": "ramonda",
+   "type": "spouse",
+   "project": "black-panther",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tchaka",
+   "to": "tchalla",
+   "type": "parent",
+   "project": "black-panther",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ramonda",
+   "to": "tchalla",
+   "type": "parent",
+   "project": "black-panther",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tchaka",
+   "to": "shuri",
+   "type": "parent",
+   "project": "black-panther",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ramonda",
+   "to": "shuri",
+   "type": "parent",
+   "project": "black-panther",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tchaka",
+   "to": "njobu",
+   "type": "sibling",
+   "project": "black-panther",
+   "confidence": "confirmed",
+   "label": "Brother"
+  },
+  {
+   "from": "njobu",
+   "to": "killmonger",
+   "type": "parent",
+   "project": "black-panther",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tchalla",
+   "to": "nakia",
+   "type": "partner",
+   "project": "wakanda-forever",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "tchalla",
+   "to": "toussaint",
+   "type": "parent",
+   "project": "wakanda-forever",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "nakia",
+   "to": "toussaint",
+   "type": "parent",
+   "project": "wakanda-forever",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "hank-pym",
+   "to": "janet-van-dyne",
+   "type": "spouse",
+   "project": "ant-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "hank-pym",
+   "to": "hope-van-dyne",
+   "type": "parent",
+   "project": "ant-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "janet-van-dyne",
+   "to": "hope-van-dyne",
+   "type": "parent",
+   "project": "ant-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "scott-lang",
+   "to": "maggie-lang",
+   "type": "spouse",
+   "project": "ant-man",
+   "confidence": "confirmed",
+   "label": "Former wife"
+  },
+  {
+   "from": "scott-lang",
+   "to": "cassie-lang",
+   "type": "parent",
+   "project": "ant-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "maggie-lang",
+   "to": "cassie-lang",
+   "type": "parent",
+   "project": "ant-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "scott-lang",
+   "to": "hope-van-dyne",
+   "type": "partner",
+   "project": "ant-man-and-the-wasp",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ego",
+   "to": "peter-quill",
+   "type": "parent",
+   "project": "guardians-vol-2",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "meredith-quill",
+   "to": "peter-quill",
+   "type": "parent",
+   "project": "guardians-vol-2",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "yondu",
+   "to": "peter-quill",
+   "type": "adoptive",
+   "project": "guardians-vol-2",
+   "confidence": "confirmed",
+   "label": "Raised him (\"He may have been your father, but he wasn't your daddy\")"
+  },
+  {
+   "from": "thanos",
+   "to": "gamora",
+   "type": "adoptive",
+   "project": "guardians-of-the-galaxy",
+   "confidence": "confirmed",
+   "label": "Adoptive father"
+  },
+  {
+   "from": "thanos",
+   "to": "nebula",
+   "type": "adoptive",
+   "project": "guardians-of-the-galaxy",
+   "confidence": "confirmed",
+   "label": "Adoptive father"
+  },
+  {
+   "from": "peter-quill",
+   "to": "gamora",
+   "type": "partner",
+   "project": "infinity-war",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "wenwu",
+   "to": "ying-li",
+   "type": "spouse",
+   "project": "shang-chi",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "wenwu",
+   "to": "shang-chi",
+   "type": "parent",
+   "project": "shang-chi",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ying-li",
+   "to": "shang-chi",
+   "type": "parent",
+   "project": "shang-chi",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "wenwu",
+   "to": "xialing",
+   "type": "parent",
+   "project": "shang-chi",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ying-li",
+   "to": "xialing",
+   "type": "parent",
+   "project": "shang-chi",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ying-li",
+   "to": "ying-nan",
+   "type": "sibling",
+   "project": "shang-chi",
+   "confidence": "confirmed",
+   "label": "Sister"
+  },
+  {
+   "from": "aisha",
+   "to": "hasan",
+   "type": "spouse",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "aisha",
+   "to": "sana-ali",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "hasan",
+   "to": "sana-ali",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "sana-ali",
+   "to": "muneeba-khan",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "yusuf-khan",
+   "to": "muneeba-khan",
+   "type": "spouse",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "yusuf-khan",
+   "to": "kamala-khan",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "muneeba-khan",
+   "to": "kamala-khan",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "yusuf-khan",
+   "to": "aamir-khan",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "muneeba-khan",
+   "to": "aamir-khan",
+   "type": "parent",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "aamir-khan",
+   "to": "tyesha-hillman",
+   "type": "spouse",
+   "project": "ms-marvel",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "clint-barton",
+   "to": "laura-barton",
+   "type": "spouse",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "clint-barton",
+   "to": "cooper-barton",
+   "type": "parent",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "laura-barton",
+   "to": "cooper-barton",
+   "type": "parent",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "clint-barton",
+   "to": "lila-barton",
+   "type": "parent",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "laura-barton",
+   "to": "lila-barton",
+   "type": "parent",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "clint-barton",
+   "to": "nathaniel-barton",
+   "type": "parent",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "laura-barton",
+   "to": "nathaniel-barton",
+   "type": "parent",
+   "project": "age-of-ultron",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "alexei-shostakov",
+   "to": "natasha-romanoff",
+   "type": "adoptive",
+   "project": "black-widow",
+   "confidence": "confirmed",
+   "label": "Posed as her father (Ohio, 1995)"
+  },
+  {
+   "from": "melina-vostokoff",
+   "to": "natasha-romanoff",
+   "type": "adoptive",
+   "project": "black-widow",
+   "confidence": "confirmed",
+   "label": "Posed as her mother (Ohio, 1995)"
+  },
+  {
+   "from": "alexei-shostakov",
+   "to": "yelena-belova",
+   "type": "adoptive",
+   "project": "black-widow",
+   "confidence": "confirmed",
+   "label": "Posed as her father; she calls him Dad"
+  },
+  {
+   "from": "melina-vostokoff",
+   "to": "yelena-belova",
+   "type": "adoptive",
+   "project": "black-widow",
+   "confidence": "confirmed",
+   "label": "Posed as her mother"
+  },
+  {
+   "from": "natasha-romanoff",
+   "to": "yelena-belova",
+   "type": "sibling",
+   "project": "black-widow",
+   "confidence": "confirmed",
+   "label": "Sister (not by blood)"
+  },
+  {
+   "from": "may-parker-mcu",
+   "to": "peter-parker",
+   "type": "adoptive",
+   "project": "homecoming",
+   "confidence": "confirmed",
+   "label": "Aunt and guardian"
+  },
+  {
+   "from": "peter-parker",
+   "to": "mj",
+   "type": "partner",
+   "project": "far-from-home",
+   "confidence": "confirmed",
+   "label": "Girlfriend (she no longer remembers him)"
+  },
+  {
+   "from": "reed-richards",
+   "to": "sue-storm",
+   "type": "spouse",
+   "project": "fantastic-four-first-steps",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "reed-richards",
+   "to": "franklin-richards",
+   "type": "parent",
+   "project": "fantastic-four-first-steps",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "sue-storm",
+   "to": "franklin-richards",
+   "type": "parent",
+   "project": "fantastic-four-first-steps",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "sue-storm",
+   "to": "johnny-storm",
+   "type": "sibling",
+   "project": "fantastic-four-first-steps",
+   "confidence": "confirmed",
+   "label": "Younger brother"
+  },
+  {
+   "from": "erik-lehnsherr",
+   "to": "magda",
+   "type": "spouse",
+   "project": "x-men-apocalypse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "erik-lehnsherr",
+   "to": "nina",
+   "type": "parent",
+   "project": "x-men-apocalypse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "magda",
+   "to": "nina",
+   "type": "parent",
+   "project": "x-men-apocalypse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "erik-lehnsherr",
+   "to": "peter-maximoff-fox",
+   "type": "parent",
+   "project": "x-men-apocalypse",
+   "confidence": "confirmed",
+   "note": "Peter knows; he never tells Erik in the film."
+  },
+  {
+   "from": "charles-xavier",
+   "to": "raven-darkholme",
+   "type": "adoptive",
+   "project": "x-men-first-class",
+   "confidence": "confirmed",
+   "label": "Foster sister, raised in the Xavier home"
+  },
+  {
+   "from": "scott-summers",
+   "to": "alex-summers",
+   "type": "sibling",
+   "project": "x-men-apocalypse",
+   "confidence": "confirmed",
+   "label": "Older brother"
+  },
+  {
+   "from": "scott-summers",
+   "to": "jean-grey-fox",
+   "type": "partner",
+   "project": "x-men",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "logan",
+   "to": "laura-kinney",
+   "type": "clone",
+   "project": "logan",
+   "confidence": "confirmed",
+   "descent": true,
+   "label": "Created from his DNA; he becomes her father"
+  },
+  {
+   "from": "scott-summers-97",
+   "to": "jean-grey-97",
+   "type": "spouse",
+   "project": "x-men-97",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "jean-grey-97",
+   "to": "madelyne-pryor",
+   "type": "clone",
+   "project": "x-men-97",
+   "confidence": "confirmed",
+   "label": "Clone, made by Mister Sinister"
+  },
+  {
+   "from": "scott-summers-97",
+   "to": "madelyne-pryor",
+   "type": "partner",
+   "project": "x-men-97",
+   "confidence": "confirmed",
+   "label": "Lived as his wife, believing she was Jean"
+  },
+  {
+   "from": "scott-summers-97",
+   "to": "nathan-summers",
+   "type": "parent",
+   "project": "x-men-97",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "madelyne-pryor",
+   "to": "nathan-summers",
+   "type": "parent",
+   "project": "x-men-97",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ben-parker-raimi",
+   "to": "may-parker-raimi",
+   "type": "spouse",
+   "project": "spider-man-2002",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ben-parker-raimi",
+   "to": "peter-parker-raimi",
+   "type": "adoptive",
+   "project": "spider-man-2002",
+   "confidence": "confirmed",
+   "label": "Uncle who raised him"
+  },
+  {
+   "from": "may-parker-raimi",
+   "to": "peter-parker-raimi",
+   "type": "adoptive",
+   "project": "spider-man-2002",
+   "confidence": "confirmed",
+   "label": "Aunt who raised him"
+  },
+  {
+   "from": "peter-parker-raimi",
+   "to": "mary-jane-watson-raimi",
+   "type": "partner",
+   "project": "spider-man-2",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "norman-osborn-raimi",
+   "to": "harry-osborn-raimi",
+   "type": "parent",
+   "project": "spider-man-2002",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "richard-parker-webb",
+   "to": "mary-parker-webb",
+   "type": "spouse",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "richard-parker-webb",
+   "to": "peter-parker-webb",
+   "type": "parent",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "mary-parker-webb",
+   "to": "peter-parker-webb",
+   "type": "parent",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ben-parker-webb",
+   "to": "may-parker-webb",
+   "type": "spouse",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "ben-parker-webb",
+   "to": "peter-parker-webb",
+   "type": "adoptive",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed",
+   "label": "Uncle who raised him"
+  },
+  {
+   "from": "may-parker-webb",
+   "to": "peter-parker-webb",
+   "type": "adoptive",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed",
+   "label": "Aunt who raised him"
+  },
+  {
+   "from": "george-stacy-webb",
+   "to": "gwen-stacy-webb",
+   "type": "parent",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "peter-parker-webb",
+   "to": "gwen-stacy-webb",
+   "type": "partner",
+   "project": "amazing-spider-man",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "norman-osborn-webb",
+   "to": "harry-osborn-webb",
+   "type": "parent",
+   "project": "amazing-spider-man-2",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "jefferson-davis",
+   "to": "rio-morales",
+   "type": "spouse",
+   "project": "into-the-spider-verse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "jefferson-davis",
+   "to": "miles-morales",
+   "type": "parent",
+   "project": "into-the-spider-verse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "rio-morales",
+   "to": "miles-morales",
+   "type": "parent",
+   "project": "into-the-spider-verse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "jefferson-davis",
+   "to": "aaron-davis",
+   "type": "sibling",
+   "project": "into-the-spider-verse",
+   "confidence": "confirmed",
+   "label": "Brother"
+  },
+  {
+   "from": "peter-b-parker",
+   "to": "mary-jane-watson-sv",
+   "type": "spouse",
+   "project": "into-the-spider-verse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "peter-b-parker",
+   "to": "mayday-parker",
+   "type": "parent",
+   "project": "across-the-spider-verse",
+   "confidence": "confirmed"
+  },
+  {
+   "from": "mary-jane-watson-sv",
+   "to": "mayday-parker",
+   "type": "parent",
+   "project": "across-the-spider-verse",
+   "confidence": "confirmed"
+  }
+ ]
+}

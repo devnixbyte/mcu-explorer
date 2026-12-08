@@ -1,0 +1,578 @@
+[
+ {
+  "id": "earth-616",
+  "name": "Sacred Timeline",
+  "tagline": "Main MCU reality",
+  "color": "#e54855",
+  "kind": "main",
+  "description": "The main Marvel Cinematic Universe continuity. Named Earth-616 on screen in Doctor Strange in the Multiverse of Madness.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": {
+    "number": "Earth-616",
+    "type": "on-screen",
+    "appearsIn": "Doctor Strange in the Multiverse of Madness: the Earth-838 Christine Palmer names Strange's home reality Earth-616.",
+    "project": "multiverse-of-madness",
+    "date": "2022-05-06",
+    "source": "wiki-mcu-multiverse",
+    "evidence": [
+     "slashfilm-mom-616",
+     "inverse-616-838-199999"
+    ],
+    "verification": "corroborated",
+    "note": "The MCU's main reality shares its number with the main Marvel Comics universe, but they are different continuities."
+   },
+   "alternates": [
+    {
+     "number": "Earth-199999",
+     "type": "published",
+     "appearsIn": "Official Handbook of the Marvel Universe A to Z, Vol. 5 (hardcover, 2008): Marvel Comics' reference designation for the film universe.",
+     "date": null,
+     "source": "wiki-mcu-multiverse",
+     "evidence": [
+      "inverse-616-838-199999"
+     ],
+     "verification": "corroborated",
+     "note": "A comics-reference designation that predates the on-screen Earth-616; not used interchangeably with it here."
+    },
+    {
+     "number": "Earth-199999",
+     "type": "on-screen",
+     "appearsIn": "Spider-Man: Across the Spider-Verse (Sony Pictures Animation): Miguel O'Hara refers to the MCU as Earth-199999. Co-director Kemp Powers later described the line as a meta gag.",
+     "project": "across-the-spider-verse",
+     "date": "2023-06-02",
+     "source": "wiki-mcu-multiverse",
+     "evidence": [],
+     "verification": "corroborated"
+    },
+    {
+     "number": "Earth-616",
+     "type": "published",
+     "appearsIn": "Marvel Studios' The Marvel Cinematic Universe: An Official Timeline (DK, 2023), reported to place the Sacred Timeline on Earth-616.",
+     "date": null,
+     "source": "timeline-book",
+     "evidence": [
+      "fandomwire-timeline-book-616"
+     ],
+     "verification": "unverified",
+     "note": "The book's page could not be read; only a fan-news report of its wording was found."
+    }
+   ],
+   "continuityType": "film-and-television",
+   "firstAppearance": "iron-man",
+   "lastVerified": "2026-11-23"
+  }
+ },
+ {
+  "id": "tva",
+  "name": "Time Variance Authority",
+  "tagline": "Outside time",
+  "color": "#f1be7e",
+  "kind": "main",
+  "description": "The TVA exists outside the flow of time and oversees every branch of the multiverse.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "outside-time",
+   "firstAppearance": "loki",
+   "lastVerified": "2026-11-23",
+   "note": "The TVA exists outside time and has no Earth designation. Branch identifiers shown on TVA monitors are not Earth designations."
+  }
+ },
+ {
+  "id": "what-if",
+  "name": "What If realities",
+  "tagline": "Assorted branches",
+  "color": "#ad99fb",
+  "kind": "branch",
+  "description": "Alternate universes observed by the Watcher, each diverging from a known MCU event.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "animated",
+   "firstAppearance": "what-if",
+   "lastVerified": "2026-11-23",
+   "note": "The series visits many realities; none has been given an official Earth number."
+  }
+ },
+ {
+  "id": "earth-828",
+  "name": "Fantastic Four universe",
+  "tagline": "Retro-futurist alternate Earth",
+  "color": "#1df0f8",
+  "kind": "branch",
+  "description": "The retro-futuristic home of the Fantastic Four in First Steps.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": {
+    "number": "Earth-828",
+    "type": "published",
+    "appearsIn": "D23 (The Walt Disney Company), 24 July 2025: “In this alternate universe — Earth-828, to be precise”. Director Matt Shakman also gave the designation at the film's London press event.",
+    "date": "2025-07-24",
+    "source": "d23-ff-earth-828",
+    "evidence": [
+     "cbm-shakman-828",
+     "wiki-mcu-multiverse"
+    ],
+    "verification": "inspected",
+    "note": "The number honours Jack Kirby's birthday, 28 August."
+   },
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "fantastic-four-first-steps",
+   "lastVerified": "2026-11-23"
+  }
+ },
+ {
+  "id": "fox-x-men",
+  "name": "Fox X-Men cinematic continuity",
+  "tagline": "Franchise grouping, not an Earth",
+  "color": "#f5d933",
+  "kind": "legacy",
+  "description": "20th Century Fox's X-Men films (2000–2020) and Deadpool & Wolverine: a shared history that splits in 1973 into the original and the revised timelines, plus related realities.",
+  "role": "franchise",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "grouping",
+   "firstAppearance": null,
+   "lastVerified": "2026-11-23",
+   "note": "An organisational franchise grouping of several continuities; it is not a universe and has no Earth designation."
+  }
+ },
+ {
+  "id": "fox-shared-history",
+  "name": "Shared X-Men history (before 1973)",
+  "tagline": "Common to both timelines until 1973",
+  "color": "#f8f3c4",
+  "kind": "legacy",
+  "description": "The history both Fox X-Men timelines share until 1973, when the events of Days of Future Past change the future. Days of Future Past is kept here as the bridging record: its 1973 events are the divergence.",
+  "role": "shared-history",
+  "group": "fox-x-men",
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "x-men-first-class",
+   "lastVerified": "2026-11-23",
+   "note": "History shared by the original and the revised timelines, not a separate Earth."
+  }
+ },
+ {
+  "id": "fox-original-timeline",
+  "name": "Original X-Men timeline",
+  "tagline": "The history before Days of Future Past changed it",
+  "color": "#d07525",
+  "kind": "legacy",
+  "description": "The original Fox X-Men history: the first trilogy, X-Men Origins: Wolverine and The Wolverine, leading to the Sentinel future shown in Days of Future Past, which the 1973 intervention erases.",
+  "role": "universe",
+  "group": "fox-x-men",
+  "lineage": [
+   {
+    "relation": "diverges-from",
+    "universe": "fox-shared-history",
+    "at": "days-of-future-past",
+    "year": 1973,
+    "note": "The unaltered history after 1973, leading to the Sentinel future of 2023 that Days of Future Past erases.",
+    "confidence": "officially-confirmed",
+    "source": "on-screen",
+    "evidence": [
+     "wiki-dofp",
+     "wiki-x-men-film-series"
+    ]
+   }
+  ],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "x-men",
+   "lastVerified": "2026-11-23",
+   "note": "No official Earth number has been established for the original timeline. (A number proposed during this audit, Earth-41578, could not be traced to any source.)"
+  }
+ },
+ {
+  "id": "earth-10005",
+  "name": "Revised X-Men timeline",
+  "tagline": "After Days of Future Past · the Deadpool films' world",
+  "color": "#f5d933",
+  "kind": "legacy",
+  "description": "The Fox X-Men history as changed in 1973 by Days of Future Past: Apocalypse, Dark Phoenix, the Deadpool films and The New Mutants. Deadpool & Wolverine calls Wade Wilson's world Earth-10005.",
+  "role": "universe",
+  "group": "fox-x-men",
+  "lineage": [
+   {
+    "relation": "diverges-from",
+    "universe": "fox-shared-history",
+    "at": "days-of-future-past",
+    "year": 1973,
+    "note": "The history as changed by Wolverine's 1973 intervention in Days of Future Past; the film ends in this revised future.",
+    "confidence": "officially-confirmed",
+    "source": "on-screen",
+    "evidence": [
+     "wiki-dofp",
+     "wiki-x-men-film-series"
+    ]
+   }
+  ],
+  "earth": {
+   "primary": {
+    "number": "Earth-10005",
+    "type": "on-screen",
+    "appearsIn": "Deadpool & Wolverine: the TVA refers to Wade Wilson's home reality, where the Deadpool films are set, as Earth-10005.",
+    "project": "deadpool-and-wolverine",
+    "date": "2024-07-26",
+    "source": "wiki-mcu-multiverse",
+    "evidence": [
+     "gamesradar-dw-canon",
+     "inverse-dw-10005"
+    ],
+    "verification": "corroborated",
+    "note": "Deadpool & Wolverine gives the number to Wade's world, where the Deadpool films are set; it is applied here to the revised timeline. The film does not say whether the original timeline shares it."
+   },
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "deadpool",
+   "lastVerified": "2026-11-23"
+  }
+ },
+ {
+  "id": "fox-logan-future",
+  "name": "Logan's future (2029)",
+  "tagline": "A later period of Earth-10005",
+  "color": "#b5a866",
+  "kind": "legacy",
+  "description": "The 2029 of Logan, where an old Logan and Charles Xavier protect Laura. Deadpool & Wolverine places this Wolverine's death in Wade's universe, so it is shown as a period of Earth-10005, not as a separate Earth.",
+  "role": "segment",
+  "group": "fox-x-men",
+  "lineage": [
+   {
+    "relation": "part-of",
+    "universe": "earth-10005",
+    "at": "deadpool-and-wolverine",
+    "note": "Deadpool & Wolverine: Wade digs up the grave of the Logan Wolverine in his own universe, and the TVA says Earth-10005 is dying because its anchor being, Logan, has died.",
+    "confidence": "officially-confirmed",
+    "source": "slashfilm-dw-fox-characters",
+    "evidence": [
+     "slashfilm-dw-logan-ending",
+     "nerdist-dw-anchor"
+    ]
+   }
+  ],
+  "earth": {
+   "primary": null,
+   "alternates": [
+    {
+     "number": "Earth-17315",
+     "type": "unconfirmed",
+     "appearsIn": "Fan-assigned by the Marvel Database (Fandom) for Logan; not used in the film or in an official publication.",
+     "date": null,
+     "source": "fandom-earth-17315",
+     "evidence": [],
+     "verification": "unverified"
+    }
+   ],
+   "continuityType": "film",
+   "firstAppearance": "logan",
+   "lastVerified": "2026-11-23",
+   "note": "Not a separate Earth on screen: Deadpool & Wolverine places it in Earth-10005's history."
+  }
+ },
+ {
+  "id": "live-action-spider-man",
+  "name": "Live-action Spider-Man multiverse",
+  "tagline": "Franchise grouping, not an Earth",
+  "color": "#f28aa8",
+  "kind": "legacy",
+  "description": "The two pre-MCU live-action Spider-Man continuities, Sam Raimi's and Marc Webb's. Each is its own universe; both meet Earth-616's Spider-Man in No Way Home.",
+  "role": "franchise",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "grouping",
+   "firstAppearance": null,
+   "lastVerified": "2026-11-23",
+   "note": "An organisational franchise grouping of two universes; it is not a universe and has no Earth designation."
+  }
+ },
+ {
+  "id": "raimi",
+  "name": "Raimi Spider-Man Universe",
+  "tagline": "Tobey Maguire's Peter Parker",
+  "color": "#fe9793",
+  "kind": "legacy",
+  "description": "The world of Sam Raimi's Spider-Man trilogy (2002–2007), with Tobey Maguire as Peter Parker. A live-action Spider-Man continuity of its own; its Peter Parker and several villains cross into Earth-616 in Spider-Man: No Way Home.",
+  "role": "universe",
+  "group": "live-action-spider-man",
+  "lineage": [
+   {
+    "relation": "crossover",
+    "universe": "earth-616",
+    "at": "no-way-home",
+    "note": "Doctor Strange's spell draws this universe's Peter Parker, Green Goblin, Doctor Octopus and Sandman into Earth-616; they return home at the end, and the universes stay separate.",
+    "confidence": "officially-confirmed",
+    "source": "on-screen",
+    "evidence": [
+     "wiki-no-way-home"
+    ]
+   }
+  ],
+  "earth": {
+   "primary": {
+    "number": "Earth-96283",
+    "type": "published",
+    "appearsIn": "Marvel's reference numbering for the Sam Raimi Spider-Man films, as recorded by the Marvel Database; the specific publication is not named in the sources we could reach.",
+    "date": null,
+    "source": "fandom-earth-96283",
+    "evidence": [
+     "thedirect-spider-universes"
+    ],
+    "verification": "reported",
+    "note": "Not stated in the films: No Way Home's script calls the worlds the “Raimi-verse” and “Webb-verse”, and the MCU's multiverse listings leave them unnumbered. The number is a published reference designation."
+   },
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "spider-man-2002",
+   "lastVerified": "2026-11-23",
+   "note": "Earth-96283 is filed by the Marvel Database under reality numbers stated in Marvel handbooks; the handbook could not be identified or inspected."
+  }
+ },
+ {
+  "id": "webb",
+  "name": "Webb Spider-Man Universe",
+  "tagline": "Andrew Garfield's Peter Parker",
+  "color": "#e959b2",
+  "kind": "legacy",
+  "description": "The world of Marc Webb's The Amazing Spider-Man films (2012–2014), with Andrew Garfield as Peter Parker. A live-action Spider-Man continuity of its own; its Peter Parker, Electro and the Lizard cross into Earth-616 in Spider-Man: No Way Home.",
+  "role": "universe",
+  "group": "live-action-spider-man",
+  "lineage": [
+   {
+    "relation": "crossover",
+    "universe": "earth-616",
+    "at": "no-way-home",
+    "note": "Doctor Strange's spell draws this universe's Peter Parker, Electro and the Lizard into Earth-616; they return home at the end, and the universes stay separate.",
+    "confidence": "officially-confirmed",
+    "source": "on-screen",
+    "evidence": [
+     "wiki-no-way-home"
+    ]
+   }
+  ],
+  "earth": {
+   "primary": {
+    "number": "Earth-120703",
+    "type": "published",
+    "appearsIn": "Marvel's reference numbering for the Amazing Spider-Man films, as recorded by the Marvel Database; the specific publication is not named in the sources we could reach.",
+    "date": null,
+    "source": "fandom-earth-120703",
+    "evidence": [
+     "wikidata-earth-120703",
+     "thedirect-spider-universes"
+    ],
+    "verification": "reported",
+    "note": "Not stated in the films: No Way Home's script calls the worlds the “Raimi-verse” and “Webb-verse”, and the MCU's multiverse listings leave them unnumbered. The number is a published reference designation."
+   },
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "amazing-spider-man",
+   "lastVerified": "2026-11-23",
+   "note": "The Marvel Database describes Earth-120703 as an official reality number (it replaced the fan label Earth-TRN013) without naming the publication; it could not be inspected."
+  }
+ },
+ {
+  "id": "ssu",
+  "name": "Sony's Spider-Man Universe",
+  "tagline": "Venom and related films",
+  "color": "#6f93bf",
+  "kind": "legacy",
+  "description": "Sony's live-action films built around Spider-Man supporting characters.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": {
+    "number": "Earth-688",
+    "type": "on-screen",
+    "appearsIn": "Spider-Man: Across the Spider-Verse: the Spot's visit to Eddie Brock's world, which the film labels Earth-688.",
+    "project": "across-the-spider-verse",
+    "date": "2023-06-02",
+    "source": "wiki-mcu-multiverse",
+    "evidence": [
+     "gamesradar-atsv-worlds"
+    ],
+    "verification": "corroborated",
+    "note": "Given in a Sony Pictures Animation film rather than one of the live-action films; Marvel Comics uses Earth-688 for an unrelated reality."
+   },
+   "alternates": [],
+   "continuityType": "film",
+   "firstAppearance": "venom",
+   "lastVerified": "2026-11-23"
+  }
+ },
+ {
+  "id": "spider-verse",
+  "name": "Spider-Verse (animated)",
+  "tagline": "Miles Morales and the Spider-Society",
+  "color": "#40daa6",
+  "kind": "legacy",
+  "description": "Sony Pictures Animation's Miles Morales films.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": {
+    "number": "Earth-1610",
+    "type": "on-screen",
+    "appearsIn": "Spider-Man: Across the Spider-Verse: Miles Morales's home dimension is identified as Earth-1610.",
+    "project": "across-the-spider-verse",
+    "date": "2023-06-02",
+    "source": "gamesradar-atsv-worlds",
+    "evidence": [],
+    "verification": "corroborated",
+    "note": "The record covers the films' world; Marvel Comics' Ultimate Universe also uses Earth-1610 but is a different continuity."
+   },
+   "alternates": [],
+   "continuityType": "animated",
+   "firstAppearance": "into-the-spider-verse",
+   "lastVerified": "2026-11-23"
+  }
+ },
+ {
+  "id": "x-men-animated",
+  "name": "X-Men animated continuity",
+  "tagline": "1992 series and X-Men '97",
+  "color": "#d7a60a",
+  "kind": "branch",
+  "description": "The continuity of X-Men: The Animated Series and its revival.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": {
+    "number": "Earth-92131",
+    "type": "published",
+    "appearsIn": "Official Handbook of the Marvel Universe A to Z, Vol. 5 (hardcover, 2008) lists X-Men: The Animated Series on Earth-92131.",
+    "date": null,
+    "source": "wiki-xmen-tas",
+    "evidence": [],
+    "verification": "corroborated",
+    "note": "A comics-reference designation for the 1992 series. X-Men '97 continues that series, but no separate official designation for it has been found."
+   },
+   "alternates": [],
+   "continuityType": "animated",
+   "firstAppearance": "x-men-animated-series",
+   "lastVerified": "2026-11-23"
+  }
+ },
+ {
+  "id": "yfnsm",
+  "name": "Friendly Neighborhood timeline",
+  "tagline": "Alternate timeline",
+  "color": "#8ac6f9",
+  "kind": "branch",
+  "description": "An animated alternate timeline in which Norman Osborn mentors Peter Parker.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "animated",
+   "firstAppearance": "your-friendly-neighborhood-spider-man",
+   "lastVerified": "2026-11-23",
+   "note": "Presented as an alternate timeline; no Earth number has been given."
+  }
+ },
+ {
+  "id": "marvel-tv",
+  "name": "Marvel Television (ABC / Hulu / Freeform)",
+  "tagline": "Continuity unconfirmed",
+  "color": "#248a78",
+  "kind": "legacy",
+  "description": "Series produced by Marvel Television as MCU tie-ins that Marvel Studios has not placed on its official timeline.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "grouping",
+   "firstAppearance": "agents-of-shield",
+   "lastVerified": "2026-11-23",
+   "note": "Groups Marvel Television series whose continuity with the films is unconfirmed; no single Earth designation applies."
+  }
+ },
+ {
+  "id": "legacy",
+  "name": "Standalone continuities",
+  "tagline": "Separate continuities",
+  "color": "#b6b8ca",
+  "kind": "legacy",
+  "description": "Marvel adaptations that stand alone: earlier films from other studios and series such as Legion and The Gifted.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "grouping",
+   "firstAppearance": "blade",
+   "lastVerified": "2026-11-23",
+   "note": "Groups separate standalone continuities rather than one universe, so no single Earth designation applies."
+  }
+ },
+ {
+  "id": "noir",
+  "name": "Spider-Noir world",
+  "tagline": "1930s New York",
+  "color": "#b647d2",
+  "kind": "legacy",
+  "description": "The setting of Sony's live-action Spider-Noir series, its own continuity.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "television",
+   "firstAppearance": "spider-noir",
+   "lastVerified": "2026-11-23",
+   "note": "The series' own reality has not been given an Earth number. (The comics' Spider-Man Noir comes from a separately numbered comics reality, which is not assumed to be this one.)"
+  }
+ },
+ {
+  "id": "unassigned",
+  "name": "Not yet placed",
+  "tagline": "Universe not established",
+  "color": "#898b90",
+  "kind": "unassigned",
+  "description": "Announced projects whose universe has not been established on screen or by the studio.",
+  "role": "universe",
+  "group": null,
+  "lineage": [],
+  "earth": {
+   "primary": null,
+   "alternates": [],
+   "continuityType": "grouping",
+   "firstAppearance": "x-men-mcu",
+   "lastVerified": "2026-11-23",
+   "note": "Holds announced projects whose universe is not yet established; not a universe, so no designation applies."
+  }
+ }
+]

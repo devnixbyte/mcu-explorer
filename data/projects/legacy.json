@@ -1,0 +1,2673 @@
+[
+ {
+  "id": "daredevil-netflix",
+  "title": "Daredevil",
+  "type": "series",
+  "status": "completed",
+  "release": "2015-04-10",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2015–2018 (approx.)",
+  "chrono": 2015,
+  "runtime": "3 seasons · 39 episodes",
+  "studio": "Marvel Television / ABC Studios (Netflix)",
+  "directors": [
+   "Drew Goddard (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Charlie Cox",
+    "Matt Murdock / Daredevil"
+   ],
+   [
+    "Vincent D'Onofrio",
+    "Wilson Fisk / Kingpin"
+   ],
+   [
+    "Deborah Ann Woll",
+    "Karen Page"
+   ],
+   [
+    "Elden Henson",
+    "Foggy Nelson"
+   ],
+   [
+    "Jon Bernthal",
+    "Frank Castle / Punisher"
+   ]
+  ],
+  "introduces": [
+   "Foggy Nelson",
+   "Karen Page",
+   "Elektra Natchios",
+   "Benjamin Poindexter"
+  ],
+  "postCredits": [],
+  "plot": [
+   "Introduces Matt Murdock, Wilson Fisk and (in season 2) Frank Castle, who all return in Marvel Studios projects.",
+   "Continued directly by Daredevil: Born Again."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 8.6,
+  "rt": 92,
+  "synopsis": "A blind lawyer fights crime in Hell's Kitchen by night while Wilson Fisk tightens his grip on the city.",
+  "wikipedia": "Daredevil (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "jessica-jones",
+  "title": "Jessica Jones",
+  "type": "series",
+  "status": "completed",
+  "release": "2015-11-20",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2015–2018 (approx.)",
+  "chrono": 2015.1,
+  "runtime": "3 seasons · 39 episodes",
+  "studio": "Marvel Television / ABC Studios (Netflix)",
+  "directors": [
+   "Melissa Rosenberg (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Krysten Ritter",
+    "Jessica Jones"
+   ],
+   [
+    "David Tennant",
+    "Kilgrave"
+   ],
+   [
+    "Mike Colter",
+    "Luke Cage"
+   ],
+   [
+    "Rachael Taylor",
+    "Trish Walker"
+   ]
+  ],
+  "introduces": [
+   "Kilgrave",
+   "Trish Walker"
+  ],
+  "postCredits": [],
+  "plot": [
+   "Jessica Jones returns in Daredevil: Born Again season 2."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 7.9,
+  "rt": 83,
+  "synopsis": "A former superhero turned private investigator confronts the man who once controlled her mind.",
+  "wikipedia": "Jessica Jones (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "luke-cage",
+  "title": "Luke Cage",
+  "type": "series",
+  "status": "completed",
+  "release": "2016-09-30",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2015–2017 (approx.)",
+  "chrono": 2015.5,
+  "runtime": "2 seasons · 26 episodes",
+  "studio": "Marvel Television / ABC Studios (Netflix)",
+  "directors": [
+   "Cheo Hodari Coker (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Mike Colter",
+    "Luke Cage"
+   ],
+   [
+    "Simone Missick",
+    "Misty Knight"
+   ],
+   [
+    "Mahershala Ali",
+    "Cornell 'Cottonmouth' Stokes"
+   ],
+   [
+    "Alfre Woodard",
+    "Mariah Dillard"
+   ]
+  ],
+  "introduces": [
+   "Misty Knight",
+   "Cottonmouth"
+  ],
+  "postCredits": [],
+  "plot": [
+   "Luke Cage makes a brief return in the Daredevil: Born Again season 2 finale."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 7.2,
+  "rt": 87,
+  "synopsis": "A fugitive with unbreakable skin becomes Harlem's reluctant protector.",
+  "wikipedia": "Luke Cage (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "iron-fist",
+  "title": "Iron Fist",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-03-17",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2016–2017 (approx.)",
+  "chrono": 2015.7,
+  "runtime": "2 seasons · 23 episodes",
+  "studio": "Marvel Television / ABC Studios (Netflix)",
+  "directors": [
+   "Scott Buck (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Finn Jones",
+    "Danny Rand / Iron Fist"
+   ],
+   [
+    "Jessica Henwick",
+    "Colleen Wing"
+   ],
+   [
+    "Tom Pelphrey",
+    "Ward Meachum"
+   ]
+  ],
+  "introduces": [
+   "Colleen Wing"
+  ],
+  "postCredits": [],
+  "plot": [
+   "Sets up the Hand as the villains of The Defenders."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 6.4,
+  "rt": 37,
+  "synopsis": "Presumed dead for fifteen years, Danny Rand returns to New York with the power of the Iron Fist.",
+  "wikipedia": "Iron Fist (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "the-defenders",
+  "title": "The Defenders",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-08-18",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2016 (approx.)",
+  "chrono": 2016.4,
+  "runtime": "8 episodes",
+  "studio": "Marvel Television / ABC Studios (Netflix)",
+  "directors": [
+   "Douglas Petrie and Marco Ramirez (creators)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Charlie Cox",
+    "Matt Murdock / Daredevil"
+   ],
+   [
+    "Krysten Ritter",
+    "Jessica Jones"
+   ],
+   [
+    "Mike Colter",
+    "Luke Cage"
+   ],
+   [
+    "Finn Jones",
+    "Danny Rand / Iron Fist"
+   ],
+   [
+    "Sigourney Weaver",
+    "Alexandra Reid"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "A teaser for The Punisher."
+  ],
+  "plot": [
+   "Crossover of the four Netflix heroes against the Hand; leads into Daredevil season 3."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 7.2,
+  "rt": 78,
+  "synopsis": "Four street-level heroes are forced to work together to save New York from the Hand.",
+  "wikipedia": "The Defenders (miniseries)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "punisher-netflix",
+  "title": "The Punisher",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-11-17",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2016–2018 (approx.)",
+  "chrono": 2016.5,
+  "runtime": "2 seasons · 26 episodes",
+  "studio": "Marvel Television / ABC Studios (Netflix)",
+  "directors": [
+   "Steve Lightfoot (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Jon Bernthal",
+    "Frank Castle / Punisher"
+   ],
+   [
+    "Ebon Moss-Bachrach",
+    "David 'Micro' Lieberman"
+   ],
+   [
+    "Ben Barnes",
+    "Billy Russo"
+   ],
+   [
+    "Jason R. Moore",
+    "Curtis Hoyle"
+   ]
+  ],
+  "introduces": [
+   "Curtis Hoyle",
+   "Billy Russo"
+  ],
+  "postCredits": [],
+  "plot": [
+   "Frank Castle's story continues in Daredevil: Born Again and The Punisher: One Last Kill."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 8.4,
+  "rt": 64,
+  "synopsis": "After avenging his family, Frank Castle uncovers a conspiracy that runs deeper than New York's underworld.",
+  "wikipedia": "The Punisher (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "agents-of-shield",
+  "title": "Agents of S.H.I.E.L.D.",
+  "type": "series",
+  "status": "completed",
+  "release": "2013-09-24",
+  "phase": null,
+  "universe": "marvel-tv",
+  "setting": "Runs alongside Phases 2–3",
+  "chrono": null,
+  "runtime": "7 seasons · 136 episodes",
+  "studio": "Marvel Television / ABC Studios",
+  "directors": [
+   "Joss Whedon, Jed Whedon and Maurissa Tancharoen (creators)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Clark Gregg",
+    "Phil Coulson"
+   ],
+   [
+    "Ming-Na Wen",
+    "Melinda May"
+   ],
+   [
+    "Chloe Bennet",
+    "Daisy Johnson / Quake"
+   ]
+  ],
+  "introduces": [
+   "Daisy Johnson",
+   "Melinda May",
+   "Leo Fitz and Jemma Simmons"
+  ],
+  "postCredits": [],
+  "plot": [
+   "Early seasons tie into The Winter Soldier and Age of Ultron; later seasons diverge from the films."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "shield"
+  ],
+  "imdb": 7.5,
+  "synopsis": "A resurrected Phil Coulson leads a small S.H.I.E.L.D. team investigating strange cases.",
+  "wikipedia": "Agents of S.H.I.E.L.D.",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "agent-carter",
+  "title": "Agent Carter",
+  "type": "series",
+  "status": "completed",
+  "release": "2015-01-06",
+  "phase": null,
+  "universe": "marvel-tv",
+  "setting": "1946–1947",
+  "chrono": null,
+  "runtime": "2 seasons · 18 episodes",
+  "studio": "Marvel Television / ABC Studios",
+  "directors": [
+   "Christopher Markus and Stephen McFeely (creators)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hayley Atwell",
+    "Peggy Carter"
+   ],
+   [
+    "James D'Arcy",
+    "Edwin Jarvis"
+   ],
+   [
+    "Dominic Cooper",
+    "Howard Stark"
+   ]
+  ],
+  "introduces": [
+   "Edwin Jarvis"
+  ],
+  "postCredits": [],
+  "plot": [
+   "James D'Arcy's Edwin Jarvis later appears in Avengers: Endgame."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "shield",
+   "captain-america"
+  ],
+  "imdb": 7.9,
+  "synopsis": "After the war, Peggy Carter takes secret missions for Howard Stark while working at the SSR.",
+  "wikipedia": "Agent Carter (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "inhumans",
+  "title": "Inhumans",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-09-29",
+  "phase": null,
+  "universe": "marvel-tv",
+  "setting": "2017",
+  "chrono": null,
+  "runtime": "8 episodes",
+  "studio": "Marvel Television / ABC Studios",
+  "directors": [
+   "Scott Buck (showrunner)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Anson Mount",
+    "Black Bolt"
+   ],
+   [
+    "Serinda Swan",
+    "Medusa"
+   ],
+   [
+    "Iwan Rheon",
+    "Maximus"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Anson Mount plays an Earth-838 variant of Black Bolt in Multiverse of Madness."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "shield"
+  ],
+  "imdb": 4.9,
+  "rt": 11,
+  "synopsis": "The Inhuman royal family is scattered across Hawaii after a coup.",
+  "wikipedia": "Inhumans (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "runaways",
+  "title": "Runaways",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-11-21",
+  "phase": null,
+  "universe": "marvel-tv",
+  "setting": "2017–2019",
+  "chrono": null,
+  "runtime": "3 seasons · 33 episodes",
+  "studio": "Marvel Television / ABC Signature (Hulu)",
+  "directors": [
+   "Josh Schwartz and Stephanie Savage (creators)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Rhenzy Feliz",
+    "Alex Wilder"
+   ],
+   [
+    "Lyrica Okano",
+    "Nico Minoru"
+   ],
+   [
+    "Virginia Gardner",
+    "Karolina Dean"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Crosses over with Cloak & Dagger in its third season."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "shield"
+  ],
+  "imdb": 6.9,
+  "synopsis": "Six teenagers discover their parents are part of a criminal cabal.",
+  "wikipedia": "Runaways (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "cloak-and-dagger",
+  "title": "Cloak & Dagger",
+  "type": "series",
+  "status": "completed",
+  "release": "2018-06-07",
+  "phase": null,
+  "universe": "marvel-tv",
+  "setting": "2017–2018",
+  "chrono": null,
+  "runtime": "2 seasons · 20 episodes",
+  "studio": "Marvel Television / ABC Signature (Freeform)",
+  "directors": [
+   "Joe Pokaski (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Olivia Holt",
+    "Tandy Bowen / Dagger"
+   ],
+   [
+    "Aubrey Joseph",
+    "Tyrone Johnson / Cloak"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Its leads cross over into Runaways season 3."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "shield"
+  ],
+  "imdb": 6.7,
+  "synopsis": "Two New Orleans teenagers discover their powers are linked.",
+  "wikipedia": "Cloak & Dagger (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "helstrom",
+  "title": "Helstrom",
+  "type": "series",
+  "status": "completed",
+  "release": "2020-10-16",
+  "phase": null,
+  "universe": "marvel-tv",
+  "setting": "2020",
+  "chrono": null,
+  "runtime": "10 episodes",
+  "studio": "Marvel Television / ABC Signature (Hulu)",
+  "directors": [
+   "Paul Zbyszewski (creator)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Austen",
+    "Daimon Helstrom"
+   ],
+   [
+    "Sydney Lemmon",
+    "Ana Helstrom"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Released without Marvel branding and contains no connections to other projects."
+  ],
+  "tier": "optional",
+  "storylines": [],
+  "imdb": 6.7,
+  "synopsis": "The children of a serial killer hunt the worst of humanity.",
+  "wikipedia": "Helstrom (TV series)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men-animated-series",
+  "title": "X-Men: The Animated Series",
+  "type": "animated",
+  "status": "completed",
+  "release": "1992-10-31",
+  "phase": null,
+  "universe": "x-men-animated",
+  "setting": "1990s",
+  "chrono": null,
+  "runtime": "5 seasons · 76 episodes",
+  "studio": "Saban / Marvel Entertainment Group",
+  "directors": [
+   "Eric and Julia Lewald (showrunners)"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Cal Dodd",
+    "Wolverine (voice)"
+   ],
+   [
+    "Norm Spencer",
+    "Cyclops (voice)"
+   ],
+   [
+    "Lenore Zann",
+    "Rogue (voice)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Continued by X-Men '97; its theme is quoted in Ms. Marvel, Multiverse of Madness and The Marvels."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 8.5,
+  "synopsis": "The classic 1990s animated adaptation of the X-Men.",
+  "wikipedia": "X-Men: The Animated Series",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men",
+  "title": "X-Men",
+  "type": "movie",
+  "status": "released",
+  "release": "2000-07-14",
+  "phase": null,
+  "universe": "fox-original-timeline",
+  "setting": "Near future",
+  "chrono": null,
+  "runtime": "104 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Bryan Singer"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "Patrick Stewart",
+    "Charles Xavier"
+   ],
+   [
+    "Ian McKellen",
+    "Erik Lehnsherr / Magneto"
+   ],
+   [
+    "Halle Berry",
+    "Storm"
+   ],
+   [
+    "Anna Paquin",
+    "Rogue"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Starts the Fox X-Men universe, later designated Earth-10005."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 7.3,
+  "rt": 82,
+  "synopsis": "Two mutants are drawn into the conflict between Professor X's school and Magneto's Brotherhood.",
+  "wikipedia": "X-Men (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x2",
+  "title": "X2: X-Men United",
+  "type": "movie",
+  "status": "released",
+  "release": "2003-05-02",
+  "phase": null,
+  "universe": "fox-original-timeline",
+  "setting": "Near future",
+  "chrono": null,
+  "runtime": "133 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Bryan Singer"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "Patrick Stewart",
+    "Charles Xavier"
+   ],
+   [
+    "Ian McKellen",
+    "Magneto"
+   ],
+   [
+    "Alan Cumming",
+    "Nightcrawler"
+   ],
+   [
+    "Brian Cox",
+    "William Stryker"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Alan Cumming's Nightcrawler is announced to return in Avengers: Doomsday."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 7.4,
+  "rt": 85,
+  "synopsis": "The X-Men and the Brotherhood unite against a military scientist with a plan to wipe out mutants.",
+  "wikipedia": "X2 (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men-last-stand",
+  "title": "X-Men: The Last Stand",
+  "type": "movie",
+  "status": "released",
+  "release": "2006-05-26",
+  "phase": null,
+  "universe": "fox-original-timeline",
+  "setting": "Near future",
+  "chrono": null,
+  "runtime": "104 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Brett Ratner"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "Famke Janssen",
+    "Jean Grey / Phoenix"
+   ],
+   [
+    "Kelsey Grammer",
+    "Hank McCoy / Beast"
+   ],
+   [
+    "Halle Berry",
+    "Storm"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Moira MacTaggert finds a comatose patient speaking with Xavier's voice."
+  ],
+  "plot": [
+   "Kelsey Grammer's Beast returns in The Marvels' post-credits scene."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 6.6,
+  "rt": 57,
+  "synopsis": "A 'cure' for mutation and the return of Jean Grey push the mutant conflict to open war.",
+  "wikipedia": "X-Men: The Last Stand",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men-origins-wolverine",
+  "title": "X-Men Origins: Wolverine",
+  "type": "movie",
+  "status": "released",
+  "release": "2009-05-01",
+  "phase": null,
+  "universe": "fox-original-timeline",
+  "setting": "1845–1979",
+  "chrono": null,
+  "runtime": "107 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Gavin Hood"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "Liev Schreiber",
+    "Victor Creed"
+   ],
+   [
+    "Ryan Reynolds",
+    "Wade Wilson"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Ryan Reynolds's first, much-mocked version of Wade Wilson; Deadpool & Wolverine jokes about it directly."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 6.5,
+  "rt": 38,
+  "synopsis": "The story of how Logan got his adamantium skeleton.",
+  "wikipedia": "X-Men Origins: Wolverine",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men-first-class",
+  "title": "X-Men: First Class",
+  "type": "movie",
+  "status": "released",
+  "release": "2011-06-03",
+  "phase": null,
+  "universe": "fox-shared-history",
+  "setting": "1962",
+  "chrono": null,
+  "runtime": "132 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Matthew Vaughn"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "James McAvoy",
+    "Charles Xavier"
+   ],
+   [
+    "Michael Fassbender",
+    "Erik Lehnsherr"
+   ],
+   [
+    "Jennifer Lawrence",
+    "Raven / Mystique"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Prequel showing how Xavier and Magneto met and fell out."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 7.7,
+  "rt": 86,
+  "synopsis": "In 1962, Charles Xavier and Erik Lehnsherr assemble the first team of mutants.",
+  "wikipedia": "X-Men: First Class",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "the-wolverine",
+  "title": "The Wolverine",
+  "type": "movie",
+  "status": "released",
+  "release": "2013-07-26",
+  "phase": null,
+  "universe": "fox-original-timeline",
+  "setting": "After The Last Stand",
+  "chrono": null,
+  "runtime": "126 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "James Mangold"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "Tao Okamoto",
+    "Mariko Yashida"
+   ],
+   [
+    "Rila Fukushima",
+    "Yukio"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Xavier and Magneto warn Logan of a coming threat, leading into Days of Future Past."
+  ],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 6.7,
+  "rt": 71,
+  "synopsis": "A haunted Logan travels to Japan and is offered the chance to give up his immortality.",
+  "wikipedia": "The Wolverine (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "days-of-future-past",
+  "title": "X-Men: Days of Future Past",
+  "type": "movie",
+  "status": "released",
+  "release": "2014-05-23",
+  "phase": null,
+  "universe": "fox-shared-history",
+  "setting": "1973 and 2023",
+  "chrono": null,
+  "runtime": "131 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Bryan Singer"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "James McAvoy",
+    "Charles Xavier"
+   ],
+   [
+    "Michael Fassbender",
+    "Magneto"
+   ],
+   [
+    "Jennifer Lawrence",
+    "Mystique"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "A young Apocalypse builds the pyramids."
+  ],
+  "plot": [
+   "Rewrites the Fox timeline, merging the original and prequel casts."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 7.9,
+  "rt": 90,
+  "synopsis": "Wolverine's mind is sent back to 1973 to prevent a future where mutants are hunted to extinction.",
+  "wikipedia": "X-Men: Days of Future Past",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men-apocalypse",
+  "title": "X-Men: Apocalypse",
+  "type": "movie",
+  "status": "released",
+  "release": "2016-05-27",
+  "phase": null,
+  "universe": "earth-10005",
+  "setting": "1983",
+  "chrono": null,
+  "runtime": "144 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Bryan Singer"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "James McAvoy",
+    "Charles Xavier"
+   ],
+   [
+    "Michael Fassbender",
+    "Magneto"
+   ],
+   [
+    "Oscar Isaac",
+    "Apocalypse"
+   ],
+   [
+    "Sophie Turner",
+    "Jean Grey"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Essex Corp collects a vial of Weapon X blood."
+  ],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 6.9,
+  "rt": 47,
+  "synopsis": "The first mutant awakens in 1983 and decides the world needs cleansing.",
+  "wikipedia": "X-Men: Apocalypse",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "dark-phoenix",
+  "title": "Dark Phoenix",
+  "type": "movie",
+  "status": "released",
+  "release": "2019-06-07",
+  "phase": null,
+  "universe": "earth-10005",
+  "setting": "1992",
+  "chrono": null,
+  "runtime": "114 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Simon Kinberg"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Sophie Turner",
+    "Jean Grey"
+   ],
+   [
+    "James McAvoy",
+    "Charles Xavier"
+   ],
+   [
+    "Michael Fassbender",
+    "Magneto"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Final film of the main Fox X-Men series."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 5.7,
+  "rt": 22,
+  "synopsis": "A rescue mission in space leaves Jean Grey with a power she can't control.",
+  "wikipedia": "Dark Phoenix (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "deadpool",
+  "title": "Deadpool",
+  "type": "movie",
+  "status": "released",
+  "release": "2016-02-12",
+  "phase": null,
+  "universe": "earth-10005",
+  "setting": "2016",
+  "chrono": null,
+  "runtime": "108 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Tim Miller"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ryan Reynolds",
+    "Wade Wilson / Deadpool"
+   ],
+   [
+    "Morena Baccarin",
+    "Vanessa"
+   ],
+   [
+    "Ed Skrein",
+    "Ajax"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Deadpool, in a bathrobe, announces Cable for the sequel."
+  ],
+  "plot": [
+   "Wade Wilson's story continues into Deadpool & Wolverine."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 8,
+  "rt": 85,
+  "synopsis": "A mercenary with a terminal diagnosis undergoes an experiment that leaves him unkillable and disfigured.",
+  "wikipedia": "Deadpool (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "deadpool-2",
+  "title": "Deadpool 2",
+  "type": "movie",
+  "status": "released",
+  "release": "2018-05-18",
+  "phase": null,
+  "universe": "earth-10005",
+  "setting": "2018",
+  "chrono": null,
+  "runtime": "119 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "David Leitch"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ryan Reynolds",
+    "Wade Wilson / Deadpool"
+   ],
+   [
+    "Josh Brolin",
+    "Cable"
+   ],
+   [
+    "Zazie Beetz",
+    "Domino"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Deadpool uses Cable's time-travel device to tidy up the timeline."
+  ],
+  "plot": [
+   "The time-travel device and Wade's supporting cast carry into Deadpool & Wolverine."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 7.6,
+  "rt": 84,
+  "synopsis": "Deadpool forms a team to protect a young mutant from a time-travelling soldier.",
+  "wikipedia": "Deadpool 2",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "logan",
+  "title": "Logan",
+  "type": "movie",
+  "status": "released",
+  "release": "2017-03-03",
+  "phase": null,
+  "universe": "fox-logan-future",
+  "setting": "2029",
+  "chrono": null,
+  "runtime": "137 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "James Mangold"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hugh Jackman",
+    "Logan"
+   ],
+   [
+    "Patrick Stewart",
+    "Charles Xavier"
+   ],
+   [
+    "Dafne Keen",
+    "Laura / X-23"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Logan's death is the premise Deadpool & Wolverine builds on; Dafne Keen returns as Laura."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 8.1,
+  "rt": 93,
+  "synopsis": "An ageing Logan cares for a failing Professor X and is asked to protect a girl who is very like him.",
+  "wikipedia": "Logan (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "new-mutants",
+  "title": "The New Mutants",
+  "type": "movie",
+  "status": "released",
+  "release": "2020-08-28",
+  "phase": null,
+  "universe": "earth-10005",
+  "setting": "Not stated",
+  "chrono": null,
+  "runtime": "94 min",
+  "studio": "20th Century Studios",
+  "directors": [
+   "Josh Boone"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Maisie Williams",
+    "Rahne Sinclair"
+   ],
+   [
+    "Anya Taylor-Joy",
+    "Illyana Rasputin"
+   ],
+   [
+    "Blu Hunt",
+    "Dani Moonstar"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "A loosely connected spin-off of the Fox X-Men films."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "imdb": 5.3,
+  "rt": 36,
+  "synopsis": "Five young mutants held in a secret facility fight to escape.",
+  "wikipedia": "The New Mutants (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "spider-man-2002",
+  "title": "Spider-Man",
+  "type": "movie",
+  "status": "released",
+  "release": "2002-05-03",
+  "phase": null,
+  "universe": "raimi",
+  "setting": "2002",
+  "chrono": null,
+  "runtime": "121 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Sam Raimi"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tobey Maguire",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Willem Dafoe",
+    "Norman Osborn / Green Goblin"
+   ],
+   [
+    "Kirsten Dunst",
+    "Mary Jane Watson"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Willem Dafoe's Green Goblin is pulled into the MCU in No Way Home."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 7.4,
+  "rt": 90,
+  "synopsis": "A bitten high-school student learns that with great power comes great responsibility.",
+  "wikipedia": "Spider-Man (2002 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "spider-man-2",
+  "title": "Spider-Man 2",
+  "type": "movie",
+  "status": "released",
+  "release": "2004-06-30",
+  "phase": null,
+  "universe": "raimi",
+  "setting": "2004",
+  "chrono": null,
+  "runtime": "127 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Sam Raimi"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tobey Maguire",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Alfred Molina",
+    "Otto Octavius"
+   ],
+   [
+    "Kirsten Dunst",
+    "Mary Jane Watson"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Alfred Molina's Doctor Octopus is pulled into the MCU in No Way Home."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 7.5,
+  "rt": 93,
+  "synopsis": "Peter Parker's double life falls apart just as Doctor Octopus rises.",
+  "wikipedia": "Spider-Man 2",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "spider-man-3",
+  "title": "Spider-Man 3",
+  "type": "movie",
+  "status": "released",
+  "release": "2007-05-04",
+  "phase": null,
+  "universe": "raimi",
+  "setting": "2007",
+  "chrono": null,
+  "runtime": "139 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Sam Raimi"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tobey Maguire",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Thomas Haden Church",
+    "Flint Marko / Sandman"
+   ],
+   [
+    "Topher Grace",
+    "Eddie Brock / Venom"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Sandman is pulled into the MCU in No Way Home."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 6.3,
+  "rt": 63,
+  "synopsis": "An alien symbiote amplifies Peter Parker's worst instincts.",
+  "wikipedia": "Spider-Man 3",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "amazing-spider-man",
+  "title": "The Amazing Spider-Man",
+  "type": "movie",
+  "status": "released",
+  "release": "2012-07-03",
+  "phase": null,
+  "universe": "webb",
+  "setting": "2012",
+  "chrono": null,
+  "runtime": "136 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Marc Webb"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Andrew Garfield",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Emma Stone",
+    "Gwen Stacy"
+   ],
+   [
+    "Rhys Ifans",
+    "Curt Connors / Lizard"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "A man in the shadows asks Connors whether Peter knows the truth about his father."
+  ],
+  "plot": [
+   "The Lizard is pulled into the MCU in No Way Home."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 6.9,
+  "rt": 71,
+  "synopsis": "A second screen take on Peter Parker's origin, centred on his missing parents and Gwen Stacy.",
+  "wikipedia": "The Amazing Spider-Man (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "amazing-spider-man-2",
+  "title": "The Amazing Spider-Man 2",
+  "type": "movie",
+  "status": "released",
+  "release": "2014-05-02",
+  "phase": null,
+  "universe": "webb",
+  "setting": "2014",
+  "chrono": null,
+  "runtime": "142 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Marc Webb"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Andrew Garfield",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Emma Stone",
+    "Gwen Stacy"
+   ],
+   [
+    "Jamie Foxx",
+    "Max Dillon / Electro"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Electro is pulled into the MCU in No Way Home, where this Peter's grief over Gwen is addressed."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 6.6,
+  "rt": 51,
+  "synopsis": "Peter Parker faces Electro while Oscorp's secrets close in on him.",
+  "wikipedia": "The Amazing Spider-Man 2",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "venom",
+  "title": "Venom",
+  "type": "movie",
+  "status": "released",
+  "release": "2018-10-05",
+  "phase": null,
+  "universe": "ssu",
+  "setting": "2018",
+  "chrono": null,
+  "runtime": "112 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Ruben Fleischer"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Hardy",
+    "Eddie Brock / Venom"
+   ],
+   [
+    "Michelle Williams",
+    "Anne Weying"
+   ],
+   [
+    "Riz Ahmed",
+    "Carlton Drake"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Eddie interviews Cletus Kasady in prison."
+  ],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 6.6,
+  "rt": 30,
+  "synopsis": "A disgraced journalist bonds with an alien symbiote.",
+  "wikipedia": "Venom (2018 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "venom-let-there-be-carnage",
+  "title": "Venom: Let There Be Carnage",
+  "type": "movie",
+  "status": "released",
+  "release": "2021-10-01",
+  "phase": null,
+  "universe": "ssu",
+  "setting": "2021",
+  "chrono": null,
+  "runtime": "97 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Andy Serkis"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Hardy",
+    "Eddie Brock / Venom"
+   ],
+   [
+    "Woody Harrelson",
+    "Cletus Kasady / Carnage"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Eddie and Venom are transported to a hotel room where the MCU's Peter Parker is on television."
+  ],
+  "plot": [
+   "The post-credits scene sends Eddie Brock into the MCU, paid off in No Way Home's own post-credits scene."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man",
+   "multiverse"
+  ],
+  "imdb": 5.9,
+  "rt": 57,
+  "synopsis": "Eddie and Venom's uneasy partnership is tested by a serial killer with a symbiote of his own.",
+  "wikipedia": "Venom: Let There Be Carnage",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "venom-the-last-dance",
+  "title": "Venom: The Last Dance",
+  "type": "movie",
+  "status": "released",
+  "release": "2024-10-25",
+  "phase": null,
+  "universe": "ssu",
+  "setting": "2024",
+  "chrono": null,
+  "runtime": "109 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Kelly Marcel"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Hardy",
+    "Eddie Brock / Venom"
+   ],
+   [
+    "Chiwetel Ejiofor",
+    "Rex Strickland"
+   ],
+   [
+    "Juno Temple",
+    "Teddy Payne"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Knull vows that he is coming."
+  ],
+  "plot": [
+   "Opens with Eddie returning from the bar seen in No Way Home's post-credits scene."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man",
+   "multiverse"
+  ],
+  "imdb": 6,
+  "rt": 41,
+  "synopsis": "On the run from two worlds, Eddie and Venom face a final choice.",
+  "wikipedia": "Venom: The Last Dance",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "morbius",
+  "title": "Morbius",
+  "type": "movie",
+  "status": "released",
+  "release": "2022-04-01",
+  "phase": null,
+  "universe": "ssu",
+  "setting": "2022",
+  "chrono": null,
+  "runtime": "104 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Daniel Espinosa"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Jared Leto",
+    "Michael Morbius"
+   ],
+   [
+    "Matt Smith",
+    "Milo"
+   ],
+   [
+    "Michael Keaton",
+    "Adrian Toomes"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Adrian Toomes from Homecoming appears in this universe and proposes a team-up."
+  ],
+  "plot": [
+   "Michael Keaton's Vulture is moved out of the MCU by the spell in No Way Home."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man",
+   "multiverse"
+  ],
+  "imdb": 5.1,
+  "rt": 15,
+  "synopsis": "A biochemist's attempt to cure his blood disease turns him into a living vampire.",
+  "wikipedia": "Morbius (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "madame-web",
+  "title": "Madame Web",
+  "type": "movie",
+  "status": "released",
+  "release": "2024-02-14",
+  "phase": null,
+  "universe": "ssu",
+  "setting": "2003",
+  "chrono": null,
+  "runtime": "116 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "S.J. Clarkson"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Dakota Johnson",
+    "Cassandra Webb"
+   ],
+   [
+    "Sydney Sweeney",
+    "Julia Cornwall"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 4,
+  "rt": 11,
+  "synopsis": "A paramedic who can glimpse the future protects three young women from a killer.",
+  "wikipedia": "Madame Web (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "kraven-the-hunter",
+  "title": "Kraven the Hunter",
+  "type": "movie",
+  "status": "released",
+  "release": "2024-12-13",
+  "phase": null,
+  "universe": "ssu",
+  "setting": "2024",
+  "chrono": null,
+  "runtime": "127 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "J.C. Chandor"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Aaron Taylor-Johnson",
+    "Sergei Kravinoff / Kraven"
+   ],
+   [
+    "Russell Crowe",
+    "Nikolai Kravinoff"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "imdb": 5.4,
+  "rt": 15,
+  "synopsis": "The son of a crime lord becomes the world's greatest hunter.",
+  "wikipedia": "Kraven the Hunter (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "into-the-spider-verse",
+  "title": "Spider-Man: Into the Spider-Verse",
+  "type": "animated",
+  "status": "released",
+  "release": "2018-12-14",
+  "phase": null,
+  "universe": "spider-verse",
+  "setting": "Earth-1610",
+  "chrono": null,
+  "runtime": "117 min",
+  "studio": "Sony Pictures Animation",
+  "directors": [
+   "Bob Persichetti",
+   "Peter Ramsey",
+   "Rodney Rothman"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Shameik Moore",
+    "Miles Morales (voice)"
+   ],
+   [
+    "Jake Johnson",
+    "Peter B. Parker (voice)"
+   ],
+   [
+    "Hailee Steinfeld",
+    "Gwen Stacy (voice)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Miguel O'Hara travels to the universe of the 1967 cartoon."
+  ],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man",
+   "multiverse"
+  ],
+  "imdb": 8.4,
+  "rt": 97,
+  "synopsis": "Brooklyn teenager Miles Morales becomes Spider-Man and meets his counterparts from other universes.",
+  "wikipedia": "Spider-Man: Into the Spider-Verse",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "across-the-spider-verse",
+  "title": "Spider-Man: Across the Spider-Verse",
+  "type": "animated",
+  "status": "released",
+  "release": "2023-06-02",
+  "phase": null,
+  "universe": "spider-verse",
+  "setting": "Earth-1610 and beyond",
+  "chrono": null,
+  "runtime": "140 min",
+  "studio": "Sony Pictures Animation",
+  "directors": [
+   "Joaquim Dos Santos",
+   "Kemp Powers",
+   "Justin K. Thompson"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Shameik Moore",
+    "Miles Morales (voice)"
+   ],
+   [
+    "Hailee Steinfeld",
+    "Gwen Stacy (voice)"
+   ],
+   [
+    "Oscar Isaac",
+    "Miguel O'Hara (voice)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Refers to the events of No Way Home in dialogue and shows a live-action Aaron Davis played by Donald Glover, who had the role in Homecoming."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "spider-man",
+   "multiverse"
+  ],
+  "imdb": 8.5,
+  "rt": 95,
+  "synopsis": "Miles Morales clashes with a society of Spider-People over how to protect the multiverse.",
+  "wikipedia": "Spider-Man: Across the Spider-Verse",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "blade",
+  "title": "Blade",
+  "type": "movie",
+  "status": "released",
+  "release": "1998-08-21",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "1998",
+  "chrono": null,
+  "runtime": "120 min",
+  "studio": "New Line Cinema",
+  "directors": [
+   "Stephen Norrington"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Wesley Snipes",
+    "Blade"
+   ],
+   [
+    "Stephen Dorff",
+    "Deacon Frost"
+   ],
+   [
+    "Kris Kristofferson",
+    "Whistler"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Wesley Snipes returns as Blade in Deadpool & Wolverine."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "imdb": 7.1,
+  "rt": 59,
+  "synopsis": "A half-vampire hunter wages war on the vampire underworld.",
+  "wikipedia": "Blade (1998 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "blade-ii",
+  "title": "Blade II",
+  "type": "movie",
+  "status": "released",
+  "release": "2002-03-22",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2002",
+  "chrono": null,
+  "runtime": "117 min",
+  "studio": "New Line Cinema",
+  "directors": [
+   "Guillermo del Toro"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Wesley Snipes",
+    "Blade"
+   ],
+   [
+    "Ron Perlman",
+    "Reinhardt"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "imdb": 6.7,
+  "rt": 57,
+  "synopsis": "Blade forms an uneasy alliance with vampires against a new breed of predator.",
+  "wikipedia": "Blade II",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "blade-trinity",
+  "title": "Blade: Trinity",
+  "type": "movie",
+  "status": "released",
+  "release": "2004-12-08",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2004",
+  "chrono": null,
+  "runtime": "113 min",
+  "studio": "New Line Cinema",
+  "directors": [
+   "David S. Goyer"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Wesley Snipes",
+    "Blade"
+   ],
+   [
+    "Ryan Reynolds",
+    "Hannibal King"
+   ],
+   [
+    "Jessica Biel",
+    "Abigail Whistler"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "imdb": 5.8,
+  "rt": 24,
+  "synopsis": "Framed for murder, Blade teams up with the Nightstalkers against Dracula.",
+  "wikipedia": "Blade: Trinity",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "daredevil-2003",
+  "title": "Daredevil",
+  "type": "movie",
+  "status": "released",
+  "release": "2003-02-14",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2003",
+  "chrono": null,
+  "runtime": "103 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Mark Steven Johnson"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ben Affleck",
+    "Matt Murdock / Daredevil"
+   ],
+   [
+    "Jennifer Garner",
+    "Elektra Natchios"
+   ],
+   [
+    "Michael Clarke Duncan",
+    "Wilson Fisk"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Jennifer Garner returns as Elektra in Deadpool & Wolverine."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 5.3,
+  "rt": 43,
+  "synopsis": "A blind lawyer avenges his father as the masked Daredevil.",
+  "wikipedia": "Daredevil (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "elektra",
+  "title": "Elektra",
+  "type": "movie",
+  "status": "released",
+  "release": "2005-01-14",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2005",
+  "chrono": null,
+  "runtime": "97 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Rob Bowman"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Jennifer Garner",
+    "Elektra Natchios"
+   ],
+   [
+    "Terence Stamp",
+    "Stick"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 4.7,
+  "rt": 11,
+  "synopsis": "A resurrected assassin protects the family she was hired to kill.",
+  "wikipedia": "Elektra (2005 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "hulk-2003",
+  "title": "Hulk",
+  "type": "movie",
+  "status": "released",
+  "release": "2003-06-20",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2003",
+  "chrono": null,
+  "runtime": "138 min",
+  "studio": "Universal Pictures",
+  "directors": [
+   "Ang Lee"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Eric Bana",
+    "Bruce Banner"
+   ],
+   [
+    "Jennifer Connelly",
+    "Betty Ross"
+   ],
+   [
+    "Sam Elliott",
+    "Thaddeus Ross"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Not connected to The Incredible Hulk (2008), which restarted the story."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "hulk"
+  ],
+  "imdb": 5.6,
+  "rt": 62,
+  "synopsis": "A geneticist's repressed past surfaces when a lab accident unleashes the Hulk.",
+  "wikipedia": "Hulk (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "ghost-rider",
+  "title": "Ghost Rider",
+  "type": "movie",
+  "status": "released",
+  "release": "2007-02-16",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2007",
+  "chrono": null,
+  "runtime": "110 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Mark Steven Johnson"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Nicolas Cage",
+    "Johnny Blaze / Ghost Rider"
+   ],
+   [
+    "Eva Mendes",
+    "Roxanne Simpson"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "imdb": 5.3,
+  "rt": 27,
+  "synopsis": "A stunt rider who sold his soul becomes the devil's bounty hunter.",
+  "wikipedia": "Ghost Rider (2007 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "ghost-rider-spirit-of-vengeance",
+  "title": "Ghost Rider: Spirit of Vengeance",
+  "type": "movie",
+  "status": "released",
+  "release": "2012-02-17",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2012",
+  "chrono": null,
+  "runtime": "95 min",
+  "studio": "Columbia Pictures",
+  "directors": [
+   "Mark Neveldine",
+   "Brian Taylor"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Nicolas Cage",
+    "Johnny Blaze / Ghost Rider"
+   ],
+   [
+    "Idris Elba",
+    "Moreau"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "imdb": 4.3,
+  "rt": 19,
+  "synopsis": "Johnny Blaze is asked to protect a boy the devil wants as a vessel.",
+  "wikipedia": "Ghost Rider: Spirit of Vengeance",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "punisher-2004",
+  "title": "The Punisher",
+  "type": "movie",
+  "status": "released",
+  "release": "2004-04-16",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2004",
+  "chrono": null,
+  "runtime": "123 min",
+  "studio": "Lionsgate",
+  "directors": [
+   "Jonathan Hensleigh"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Thomas Jane",
+    "Frank Castle"
+   ],
+   [
+    "John Travolta",
+    "Howard Saint"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 6.4,
+  "rt": 29,
+  "synopsis": "An FBI agent whose family is murdered becomes a one-man war on crime.",
+  "wikipedia": "The Punisher (2004 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "punisher-war-zone",
+  "title": "Punisher: War Zone",
+  "type": "movie",
+  "status": "released",
+  "release": "2008-12-05",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2008",
+  "chrono": null,
+  "runtime": "103 min",
+  "studio": "Lionsgate",
+  "directors": [
+   "Lexi Alexander"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ray Stevenson",
+    "Frank Castle"
+   ],
+   [
+    "Dominic West",
+    "Jigsaw"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "imdb": 5.9,
+  "rt": 29,
+  "synopsis": "Frank Castle faces the disfigured mobster Jigsaw.",
+  "wikipedia": "Punisher: War Zone",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "fantastic-four-2005",
+  "title": "Fantastic Four",
+  "type": "movie",
+  "status": "released",
+  "release": "2005-07-08",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2005",
+  "chrono": null,
+  "runtime": "106 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Tim Story"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ioan Gruffudd",
+    "Reed Richards"
+   ],
+   [
+    "Jessica Alba",
+    "Sue Storm"
+   ],
+   [
+    "Chris Evans",
+    "Johnny Storm"
+   ],
+   [
+    "Michael Chiklis",
+    "Ben Grimm"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [
+   "Chris Evans returns as this Johnny Storm in Deadpool & Wolverine."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "fantastic-four"
+  ],
+  "imdb": 5.7,
+  "rt": 28,
+  "synopsis": "Four astronauts gain powers after exposure to a cosmic storm.",
+  "wikipedia": "Fantastic Four (2005 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "rise-of-the-silver-surfer",
+  "title": "Fantastic Four: Rise of the Silver Surfer",
+  "type": "movie",
+  "status": "released",
+  "release": "2007-06-15",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2007",
+  "chrono": null,
+  "runtime": "92 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Tim Story"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ioan Gruffudd",
+    "Reed Richards"
+   ],
+   [
+    "Jessica Alba",
+    "Sue Storm"
+   ],
+   [
+    "Chris Evans",
+    "Johnny Storm"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "fantastic-four"
+  ],
+  "imdb": 5.6,
+  "rt": 37,
+  "synopsis": "The team meets the herald of a world-devouring force.",
+  "wikipedia": "Fantastic Four: Rise of the Silver Surfer",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "fantastic-four-2015",
+  "title": "Fantastic Four",
+  "type": "movie",
+  "status": "released",
+  "release": "2015-08-07",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "2015",
+  "chrono": null,
+  "runtime": "100 min",
+  "studio": "20th Century Fox",
+  "directors": [
+   "Josh Trank"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Miles Teller",
+    "Reed Richards"
+   ],
+   [
+    "Kate Mara",
+    "Sue Storm"
+   ],
+   [
+    "Michael B. Jordan",
+    "Johnny Storm"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "fantastic-four"
+  ],
+  "imdb": 4.3,
+  "rt": 9,
+  "synopsis": "Four young scientists are transformed by a trip to another dimension.",
+  "wikipedia": "Fantastic Four (2015 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "spider-noir",
+  "title": "Spider-Noir",
+  "type": "series",
+  "status": "completed",
+  "release": "2026-05-25",
+  "phase": null,
+  "universe": "noir",
+  "setting": "1930s New York",
+  "chrono": null,
+  "runtime": "8 episodes",
+  "studio": "Sony Pictures Television (MGM+; Prime Video internationally)",
+  "directors": [],
+  "writers": [],
+  "showrunners": [
+   "Oren Uziel",
+   "Steve Lightfoot"
+  ],
+  "cast": [
+   [
+    "Nicolas Cage",
+    "Spider-Noir"
+   ],
+   [
+    "Lamorne Morris",
+    "Robbie Robertson"
+   ],
+   [
+    "Brendan Gleeson",
+    "Silvermane"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "synopsis": "A down-on-his-luck private investigator in 1930s New York is forced to confront his past as the city's only superhero.",
+  "wikipedia": "Spider-Noir",
+  "sources": [
+   "spider-noir-wiki",
+   "spider-noir-tvinsider",
+   "spider-noir-wrap-cast"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "legion",
+  "title": "Legion",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-02-08",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "Not stated",
+  "chrono": null,
+  "runtime": "3 seasons · 27 episodes",
+  "studio": "FX Productions / Marvel Television",
+  "directors": [],
+  "writers": [],
+  "showrunners": [
+   "Noah Hawley"
+  ],
+  "cast": [
+   [
+    "Dan Stevens",
+    "David Haller"
+   ],
+   [
+    "Rachel Keller",
+    "Syd Barrett"
+   ],
+   [
+    "Aubrey Plaza",
+    "Lenny Busker"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "synopsis": "A man diagnosed with schizophrenia discovers he may be one of the most powerful mutants alive.",
+  "wikipedia": "Legion (TV series)",
+  "sources": [
+   "legion-wiki"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "the-gifted",
+  "title": "The Gifted",
+  "type": "series",
+  "status": "completed",
+  "release": "2017-10-02",
+  "phase": null,
+  "universe": "legacy",
+  "setting": "A world where the X-Men have disappeared",
+  "chrono": null,
+  "runtime": "2 seasons · 29 episodes",
+  "studio": "20th Century Fox Television / Marvel Television",
+  "directors": [],
+  "writers": [],
+  "showrunners": [
+   "Matt Nix"
+  ],
+  "cast": [
+   [
+    "Stephen Moyer",
+    "Reed Strucker"
+   ],
+   [
+    "Amy Acker",
+    "Caitlin Strucker"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "synopsis": "A family goes on the run after discovering their children's mutant abilities.",
+  "wikipedia": "The Gifted (American TV series)",
+  "sources": [
+   "gifted-wiki"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "id": "infinity-saga",
+  "name": "The Infinity Saga",
+  "description": "Phases 1–3: the rise of the Avengers and the war with Thanos."
+ },
+ {
+  "id": "multiverse-saga",
+  "name": "The Multiverse Saga",
+  "description": "Phases 4–6: the multiverse opens, leading to Avengers: Doomsday and Secret Wars."
+ },
+ {
+  "id": "avengers",
+  "name": "The Avengers",
+  "description": "The team's formation, fracture and successors."
+ },
+ {
+  "id": "infinity-stones",
+  "name": "Infinity Stones",
+  "description": "The six stones Thanos gathers."
+ },
+ {
+  "id": "iron-man",
+  "name": "Iron Man's legacy",
+  "description": "Tony Stark and the people who inherit his technology."
+ },
+ {
+  "id": "captain-america",
+  "name": "Captain America's shield",
+  "description": "Steve Rogers, Bucky Barnes and Sam Wilson."
+ },
+ {
+  "id": "asgard",
+  "name": "Thor and Asgard",
+  "description": "Thor, Loki and the fate of the Asgardians."
+ },
+ {
+  "id": "hulk",
+  "name": "Hulk family",
+  "description": "Bruce Banner, the Ross family and the gamma-powered."
+ },
+ {
+  "id": "cosmic",
+  "name": "Cosmic Marvel",
+  "description": "The Guardians, the Kree, the Skrulls and Captain Marvel."
+ },
+ {
+  "id": "ant-man",
+  "name": "Ant-Man and the Quantum Realm",
+  "description": "The Lang and Pym families."
+ },
+ {
+  "id": "spider-man",
+  "name": "Spider-Man",
+  "description": "Every screen Peter Parker and the characters around him."
+ },
+ {
+  "id": "wakanda",
+  "name": "Wakanda",
+  "description": "The Black Panther mantle and the nation behind it."
+ },
+ {
+  "id": "mystic",
+  "name": "Mystic arts",
+  "description": "Sorcerers, witches and the Darkhold."
+ },
+ {
+  "id": "wanda-vision",
+  "name": "Wanda and Vision",
+  "description": "From Age of Ultron through the WandaVision trilogy."
+ },
+ {
+  "id": "thunderbolts",
+  "name": "Thunderbolts / New Avengers",
+  "description": "Valentina's recruits: Yelena, Walker, Bucky and others."
+ },
+ {
+  "id": "kang-tva",
+  "name": "TVA and Kang",
+  "description": "The Time Variance Authority, He Who Remains and his variants."
+ },
+ {
+  "id": "multiverse",
+  "name": "Multiverse crossings",
+  "description": "Stories in which universes collide."
+ },
+ {
+  "id": "mutants",
+  "name": "Mutants and X-Men",
+  "description": "From the Fox films to the MCU's first mutants."
+ },
+ {
+  "id": "fantastic-four",
+  "name": "Fantastic Four",
+  "description": "Marvel's first family in each screen incarnation."
+ },
+ {
+  "id": "street-level",
+  "name": "Street-level New York",
+  "description": "Daredevil, Kingpin, the Punisher and the Defenders."
+ },
+ {
+  "id": "supernatural",
+  "name": "Monsters and the supernatural",
+  "description": "Moon Knight, Werewolf by Night, Blade and Ghost Rider."
+ },
+ {
+  "id": "shield",
+  "name": "S.H.I.E.L.D. and Marvel Television",
+  "description": "The ABC, Hulu and Freeform era of Marvel Television."
+ },
+ {
+  "id": "wandavision-trilogy",
+  "name": "WandaVision trilogy",
+  "description": "WandaVision, Agatha All Along and VisionQuest: the three-part story Marvel describes as a trilogy.",
+  "ordered": [
+   "wandavision",
+   "agatha-all-along",
+   "visionquest"
+  ]
+ },
+ {
+  "id": "marvel-zombies-saga",
+  "name": "Marvel Zombies",
+  "description": "The zombie reality from What If...? and its yearly specials.",
+  "ordered": [
+   "marvel-zombies",
+   "marvel-zombies-winter-soldier",
+   "marvel-zombies-fist-of-khonshu",
+   "marvel-zombies-last-guardian"
+  ]
+ },
+ {
+  "id": "x-men-97-seasons",
+  "name": "X-Men '97",
+  "description": "The revival of X-Men: The Animated Series, season by season.",
+  "ordered": [
+   "x-men-animated-series",
+   "x-men-97",
+   "x-men-97-season-3",
+   "x-men-97-season-4"
+  ]
+ },
+ {
+  "id": "one-shots",
+  "name": "Marvel One-Shots",
+  "description": "Short films released with the early MCU home-media releases."
+ }
+]

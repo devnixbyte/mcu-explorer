@@ -1,0 +1,235 @@
+{
+ "note": "Earths named in the Spider-Verse films, per Wikipedia's articles on the films (the films were not inspected).",
+ "earths": [
+  {
+   "number": "Earth-1610",
+   "world": null,
+   "who": "Miles Morales / Spider-Man",
+   "films": [
+    "into-the-spider-verse",
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ],
+   "note": "Miles's home; its Peter Parker was killed by the Kingpin.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08",
+   "image": {
+    "src": "/artwork/earths/earth-1610.webp",
+    "file": "File:Miles Morales (Across the Spider-Verse).jpg",
+    "page": "https://en.wikipedia.org/wiki/File%3AMiles_Morales_(Across_the_Spider-Verse).jpg",
+    "width": 316,
+    "height": 316,
+    "kind": "character",
+    "license": "Non-free; used on Wikipedia under fair use to identify the character",
+    "verified": "2026-12-08",
+    "check": "Visual check: Miles Morales as he appears in Across the Spider-Verse."
+   }
+  },
+  {
+   "number": "Earth-616B",
+   "world": null,
+   "who": "Peter B. Parker / Spider-Man",
+   "films": [
+    "into-the-spider-verse",
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ],
+   "note": "Miles's mentor, an older Spider-Man, now married to Mary Jane with a daughter, Mayday.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  },
+  {
+   "number": "Earth-67",
+   "world": null,
+   "who": "The Spider-Man of the 1967 cartoon",
+   "films": [
+    "into-the-spider-verse"
+   ],
+   "note": "The post-credits scene: Miguel O'Hara visits and argues with its Spider-Man.",
+   "source": "wiki-itsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08",
+   "image": {
+    "src": "/artwork/earths/earth-67.webp",
+    "file": "File:Spiderman1967.jpg",
+    "page": "https://en.wikipedia.org/wiki/File%3ASpiderman1967.jpg",
+    "width": 369,
+    "height": 258,
+    "kind": "title-card",
+    "license": "Non-free; used on Wikipedia under fair use to identify the character",
+    "verified": "2026-12-08",
+    "check": "Visual check: The title card of the 1967 Spider-Man cartoon."
+   }
+  },
+  {
+   "number": "Earth-65",
+   "world": null,
+   "who": "Gwen Stacy / Spider-Woman",
+   "films": [
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ],
+   "note": "Gwen is a wanted fugitive here after her Peter Parker died as the Lizard. Drawn like impressionistic watercolour.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08",
+   "image": {
+    "src": "/artwork/earths/earth-65.webp",
+    "file": "File:Gwen Stacy (Spider-Woman) from Across the Spider-Verse.png",
+    "page": "https://en.wikipedia.org/wiki/File%3AGwen_Stacy_(Spider-Woman)_from_Across_the_Spider-Verse.png",
+    "width": 265,
+    "height": 376,
+    "kind": "character",
+    "license": "Non-free; used on Wikipedia under fair use to identify the character",
+    "verified": "2026-12-08",
+    "check": "Visual check: Gwen Stacy as Spider-Woman in Across the Spider-Verse."
+   }
+  },
+  {
+   "number": "Earth-50101",
+   "world": "Mumbattan",
+   "who": "Pavitr Prabhakar / Spider-Man India",
+   "films": [
+    "across-the-spider-verse"
+   ],
+   "note": "A blend of Mumbai and Manhattan, the first alternate Earth Miles and Gwen visit together.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08",
+   "image": {
+    "src": "/artwork/earths/earth-50101.webp",
+    "file": "File:Spider-Man (Pavitr Prabhakar) Film Character.jpeg",
+    "page": "https://en.wikipedia.org/wiki/File%3ASpider-Man_(Pavitr_Prabhakar)_Film_Character.jpeg",
+    "width": 316,
+    "height": 316,
+    "kind": "character",
+    "license": "Non-free; used on Wikipedia under fair use to identify the character",
+    "verified": "2026-12-08",
+    "check": "Visual check: Pavitr Prabhakar swinging over Mumbattan, from the film."
+   }
+  },
+  {
+   "number": "Earth-138",
+   "world": null,
+   "who": "Hobie Brown / Spider-Punk",
+   "films": [
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ],
+   "note": "A punk-rock Spider-Man who fights with his guitar.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08",
+   "image": {
+    "src": "/artwork/earths/earth-138.webp",
+    "file": "File:Hobie Brown (Across the Spider-Verse).jpg",
+    "page": "https://en.wikipedia.org/wiki/File%3AHobie_Brown_(Across_the_Spider-Verse).jpg",
+    "width": 276,
+    "height": 362,
+    "kind": "character",
+    "license": "Non-free; used on Wikipedia under fair use to identify the character",
+    "verified": "2026-12-08",
+    "check": "Visual check: Hobie Brown as he appears in Across the Spider-Verse."
+   }
+  },
+  {
+   "number": "Earth-928",
+   "world": "Nueva York",
+   "who": "Miguel O'Hara / Spider-Man 2099",
+   "films": [
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ],
+   "note": "Set in 2099; home of the Spider-Society that Miguel leads.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  },
+  {
+   "number": "Earth-332",
+   "world": null,
+   "who": "Jessica Drew / Spider-Woman",
+   "films": [
+    "across-the-spider-verse"
+   ],
+   "note": "Miguel's right hand, who rides a motorcycle.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  },
+  {
+   "number": "Earth-22191",
+   "world": null,
+   "who": "Margo Kess / Spider-Byte",
+   "films": [
+    "across-the-spider-verse"
+   ],
+   "note": "Margo operates a virtual avatar from her home reality.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08",
+   "image": {
+    "src": "/artwork/earths/earth-22191.webp",
+    "file": "File:Margo Kess (Across the Spider-Verse).png",
+    "page": "https://en.wikipedia.org/wiki/File%3AMargo_Kess_(Across_the_Spider-Verse).png",
+    "width": 358,
+    "height": 278,
+    "kind": "character",
+    "license": "Non-free; used on Wikipedia under fair use to identify the character",
+    "verified": "2026-12-08",
+    "check": "Visual check: Margo Kess as she appears in Across the Spider-Verse."
+   }
+  },
+  {
+   "number": "Earth-13122",
+   "world": null,
+   "who": "Lego Spider-Man",
+   "films": [
+    "across-the-spider-verse"
+   ],
+   "note": "A world made entirely of Lego.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  },
+  {
+   "number": "Earth-688",
+   "world": null,
+   "who": "Mrs. Chen",
+   "films": [
+    "across-the-spider-verse"
+   ],
+   "note": "The store owner from Sony's Spider-Man Universe, which the film identifies as Earth-688.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  },
+  {
+   "number": "Earth-199999",
+   "world": null,
+   "who": "The MCU's Peter Parker and Doctor Strange",
+   "films": [
+    "across-the-spider-verse"
+   ],
+   "note": "Only mentioned: Miguel complains about \"that little nerd back on Earth-199999\".",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  },
+  {
+   "number": "Earth-42",
+   "world": null,
+   "who": "Miles G. Morales / The Prowler",
+   "films": [
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ],
+   "note": "Where the spider that bit Miles came from. With no Spider-Man, Aaron Davis is alive and Miles's father is dead. Beyond the Spider-Verse is largely set here.",
+   "source": "wiki-atsv",
+   "verification": "corroborated",
+   "checked": "2026-12-08"
+  }
+ ]
+}

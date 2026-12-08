@@ -1,0 +1,968 @@
+[
+ {
+  "id": "avengers-doomsday",
+  "title": "Avengers: Doomsday",
+  "type": "movie",
+  "status": "upcoming",
+  "statusNote": "Finished and classified by the BBFC on 3 December 2026; in UK cinemas 16 December, US 18 December",
+  "release": "2026-12-18",
+  "phase": 6,
+  "universe": "earth-616",
+  "setting": "Fourteen months after Thunderbolts*",
+  "chrono": 2028.3,
+  "runtime": "151 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [
+   "Stephen McFeely",
+   "Michael Waldron"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Victor von Doom / Doctor Doom"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers"
+   ],
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Pedro Pascal",
+    "Reed Richards / Mister Fantastic"
+   ],
+   [
+    "Paul Rudd",
+    "Scott Lang / Ant-Man"
+   ],
+   [
+    "Anthony Mackie",
+    "Sam Wilson / Captain America"
+   ],
+   [
+    "Florence Pugh",
+    "Yelena Belova / Black Widow"
+   ],
+   [
+    "Vanessa Kirby",
+    "Sue Storm / Invisible Woman"
+   ],
+   [
+    "Ebon Moss-Bachrach",
+    "Ben Grimm / The Thing"
+   ],
+   [
+    "Wyatt Russell",
+    "John Walker / U.S. Agent"
+   ],
+   [
+    "Channing Tatum",
+    "Remy LeBeau / Gambit"
+   ],
+   [
+    "Simu Liu",
+    "Xu Shang-Chi"
+   ],
+   [
+    "Hayley Atwell",
+    "Peggy Carter"
+   ],
+   [
+    "Tom Hiddleston",
+    "Loki"
+   ],
+   [
+    "James Marsden",
+    "Scott Summers / Cyclops"
+   ],
+   [
+    "Joseph Quinn",
+    "Johnny Storm / Human Torch"
+   ],
+   [
+    "Sebastian Stan",
+    "Bucky Barnes / Winter Soldier"
+   ],
+   [
+    "David Harbour",
+    "Alexei Shostakov / Red Guardian"
+   ],
+   [
+    "Letitia Wright",
+    "Shuri / Black Panther"
+   ],
+   [
+    "Lewis Pullman",
+    "Bob Reynolds / Sentry"
+   ],
+   [
+    "Kelsey Grammer",
+    "Hank McCoy / Beast"
+   ],
+   [
+    "Kathryn Newton",
+    "Cassie Lang"
+   ],
+   [
+    "Danny Ramirez",
+    "Joaquin Torres / Falcon"
+   ],
+   [
+    "Winston Duke",
+    "M'Baku"
+   ],
+   [
+    "Alan Cumming",
+    "Kurt Wagner / Nightcrawler"
+   ],
+   [
+    "Hannah John-Kamen",
+    "Ava Starr / Ghost"
+   ],
+   [
+    "Rebecca Romijn",
+    "Raven Darkhölme / Mystique"
+   ],
+   [
+    "Hailee Steinfeld",
+    "Kate Bishop"
+   ],
+   [
+    "Tenoch Huerta Mejía",
+    "Namor"
+   ],
+   [
+    "Mabel Cadena",
+    "Namora"
+   ],
+   [
+    "Alex Livinalli",
+    "Attuma"
+   ],
+   [
+    "Ian McKellen",
+    "Erik Lehnsherr / Magneto"
+   ],
+   [
+    "Patrick Stewart",
+    "Charles Xavier / Professor X"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "avengers",
+   "multiverse",
+   "fantastic-four",
+   "mutants"
+  ],
+  "synopsis": "Heroes from three universes — the Avengers, Wakandans and New Avengers of Earth-616, the Fantastic Four of Earth-828 and the X-Men of Earth-10005 — converge to face Doctor Doom.",
+  "wikipedia": "Avengers: Doomsday",
+  "sources": [
+   "doomsday-wiki",
+   "doomsday-trailer",
+   "doomsday-final-trailer-movieweb",
+   "doomsday-runtime-joblo",
+   "doomsday-bbfc",
+   "doomsday-steinfeld-cbm"
+  ],
+  "dateHistory": [
+   {
+    "date": "2025-05-02",
+    "source": "doomsday-wiki"
+   },
+   {
+    "date": "2026-05-01",
+    "source": "doomsday-wiki"
+   }
+  ],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "avengers-secret-wars",
+  "title": "Avengers: Secret Wars",
+  "type": "movie",
+  "status": "in-development",
+  "statusNote": "Production status unconfirmed: reports say filming began after SDCC 2026 and paused in August–September; one insider report says principal photography moved to February 2027. Marvel has not confirmed either",
+  "release": "2027-12-17",
+  "phase": 6,
+  "universe": "earth-616",
+  "setting": "Not announced",
+  "chrono": 2029,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [
+   "Michael Waldron",
+   "Stephen McFeely",
+   "Chris McKenna",
+   "Erik Sommers"
+  ],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "avengers",
+   "multiverse"
+  ],
+  "synopsis": "The announced conclusion of the Multiverse Saga, following directly from Avengers: Doomsday.",
+  "wikipedia": null,
+  "sources": [
+   "phase-six-wiki",
+   "secret-wars-gamesradar",
+   "secret-wars-hiatus-murphys"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "daredevil-born-again-s3",
+  "title": "Daredevil: Born Again — Season 3",
+  "type": "series",
+  "status": "post-production",
+  "statusNote": "Final season; filmed March–July 2026. Expected March 2027 (Marvel Television); no exact date announced",
+  "release": null,
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "After season 2",
+  "chrono": 2028.5,
+  "runtime": "8 episodes",
+  "studio": "Marvel Television",
+  "directors": [
+   "Dario Scardapane (showrunner)"
+  ],
+  "writers": [],
+  "showrunners": [
+   "Dario Scardapane"
+  ],
+  "cast": [
+   [
+    "Charlie Cox",
+    "Matt Murdock / Daredevil"
+   ],
+   [
+    "Vincent D'Onofrio",
+    "Wilson Fisk / Kingpin"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "street-level"
+  ],
+  "synopsis": "The third season of Daredevil: Born Again, picking up after Matt Murdock's imprisonment.",
+  "wikipedia": "Daredevil: Born Again season 3",
+  "sources": [
+   "born-again-s3-wiki",
+   "born-again-final-tvguide",
+   "ddba-s3-gamesradar",
+   "nycc-2026-marvel-recap"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "yfnsm-season-2",
+  "title": "Your Friendly Neighborhood Spider-Man — Season 2",
+  "type": "animated",
+  "status": "in-production",
+  "release": "2027-01-13",
+  "phase": null,
+  "universe": "yfnsm",
+  "setting": "Alternate timeline",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios Animation",
+  "directors": [
+   "Jeff Trammell (head writer)"
+  ],
+  "writers": [],
+  "showrunners": [
+   "Jeff Trammell"
+  ],
+  "cast": [
+   [
+    "Hudson Thames",
+    "Peter Parker / Spider-Man (voice)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "synopsis": "The second season of the animated alternate-timeline Spider-Man series.",
+  "wikipedia": "Your Friendly Neighborhood Spider-Man season 2",
+  "sources": [
+   "yfnsm-s2-wiki",
+   "nycc-2026-looper"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "marvel-zombies-winter-soldier",
+  "title": "Marvel Zombies: The Winter Soldier",
+  "type": "animated",
+  "status": "in-production",
+  "statusNote": "Two-part Halloween special, planned for Halloween 2027 (announced at NYCC 2026); no exact date",
+  "release": null,
+  "phase": null,
+  "universe": "what-if",
+  "setting": "Zombie-apocalypse universe",
+  "chrono": null,
+  "runtime": "Two-part special",
+  "studio": "Marvel Studios Animation",
+  "directors": [
+   "Bryan Andrews"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "multiverse"
+  ],
+  "synopsis": "An announced animated follow-up to Marvel Zombies.",
+  "wikipedia": "Marvel Zombies (TV series)",
+  "sources": [
+   "marvel-zombies-wiki",
+   "nycc-2026-looper",
+   "marvel-zombies-specials-cbr",
+   "nycc-2026-marvel-recap"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "x-men-mcu",
+  "title": "X-Men",
+  "type": "movie",
+  "status": "in-development",
+  "statusNote": "Pre-production",
+  "release": "2028-05-05",
+  "phase": null,
+  "universe": "unassigned",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Jake Schreier"
+  ],
+  "writers": [
+   "Michael Lesslie",
+   "Joanna Calo",
+   "Lee Sung Jin"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Sadie Sink",
+    "Jean Grey"
+   ],
+   [
+    "Kit Connor",
+    "Scott Summers / Cyclops"
+   ],
+   [
+    "Christopher Abbott",
+    "Charles Xavier"
+   ],
+   [
+    "Adam Driver",
+    "Nathaniel Essex / Mister Sinister"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "recommended",
+  "storylines": [
+   "mutants"
+  ],
+  "synopsis": "Marvel Studios' first X-Men film, directed by Thunderbolts* filmmaker Jake Schreier.",
+  "wikipedia": "Untitled X-Men film",
+  "sources": [
+   "films-wiki",
+   "d23-2026-thedirect"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "ghost-rider-2028",
+  "title": "Ghost Rider",
+  "type": "movie",
+  "status": "in-development",
+  "statusNote": "Filming expected to begin in 2027 in New York",
+  "release": "2028-07-28",
+  "phase": null,
+  "universe": "unassigned",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Shawn Levy"
+  ],
+  "writers": [
+   "Jonathan Tropper"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ryan Gosling",
+    "Ghost Rider"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "synopsis": "A new Ghost Rider film starring Ryan Gosling.",
+  "wikipedia": "Ghost Rider (2028 film)",
+  "sources": [
+   "films-wiki",
+   "slate-2028"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "black-panther-3",
+  "title": "Black Panther 3",
+  "type": "movie",
+  "status": "in-development",
+  "release": "2028-12-15",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Ryan Coogler"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "David Jonsson",
+    "T'Challa II / Toussaint (adult)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "recommended",
+  "storylines": [
+   "wakanda"
+  ],
+  "synopsis": "Ryan Coogler's third Black Panther film.",
+  "wikipedia": "Black Panther III",
+  "sources": [
+   "bp3-marvel",
+   "films-wiki"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "armor-wars",
+  "title": "Armor Wars",
+  "type": "movie",
+  "status": "in-development",
+  "statusNote": "Development slowed by February 2025",
+  "release": null,
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [],
+  "writers": [
+   "Yassir Lester"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Don Cheadle",
+    "James Rhodes / War Machine"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "iron-man"
+  ],
+  "synopsis": "A long-in-development James Rhodes project, announced as a series in 2020 and redeveloped as a film in 2022.",
+  "wikipedia": "Armor Wars (film)",
+  "sources": [
+   "films-wiki"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "shang-chi-2",
+  "title": "Untitled Shang-Chi sequel",
+  "type": "movie",
+  "status": "in-development",
+  "release": null,
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Destin Daniel Cretton"
+  ],
+  "writers": [
+   "Destin Daniel Cretton",
+   "David Callaham"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Simu Liu",
+    "Xu Shang-Chi"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mystic"
+  ],
+  "synopsis": "A sequel to Shang-Chi and the Legend of the Ten Rings, in development since December 2021.",
+  "wikipedia": "Untitled Shang-Chi and the Legend of the Ten Rings sequel",
+  "sources": [
+   "films-wiki"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "beyond-the-spider-verse",
+  "title": "Spider-Man: Beyond the Spider-Verse",
+  "type": "animated",
+  "status": "in-production",
+  "statusNote": "In production; work-in-progress footage was shown in October 2026 and the first teaser on 4 December. Opens June 18, 2027",
+  "release": "2027-06-18",
+  "phase": null,
+  "universe": "spider-verse",
+  "setting": "Earth-1610 and beyond",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Columbia Pictures / Sony Pictures Animation",
+  "directors": [
+   "Bob Persichetti",
+   "Justin K. Thompson"
+  ],
+  "writers": [
+   "Phil Lord",
+   "Christopher Miller",
+   "David Callaham"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Shameik Moore",
+    "Miles Morales / Spider-Man (voice)"
+   ],
+   [
+    "Oscar Isaac",
+    "Miguel O'Hara / Spider-Man 2099 (voice)"
+   ],
+   [
+    "Hailee Steinfeld",
+    "Gwen Stacy / Spider-Gwen (voice)"
+   ],
+   [
+    "Jharrel Jerome",
+    "Miles G. Morales / The Prowler (voice)"
+   ],
+   [
+    "Jake Johnson",
+    "Peter B. Parker / Spider-Man (voice)"
+   ],
+   [
+    "Nicolas Cage",
+    "Peter Parker / Spider-Man Noir (voice)"
+   ],
+   [
+    "Karan Soni",
+    "Pavitr Prabhakar / Spider-Man India (voice)"
+   ],
+   [
+    "John Mulaney",
+    "Peter Porker / Spider-Ham (voice)"
+   ],
+   [
+    "Daniel Kaluuya",
+    "Hobie Brown / Spider-Punk (voice)"
+   ],
+   [
+    "Kimiko Glenn",
+    "Peni Parker / SP//dr (voice)"
+   ],
+   [
+    "Brian Tyree Henry",
+    "Jefferson Morales (voice)"
+   ],
+   [
+    "Luna Lauren Vélez",
+    "Rio Morales (voice)"
+   ],
+   [
+    "Mahershala Ali",
+    "Aaron Davis (voice)"
+   ],
+   [
+    "Jason Schwartzman",
+    "Dr. Johnathon Ohnn / The Spot (voice)"
+   ],
+   [
+    "Liev Schreiber",
+    "Wilson Fisk / Kingpin (voice)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man",
+   "multiverse"
+  ],
+  "synopsis": "The conclusion of the Spider-Verse trilogy. Hunted by Miguel O'Hara's Spider Society, Miles Morales is trapped in a universe where he meets the Prowler, while his father's life is at stake.",
+  "wikipedia": "Spider-Man: Beyond the Spider-Verse",
+  "sources": [
+   "btsv-wiki",
+   "btsv-thewrap",
+   "btsv-trailer-gizmodo"
+  ],
+  "dateHistory": [
+   {
+    "date": "2027-06-04",
+    "source": "btsv-thewrap"
+   },
+   {
+    "date": "2027-06-25",
+    "source": "btsv-thewrap"
+   }
+  ],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "x-men-97-season-3",
+  "title": "X-Men '97 — Season 3",
+  "type": "animated",
+  "status": "post-production",
+  "statusNote": "Set for 2027; first teaser shown at NYCC 2026. No exact date announced",
+  "release": null,
+  "phase": null,
+  "universe": "x-men-animated",
+  "setting": "1997, animated-series continuity",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios Animation",
+  "directors": [],
+  "writers": [],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "synopsis": "The third season of X-Men '97.",
+  "wikipedia": null,
+  "sources": [
+   "xmen97-s34-gamesradar",
+   "x-men-97-wiki",
+   "xmen97-s3-techradar",
+   "nycc-2026-marvel-recap"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "x-men-97-season-4",
+  "title": "X-Men '97 — Season 4",
+  "type": "animated",
+  "status": "in-production",
+  "statusNote": "Scripts in progress as of SDCC 2026",
+  "release": null,
+  "phase": null,
+  "universe": "x-men-animated",
+  "setting": "1997, animated-series continuity",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios Animation",
+  "directors": [],
+  "writers": [],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "mutants"
+  ],
+  "synopsis": "The fourth season of X-Men '97.",
+  "wikipedia": null,
+  "sources": [
+   "xmen97-s34-gamesradar"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "yfnsm-season-3",
+  "title": "Your Friendly Neighborhood Spider-Man — Season 3",
+  "type": "animated",
+  "status": "in-development",
+  "release": null,
+  "phase": null,
+  "universe": "yfnsm",
+  "setting": "Alternate timeline",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios Animation",
+  "directors": [],
+  "writers": [],
+  "showrunners": [
+   "Jeff Trammell"
+  ],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "spider-man"
+  ],
+  "synopsis": "The third season of the animated alternate-timeline Spider-Man series.",
+  "wikipedia": null,
+  "sources": [
+   "tv-wiki"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "marvel-zombies-fist-of-khonshu",
+  "title": "Marvel Zombies: The Fist of Khonshu",
+  "type": "animated",
+  "status": "in-development",
+  "statusNote": "Two-part Halloween special, planned for Halloween 2028 (announced at NYCC 2026); no exact date",
+  "release": null,
+  "phase": null,
+  "universe": "what-if",
+  "setting": "Zombie-apocalypse universe",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios Animation",
+  "directors": [
+   "Bryan Andrews"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "multiverse",
+   "marvel-zombies-saga"
+  ],
+  "synopsis": "The second of three yearly Marvel Zombies specials.",
+  "wikipedia": "Marvel Zombies (TV series)",
+  "sources": [
+   "marvel-zombies-wiki",
+   "nycc-2026-looper",
+   "marvel-zombies-specials-cbr",
+   "nycc-2026-marvel-recap"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "marvel-zombies-last-guardian",
+  "title": "Marvel Zombies: The Last Guardian",
+  "type": "animated",
+  "status": "in-development",
+  "statusNote": "Two-part Halloween special, planned for Halloween 2029 (announced at NYCC 2026); no exact date",
+  "release": null,
+  "phase": null,
+  "universe": "what-if",
+  "setting": "Zombie-apocalypse universe",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios Animation",
+  "directors": [
+   "Bryan Andrews"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "multiverse",
+   "marvel-zombies-saga"
+  ],
+  "synopsis": "The third of three yearly Marvel Zombies specials.",
+  "wikipedia": "Marvel Zombies (TV series)",
+  "sources": [
+   "marvel-zombies-wiki",
+   "nycc-2026-looper",
+   "marvel-zombies-specials-cbr",
+   "nycc-2026-marvel-recap"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "zodiac",
+  "title": "Zodiac",
+  "type": "series",
+  "status": "in-development",
+  "statusNote": "Filming expected to begin in early 2027 in London",
+  "release": null,
+  "phase": null,
+  "universe": "unassigned",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Television",
+  "directors": [],
+  "writers": [
+   "Amit Cohen",
+   "Ron Leshem"
+  ],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [],
+  "synopsis": "A live-action spy thriller in which two spies chase targets with special abilities.",
+  "wikipedia": "Zodiac (TV series)",
+  "sources": [
+   "tv-wiki",
+   "zodiac-newsbytes",
+   "nycc-2026-looper"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "nova",
+  "title": "Nova (untitled film)",
+  "type": "movie",
+  "status": "in-development",
+  "statusNote": "Early development; reworked from a series that was paused in February 2025",
+  "release": null,
+  "phase": null,
+  "universe": "unassigned",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [],
+  "writers": [
+   "Michael Waldron"
+  ],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "cosmic"
+  ],
+  "synopsis": "A Richard Rider / Nova film in early development.",
+  "wikipedia": "Untitled Nova film",
+  "sources": [
+   "films-wiki",
+   "nova-pause-nerdist"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "blade-mcu",
+  "title": "Blade (Marvel Studios)",
+  "type": "movie",
+  "status": "cancelled",
+  "statusNote": "Removed from Marvel's release calendar. In July 2026 Kevin Feige and Mahershala Ali said the Ali-led film will not go ahead; no formal studio announcement.",
+  "release": null,
+  "phase": null,
+  "universe": "unassigned",
+  "setting": "Not announced",
+  "chrono": null,
+  "runtime": "Not announced",
+  "studio": "Marvel Studios",
+  "directors": [],
+  "writers": [],
+  "showrunners": [],
+  "cast": [],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "supernatural"
+  ],
+  "synopsis": "The planned Marvel Studios Blade film starring Mahershala Ali, announced in 2019.",
+  "wikipedia": "Blade (unproduced film)",
+  "sources": [
+   "blade-gamesradar"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ }
+]

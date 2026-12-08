@@ -1,0 +1,887 @@
+{
+ "about": "Reviews of project artwork: someone looked at the image and confirmed (or rejected) that it is the official artwork of that exact project. A review applies only to the exact image URL reviewed; if the source image changes, the project goes back to unverified.",
+ "projects": {
+  "iron-man": {
+   "url": "https://cdn.marvel.com/content/2x/ironman_lob_crd_01_3.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Iron Man”."
+  },
+  "incredible-hulk": {
+   "url": "https://cdn.marvel.com/content/2x/theincrediblehulk_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Incredible Hulk”."
+  },
+  "iron-man-2": {
+   "url": "https://cdn.marvel.com/content/2x/ironman2_lob_crd_01_3.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Iron Man 2”."
+  },
+  "thor": {
+   "url": "https://cdn.marvel.com/content/2x/thor_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Thor”."
+  },
+  "captain-america-first-avenger": {
+   "url": "https://cdn.marvel.com/content/2x/captainamerica_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Captain America: The First Avenger”."
+  },
+  "the-avengers": {
+   "url": "https://cdn.marvel.com/content/2x/theavengers_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Avengers”."
+  },
+  "iron-man-3": {
+   "url": "https://cdn.marvel.com/content/2x/ironman3_lob_crd_01_10.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Iron Man 3”."
+  },
+  "thor-dark-world": {
+   "url": "https://cdn.marvel.com/content/2x/thorthedarkworld_lob_crd_02_1.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Thor: The Dark World”."
+  },
+  "winter-soldier": {
+   "url": "https://cdn.marvel.com/content/2x/captainamericathewintersoldier_lob_crd_01_1.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Captain America: The Winter Soldier”."
+  },
+  "guardians-of-the-galaxy": {
+   "url": "https://cdn.marvel.com/content/2x/guardiansofthegalaxy_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Guardians of the Galaxy”."
+  },
+  "age-of-ultron": {
+   "url": "https://cdn.marvel.com/content/2x/avengersageofultron_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Avengers: Age of Ultron”."
+  },
+  "ant-man": {
+   "url": "https://cdn.marvel.com/content/2x/ant-man_lob_crd_01_8.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Ant-Man”."
+  },
+  "civil-war": {
+   "url": "https://cdn.marvel.com/content/2x/captainamericacivilwar_lob_crd_01_9.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Captain America: Civil War”."
+  },
+  "doctor-strange": {
+   "url": "https://cdn.marvel.com/content/2x/doctorstrange_lob_crd_01_6.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Doctor Strange”."
+  },
+  "guardians-vol-2": {
+   "url": "https://cdn.marvel.com/content/2x/guardiansofthegalaxyvol.2_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Guardians of the Galaxy Vol. 2”."
+  },
+  "homecoming": {
+   "url": "https://cdn.marvel.com/content/2x/spider-manhomecoming_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man: Homecoming”."
+  },
+  "thor-ragnarok": {
+   "url": "https://cdn.marvel.com/content/2x/thorragnarok_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Thor: Ragnarok”."
+  },
+  "black-panther": {
+   "url": "https://cdn.marvel.com/content/2x/blackpanther_lob_crd_01_4.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Black Panther”."
+  },
+  "infinity-war": {
+   "url": "https://cdn.marvel.com/content/2x/avengersinfinitywar_lob_crd_02_1.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Avengers: Infinity War”."
+  },
+  "ant-man-and-the-wasp": {
+   "url": "https://cdn.marvel.com/content/2x/ant-manthewasp_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Ant-Man and the Wasp”."
+  },
+  "captain-marvel": {
+   "url": "https://cdn.marvel.com/content/2x/captainmarvel_lob_crd_06.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Captain Marvel”."
+  },
+  "endgame": {
+   "url": "https://cdn.marvel.com/content/2x/avengersendgame_lob_crd_05_2.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Avengers: Endgame”."
+  },
+  "far-from-home": {
+   "url": "https://cdn.marvel.com/content/2x/spider-manfarfromhome_lob_crd_04_3.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man: Far From Home”."
+  },
+  "black-widow": {
+   "url": "https://cdn.marvel.com/content/2x/blackwidow_lob_crd_06.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Black Widow”."
+  },
+  "shang-chi": {
+   "url": "https://cdn.marvel.com/content/2x/shangchi_lob_crd_07.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Shang-Chi and the Legend of the Ten Rings”."
+  },
+  "eternals": {
+   "url": "https://cdn.marvel.com/content/2x/eternals_lob_crd_06.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Eternals”."
+  },
+  "no-way-home": {
+   "url": "https://cdn.marvel.com/content/2x/spider-mannowayhome_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man: No Way Home”."
+  },
+  "multiverse-of-madness": {
+   "url": "https://cdn.marvel.com/content/2x/doctorstrangeinthemultiverseofmadness_lob_crd_02_3.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Doctor Strange in the Multiverse of Madness”."
+  },
+  "love-and-thunder": {
+   "url": "https://cdn.marvel.com/content/2x/thorloveandthunder_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Thor: Love and Thunder”."
+  },
+  "wakanda-forever": {
+   "url": "https://cdn.marvel.com/content/2x/blackpantherwakandaforever_lob_crd_06.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Black Panther: Wakanda Forever”."
+  },
+  "quantumania": {
+   "url": "https://cdn.marvel.com/content/2x/antmanandthewaspquantumania_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Ant-Man and the Wasp: Quantumania”."
+  },
+  "guardians-vol-3": {
+   "url": "https://cdn.marvel.com/content/2x/guardiansofthegalaxyvolume3_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Guardians of the Galaxy Vol. 3”."
+  },
+  "the-marvels": {
+   "url": "https://cdn.marvel.com/content/2x/themarvels_lob_crd_05.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Marvels”."
+  },
+  "deadpool-and-wolverine": {
+   "url": "https://cdn.marvel.com/content/2x/deadpoolandwolverine_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Deadpool & Wolverine”."
+  },
+  "brave-new-world": {
+   "url": "https://cdn.marvel.com/content/2x/captainamericabravenewworld_lob_crd_05.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Captain America: Brave New World”."
+  },
+  "thunderbolts": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/9/90/Thunderbolts%2A_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Thunderbolts* poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "fantastic-four-first-steps": {
+   "url": "https://cdn.marvel.com/content/2x/thefantasticfourfirststeps_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Fantastic Four: First Steps”."
+  },
+  "brand-new-day": {
+   "url": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man: Brand New Day”."
+  },
+  "item-47": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Item_47_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Item 47 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "agent-carter-one-shot": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/a/a7/Agent_Carter_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Agent Carter (film) poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "all-hail-the-king": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/9/95/All_Hail_the_King_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:All Hail the King poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "wandavision": {
+   "url": "https://cdn.marvel.com/content/2x/wandavision_lob_crd_06.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “WandaVision”."
+  },
+  "falcon-and-winter-soldier": {
+   "url": "https://cdn.marvel.com/content/2x/falcws_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Falcon and the Winter Soldier”."
+  },
+  "loki": {
+   "url": "https://cdn.marvel.com/content/2x/loki_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Loki”."
+  },
+  "what-if": {
+   "url": "https://cdn.marvel.com/content/2x/whatif_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “What If...?”."
+  },
+  "hawkeye": {
+   "url": "https://cdn.marvel.com/content/2x/hawkeye_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Hawkeye”."
+  },
+  "moon-knight": {
+   "url": "https://cdn.marvel.com/content/2x/moonknight_lob_crd_05.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Moon Knight”."
+  },
+  "ms-marvel": {
+   "url": "https://cdn.marvel.com/content/2x/msmarvel_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Ms. Marvel”."
+  },
+  "she-hulk": {
+   "url": "https://cdn.marvel.com/content/2x/shehulk_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “She-Hulk: Attorney at Law”."
+  },
+  "werewolf-by-night": {
+   "url": "https://cdn.marvel.com/content/2x/werewolfbynight_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Werewolf by Night”."
+  },
+  "guardians-holiday-special": {
+   "url": "https://cdn.marvel.com/content/2x/theguardiansofthegalaxyholidayspecial_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Guardians of the Galaxy Holiday Special”."
+  },
+  "secret-invasion": {
+   "url": "https://cdn.marvel.com/content/2x/secretinvasion_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Secret Invasion”."
+  },
+  "echo": {
+   "url": "https://cdn.marvel.com/content/2x/echo_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Echo”."
+  },
+  "agatha-all-along": {
+   "url": "https://cdn.marvel.com/content/2x/agathaallalong_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Agatha All Along”."
+  },
+  "daredevil-born-again": {
+   "url": "https://cdn.marvel.com/content/2x/daredevilbornagain_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Daredevil: Born Again”."
+  },
+  "ironheart": {
+   "url": "https://cdn.marvel.com/content/2x/ironheart_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Ironheart”."
+  },
+  "punisher-one-last-kill": {
+   "url": "https://cdn.marvel.com/content/2x/thepunisheronelastkill_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Punisher: One Last Kill”."
+  },
+  "visionquest": {
+   "url": "https://cdn.marvel.com/content/2x/visionquest_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “VisionQuest”."
+  },
+  "i-am-groot": {
+   "url": "https://cdn.marvel.com/content/2x/iamgroot_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “I Am Groot”."
+  },
+  "eyes-of-wakanda": {
+   "url": "https://cdn.marvel.com/content/2x/eyesofwakanda_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Eyes of Wakanda”."
+  },
+  "marvel-zombies": {
+   "url": "https://cdn.marvel.com/content/2x/marvelzombies_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Marvel Zombies”."
+  },
+  "your-friendly-neighborhood-spider-man": {
+   "url": "https://cdn.marvel.com/content/2x/yourfriendlyneighborhoodspiderman_lob_crd_03_0.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Your Friendly Neighborhood Spider-Man”."
+  },
+  "x-men-97": {
+   "url": "https://cdn.marvel.com/content/2x/xmen97_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “X-Men '97”."
+  },
+  "daredevil-netflix": {
+   "url": "https://cdn.marvel.com/content/2x/daredevil_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Daredevil”."
+  },
+  "jessica-jones": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/c/c1/Jessica_Jones_season_1_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Jessica Jones season 1 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the season 1 poster’s title text matches this series."
+  },
+  "luke-cage": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/3/37/Luke_Cage_season_1_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Luke Cage season 1 poster.jpeg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the season 1 poster’s title text matches this series."
+  },
+  "iron-fist": {
+   "url": "https://cdn.marvel.com/content/2x/ironfists1_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Iron Fist”."
+  },
+  "the-defenders": {
+   "url": "https://cdn.marvel.com/content/2x/defenderss1_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Defenders”."
+  },
+  "punisher-netflix": {
+   "url": "https://cdn.marvel.com/content/2x/thepunishers1_lob_crd_04.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Punisher”."
+  },
+  "agents-of-shield": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Agents_of_S.H.I.E.L.D._season_1_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Agents of S.H.I.E.L.D. season 1 poster.jpeg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the season 1 poster’s title text matches this series."
+  },
+  "agent-carter": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Agent_Carter_season_1_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Agent Carter season 1 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the season 1 poster’s title text matches this series."
+  },
+  "inhumans": {
+   "url": "https://cdn.marvel.com/content/2x/inhumanss1_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Inhumans”."
+  },
+  "runaways": {
+   "url": "https://cdn.marvel.com/content/2x/runaways_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Runaways”."
+  },
+  "cloak-and-dagger": {
+   "url": "https://cdn.marvel.com/content/2x/cloakanddagger_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Cloak & Dagger”."
+  },
+  "helstrom": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Helstrom_%28TV_series%29_logo.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Helstrom (TV series) logo.jpeg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the title card shows this project’s own title."
+  },
+  "x-men-animated-series": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/X-Men_The_Animated_Series_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:X-Men The Animated Series logo.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the title card shows this project’s own title."
+  },
+  "x-men": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:X-MenfilmPoster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "x2": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/X2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:X2 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "x-men-last-stand": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/1/13/X-Men_The_Last_Stand_2006_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:X-Men The Last Stand 2006 theatrical poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "x-men-origins-wolverine": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/0/08/X-Men_Origins_Wolverine_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:X-Men Origins Wolverine theatrical poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "x-men-first-class": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/5/55/X-MenFirstClassMoviePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:X-MenFirstClassMoviePoster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "the-wolverine": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/7/74/The_Wolverine_posterUS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:The Wolverine posterUS.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "days-of-future-past": {
+   "url": "https://cdn.marvel.com/content/2x/fox_x-mendaysoffuturepast_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “X-Men: Days of Future Past”."
+  },
+  "x-men-apocalypse": {
+   "url": "https://cdn.marvel.com/content/2x/fox_x-menapocalypse_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “X-Men: Apocalypse”."
+  },
+  "dark-phoenix": {
+   "url": "https://cdn.marvel.com/content/2x/darkphoenix_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Dark Phoenix”."
+  },
+  "deadpool": {
+   "url": "https://cdn.marvel.com/content/2x/deadpool_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Deadpool”."
+  },
+  "deadpool-2": {
+   "url": "https://cdn.marvel.com/content/2x/deadpool2_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Deadpool 2”."
+  },
+  "logan": {
+   "url": "https://cdn.marvel.com/content/2x/logan_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Logan”."
+  },
+  "new-mutants": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/TheNewMutantsPoster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:TheNewMutantsPoster.jpeg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "spider-man-2002": {
+   "url": "https://cdn.marvel.com/content/2x/spider-man_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man”."
+  },
+  "spider-man-2": {
+   "url": "https://cdn.marvel.com/content/2x/spider-man2_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man 2”."
+  },
+  "spider-man-3": {
+   "url": "https://cdn.marvel.com/content/2x/spider-man3_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Spider-Man 3”."
+  },
+  "amazing-spider-man": {
+   "url": "https://cdn.marvel.com/content/2x/theamazingspider-man_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “The Amazing Spider-Man”."
+  },
+  "amazing-spider-man-2": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Amazing_Spider-Man_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:The Amazing Spider-Man 2 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "venom": {
+   "url": "https://cdn.marvel.com/content/2x/venom_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Venom”."
+  },
+  "venom-let-there-be-carnage": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/a/a7/Venom_Let_There_Be_Carnage_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Venom Let There Be Carnage poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "venom-the-last-dance": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Venom_The_Last_Dance_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Venom The Last Dance Poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "morbius": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Morbius_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Morbius (film) poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "madame-web": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Madame_Web_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Madame Web (film) poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "kraven-the-hunter": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Kraven_the_Hunter_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Kraven the Hunter (film) poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "into-the-spider-verse": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Spider-Man Into the Spider-Verse poster.png",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "across-the-spider-verse": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Spider-Man- Across the Spider-Verse poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "blade": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/1/19/Blade_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Blade movie.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "blade-ii": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/Blade_II_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Blade II movie.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "blade-trinity": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/86/Blade_Trinity_poster.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Blade Trinity poster.JPG",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "daredevil-2003": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/0/04/Daredevil_poster.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Daredevil poster.JPG",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "elektra": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Elektra_teaser.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Elektra teaser.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "hulk-2003": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/5/59/Hulk_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Hulk movie.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "ghost-rider": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/7/71/GhostRiderBigPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:GhostRiderBigPoster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "ghost-rider-spirit-of-vengeance": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Ghost_Rider_2_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Ghost Rider 2 Poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "punisher-2004": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Punisher_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Punisher ver2.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "punisher-war-zone": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Punisherwarzoneteaser.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Punisherwarzoneteaser.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "fantastic-four-2005": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/4/4a/Fantastic_Four_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Fantastic Four poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "rise-of-the-silver-surfer": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Fantastic_Four_2_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Fantastic Four 2 Poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "fantastic-four-2015": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Fantastic_Four_2015_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Fantastic Four 2015 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "spider-noir": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Spider-Noir_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Spider-Noir poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "legion": {
+   "url": "https://cdn.marvel.com/content/2x/legion_lob_crd_01_3.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Legion”."
+  },
+  "the-gifted": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Gifted_season_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:The Gifted season 1.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the season 1 poster’s title text matches this series."
+  },
+  "avengers-doomsday": {
+   "url": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Avengers: Doomsday”."
+  },
+  "yfnsm-season-2": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/Your_Friendly_Neighborhood_Spider-Man_season_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Your Friendly Neighborhood Spider-Man season 2 poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-11-25",
+   "check": "Visual check: the poster’s title text (and year where shown) matches this project."
+  },
+  "beyond-the-spider-verse": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Spider-Man_Beyond_the_Spider-Verse_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+   "file": "File:Spider-Man Beyond the Spider-Verse poster.jpg",
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: the teaser poster shows Miles Morales and the Prowler with this project’s title and IMAX branding."
+  },
+  "wonder-man": {
+   "url": "https://cdn.marvel.com/content/2x/wonderman_lob_crd_03.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel.com's official poster for “Wonder Man”."
+  },
+  "avengers-secret-wars": {
+   "url": "https://cdn.marvel.com/content/2x/avengerssecretwars_lob_crd_02.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel Studios' official logo card for “Avengers: Secret Wars”; no poster released yet."
+  },
+  "black-panther-3": {
+   "url": "https://cdn.marvel.com/content/2x/blackpanther3_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel Studios' official logo card for “Black Panther 3”; no poster released yet."
+  },
+  "blade-mcu": {
+   "url": "https://cdn.marvel.com/content/2x/blade_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel Studios' official logo card for “Blade (Marvel Studios)”; no poster released yet."
+  },
+  "ghost-rider-2028": {
+   "url": "https://cdn.marvel.com/content/2x/ghostrider_lob_crd_01.webp",
+   "file": null,
+   "verdict": "verified",
+   "checked": "2026-12-08",
+   "check": "Visual check: Marvel Studios' official logo card for “Ghost Rider”; no poster released yet."
+  }
+ }
+}

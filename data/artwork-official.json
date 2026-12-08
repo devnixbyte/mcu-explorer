@@ -1,0 +1,597 @@
+{
+ "_note": "Official vertical cards from Marvel.com (2x size). Used where Wikipedia has no vertical poster or a smaller one. Each was checked by eye (see artwork-review.json).",
+ "projects": {
+  "agatha-all-along": {
+   "url": "https://cdn.marvel.com/content/2x/agathaallalong_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "age-of-ultron": {
+   "url": "https://cdn.marvel.com/content/2x/avengersageofultron_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "amazing-spider-man": {
+   "url": "https://cdn.marvel.com/content/2x/theamazingspider-man_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "ant-man": {
+   "url": "https://cdn.marvel.com/content/2x/ant-man_lob_crd_01_8.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "ant-man-and-the-wasp": {
+   "url": "https://cdn.marvel.com/content/2x/ant-manthewasp_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "avengers-doomsday": {
+   "url": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "avengers-secret-wars": {
+   "url": "https://cdn.marvel.com/content/2x/avengerssecretwars_lob_crd_02.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "title-card",
+   "width": 764,
+   "height": 1132,
+   "note": "Official Marvel Studios logo card; no poster has been released yet."
+  },
+  "black-panther": {
+   "url": "https://cdn.marvel.com/content/2x/blackpanther_lob_crd_01_4.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "black-panther-3": {
+   "url": "https://cdn.marvel.com/content/2x/blackpanther3_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "title-card",
+   "width": 764,
+   "height": 1132,
+   "note": "Official Marvel Studios logo card; no poster has been released yet."
+  },
+  "black-widow": {
+   "url": "https://cdn.marvel.com/content/2x/blackwidow_lob_crd_06.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "blade-mcu": {
+   "url": "https://cdn.marvel.com/content/2x/blade_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "title-card",
+   "width": 764,
+   "height": 1132,
+   "note": "Official Marvel Studios logo card; no poster has been released yet."
+  },
+  "brand-new-day": {
+   "url": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_crd_02.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "brave-new-world": {
+   "url": "https://cdn.marvel.com/content/2x/captainamericabravenewworld_lob_crd_05.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "captain-america-first-avenger": {
+   "url": "https://cdn.marvel.com/content/2x/captainamerica_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "captain-marvel": {
+   "url": "https://cdn.marvel.com/content/2x/captainmarvel_lob_crd_06.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "civil-war": {
+   "url": "https://cdn.marvel.com/content/2x/captainamericacivilwar_lob_crd_01_9.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "cloak-and-dagger": {
+   "url": "https://cdn.marvel.com/content/2x/cloakanddagger_lob_crd_01.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "daredevil-born-again": {
+   "url": "https://cdn.marvel.com/content/2x/daredevilbornagain_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "daredevil-netflix": {
+   "url": "https://cdn.marvel.com/content/2x/daredevil_lob_crd_03.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "dark-phoenix": {
+   "url": "https://cdn.marvel.com/content/2x/darkphoenix_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "days-of-future-past": {
+   "url": "https://cdn.marvel.com/content/2x/fox_x-mendaysoffuturepast_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "deadpool": {
+   "url": "https://cdn.marvel.com/content/2x/deadpool_lob_crd_02.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "deadpool-2": {
+   "url": "https://cdn.marvel.com/content/2x/deadpool2_lob_crd_02.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "deadpool-and-wolverine": {
+   "url": "https://cdn.marvel.com/content/2x/deadpoolandwolverine_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "doctor-strange": {
+   "url": "https://cdn.marvel.com/content/2x/doctorstrange_lob_crd_01_6.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "echo": {
+   "url": "https://cdn.marvel.com/content/2x/echo_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "endgame": {
+   "url": "https://cdn.marvel.com/content/2x/avengersendgame_lob_crd_05_2.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "eternals": {
+   "url": "https://cdn.marvel.com/content/2x/eternals_lob_crd_06.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "eyes-of-wakanda": {
+   "url": "https://cdn.marvel.com/content/2x/eyesofwakanda_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 648,
+   "height": 960
+  },
+  "falcon-and-winter-soldier": {
+   "url": "https://cdn.marvel.com/content/2x/falcws_lob_crd_03.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "fantastic-four-first-steps": {
+   "url": "https://cdn.marvel.com/content/2x/thefantasticfourfirststeps_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 648,
+   "height": 960
+  },
+  "far-from-home": {
+   "url": "https://cdn.marvel.com/content/2x/spider-manfarfromhome_lob_crd_04_3.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "ghost-rider-2028": {
+   "url": "https://cdn.marvel.com/content/2x/ghostrider_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "title-card",
+   "width": 764,
+   "height": 1132,
+   "note": "Official Marvel Studios logo card; no poster has been released yet."
+  },
+  "guardians-holiday-special": {
+   "url": "https://cdn.marvel.com/content/2x/theguardiansofthegalaxyholidayspecial_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "guardians-of-the-galaxy": {
+   "url": "https://cdn.marvel.com/content/2x/guardiansofthegalaxy_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "guardians-vol-2": {
+   "url": "https://cdn.marvel.com/content/2x/guardiansofthegalaxyvol.2_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "guardians-vol-3": {
+   "url": "https://cdn.marvel.com/content/2x/guardiansofthegalaxyvolume3_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "hawkeye": {
+   "url": "https://cdn.marvel.com/content/2x/hawkeye_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "homecoming": {
+   "url": "https://cdn.marvel.com/content/2x/spider-manhomecoming_lob_crd_02.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "i-am-groot": {
+   "url": "https://cdn.marvel.com/content/2x/iamgroot_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "incredible-hulk": {
+   "url": "https://cdn.marvel.com/content/2x/theincrediblehulk_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "infinity-war": {
+   "url": "https://cdn.marvel.com/content/2x/avengersinfinitywar_lob_crd_02_1.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "inhumans": {
+   "url": "https://cdn.marvel.com/content/2x/inhumanss1_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "iron-fist": {
+   "url": "https://cdn.marvel.com/content/2x/ironfists1_lob_crd_03.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "iron-man": {
+   "url": "https://cdn.marvel.com/content/2x/ironman_lob_crd_01_3.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "iron-man-2": {
+   "url": "https://cdn.marvel.com/content/2x/ironman2_lob_crd_01_3.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "iron-man-3": {
+   "url": "https://cdn.marvel.com/content/2x/ironman3_lob_crd_01_10.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "ironheart": {
+   "url": "https://cdn.marvel.com/content/2x/ironheart_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "legion": {
+   "url": "https://cdn.marvel.com/content/2x/legion_lob_crd_01_3.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "logan": {
+   "url": "https://cdn.marvel.com/content/2x/logan_lob_crd_02.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "loki": {
+   "url": "https://cdn.marvel.com/content/2x/loki_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "love-and-thunder": {
+   "url": "https://cdn.marvel.com/content/2x/thorloveandthunder_lob_crd_04.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "marvel-zombies": {
+   "url": "https://cdn.marvel.com/content/2x/marvelzombies_lob_crd_03.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 648,
+   "height": 960
+  },
+  "moon-knight": {
+   "url": "https://cdn.marvel.com/content/2x/moonknight_lob_crd_05.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "ms-marvel": {
+   "url": "https://cdn.marvel.com/content/2x/msmarvel_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "multiverse-of-madness": {
+   "url": "https://cdn.marvel.com/content/2x/doctorstrangeinthemultiverseofmadness_lob_crd_02_3.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "no-way-home": {
+   "url": "https://cdn.marvel.com/content/2x/spider-mannowayhome_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "punisher-netflix": {
+   "url": "https://cdn.marvel.com/content/2x/thepunishers1_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "punisher-one-last-kill": {
+   "url": "https://cdn.marvel.com/content/2x/thepunisheronelastkill_lob_crd_01.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "quantumania": {
+   "url": "https://cdn.marvel.com/content/2x/antmanandthewaspquantumania_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "runaways": {
+   "url": "https://cdn.marvel.com/content/2x/runaways_lob_crd_01.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "secret-invasion": {
+   "url": "https://cdn.marvel.com/content/2x/secretinvasion_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "shang-chi": {
+   "url": "https://cdn.marvel.com/content/2x/shangchi_lob_crd_07.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "she-hulk": {
+   "url": "https://cdn.marvel.com/content/2x/shehulk_lob_crd_04.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "spider-man-2": {
+   "url": "https://cdn.marvel.com/content/2x/spider-man2_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "spider-man-2002": {
+   "url": "https://cdn.marvel.com/content/2x/spider-man_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "spider-man-3": {
+   "url": "https://cdn.marvel.com/content/2x/spider-man3_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "the-avengers": {
+   "url": "https://cdn.marvel.com/content/2x/theavengers_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "the-defenders": {
+   "url": "https://cdn.marvel.com/content/2x/defenderss1_lob_crd_03.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "the-marvels": {
+   "url": "https://cdn.marvel.com/content/2x/themarvels_lob_crd_05.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "thor": {
+   "url": "https://cdn.marvel.com/content/2x/thor_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "thor-dark-world": {
+   "url": "https://cdn.marvel.com/content/2x/thorthedarkworld_lob_crd_02_1.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "thor-ragnarok": {
+   "url": "https://cdn.marvel.com/content/2x/thorragnarok_lob_crd_03.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "venom": {
+   "url": "https://cdn.marvel.com/content/2x/venom_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "visionquest": {
+   "url": "https://cdn.marvel.com/content/2x/visionquest_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "wakanda-forever": {
+   "url": "https://cdn.marvel.com/content/2x/blackpantherwakandaforever_lob_crd_06.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "wandavision": {
+   "url": "https://cdn.marvel.com/content/2x/wandavision_lob_crd_06.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "werewolf-by-night": {
+   "url": "https://cdn.marvel.com/content/2x/werewolfbynight_lob_crd_01.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "what-if": {
+   "url": "https://cdn.marvel.com/content/2x/whatif_lob_crd_01.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "winter-soldier": {
+   "url": "https://cdn.marvel.com/content/2x/captainamericathewintersoldier_lob_crd_01_1.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "wonder-man": {
+   "url": "https://cdn.marvel.com/content/2x/wonderman_lob_crd_03.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "x-men-97": {
+   "url": "https://cdn.marvel.com/content/2x/xmen97_lob_crd_02.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "x-men-apocalypse": {
+   "url": "https://cdn.marvel.com/content/2x/fox_x-menapocalypse_lob_crd_01.webp",
+   "page": "https://www.marvel.com/movies",
+   "kind": "poster",
+   "width": 764,
+   "height": 1132
+  },
+  "your-friendly-neighborhood-spider-man": {
+   "url": "https://cdn.marvel.com/content/2x/yourfriendlyneighborhoodspiderman_lob_crd_03_0.webp",
+   "page": "https://www.marvel.com/tv-shows",
+   "kind": "poster",
+   "width": 2000,
+   "height": 2963
+  }
+ }
+}

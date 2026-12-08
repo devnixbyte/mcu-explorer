@@ -1,0 +1,812 @@
+[
+ {
+  "id": "marvel-movies",
+  "label": "Marvel.com — Movies",
+  "url": "https://www.marvel.com/movies",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "marvel-tv",
+  "label": "Marvel.com — TV Shows",
+  "url": "https://www.marvel.com/tv-shows",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "on-screen",
+  "label": "Shown on screen in the project itself",
+  "url": "https://www.marvel.com/movies",
+  "kind": "on-screen",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "timeline-book",
+  "label": "Marvel Studios' The Marvel Cinematic Universe: An Official Timeline (DK, 2023)",
+  "url": "https://www.dk.com/",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "disney-timeline",
+  "label": "Nerdist — Defenders Saga added to the official MCU timeline on Disney+",
+  "url": "https://nerdist.com/article/daredevil-entire-netflix-marvel-defenders-saga-added-to-official-mcu-timeline-on-disney-plus/",
+  "kind": "press",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "winderbaum",
+  "label": "The Playlist — Brad Winderbaum confirms Netflix series are MCU canon",
+  "url": "https://theplaylist.net/marvels-brad-winderbaum-confirms-netflix-series-are-part-of-the-mcu-canon-20240319/",
+  "kind": "press",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "doomsday-marvel",
+  "label": "Marvel.com — Avengers: Doomsday",
+  "url": "https://www.marvel.com/movies/avengers-doomsday",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "doomsday-disney",
+  "label": "Disney+ — Avengers: Doomsday: release date, trailer, cast",
+  "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "doomsday-wiki",
+  "label": "Wikipedia — Avengers: Doomsday",
+  "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "doomsday-trailer",
+  "label": "Deadline — Avengers: Doomsday trailer (July 2026)",
+  "url": "https://deadline.com/2026/07/avengers-doomsday-trailer-mcu-doctor-doom-1236998304/",
+  "kind": "press",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "bnd-wiki",
+  "label": "Wikipedia — Spider-Man: Brand New Day",
+  "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "visionquest-marvel",
+  "label": "Marvel.com — VisionQuest release date announcement",
+  "url": "https://www.marvel.com/articles/tv-shows/marvel-television-visionquest-release-date",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "visionquest-wiki",
+  "label": "Wikipedia — VisionQuest",
+  "url": "https://en.wikipedia.org/wiki/VisionQuest",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "punisher-wiki",
+  "label": "Wikipedia — The Punisher: One Last Kill",
+  "url": "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "born-again-wiki",
+  "label": "Wikipedia — Daredevil: Born Again",
+  "url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "films-wiki",
+  "label": "Wikipedia — List of Marvel Cinematic Universe films",
+  "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "tv-wiki",
+  "label": "Wikipedia — List of Marvel Cinematic Universe television series",
+  "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "deadline-slate",
+  "label": "Deadline — Upcoming Marvel projects and release dates",
+  "url": "https://deadline.com/gallery/marvel-release-schedule-timeline/",
+  "kind": "press",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "slate-2028",
+  "label": "The Source — Marvel sets 2028 slate: X-Men, Ghost Rider, Black Panther 3",
+  "url": "https://thesource.com/2026/08/18/marvel-sets-ambitious-2028-slate-with-x-men-ghost-rider-reboot-and-black-panther-3/",
+  "kind": "press",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "bp3-marvel",
+  "label": "Marvel.com — Black Panther 3",
+  "url": "https://www.marvel.com/movies/black-panther-3",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "x97-marvel",
+  "label": "Marvel.com — X-Men '97 season 2 trailer and release date",
+  "url": "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "legacy-wiki",
+  "label": "Wikipedia — List of films based on Marvel Comics publications",
+  "url": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications",
+  "kind": "reference",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "sony",
+  "label": "Sony Pictures — Movies",
+  "url": "https://www.sonypictures.com/movies",
+  "kind": "official",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "editorial",
+  "label": "Editorial judgement by this site (not an official statement)",
+  "url": "/about",
+  "kind": "interpretation",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "phase-six-wiki",
+  "label": "Wikipedia — Marvel Cinematic Universe: Phase Six",
+  "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_Six",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "born-again-s3-wiki",
+  "label": "Wikipedia — Daredevil: Born Again season 3",
+  "url": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again_season_3",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "yfnsm-s2-wiki",
+  "label": "Wikipedia — Your Friendly Neighborhood Spider-Man season 2",
+  "url": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_2",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "marvel-zombies-wiki",
+  "label": "Wikipedia — Marvel Zombies (TV series)",
+  "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "x-men-97-wiki",
+  "label": "Wikipedia — X-Men '97",
+  "url": "https://en.wikipedia.org/wiki/X-Men_'97",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "spider-noir-wiki",
+  "label": "Wikipedia — Spider-Noir",
+  "url": "https://en.wikipedia.org/wiki/Spider-Noir",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "btsv-wiki",
+  "label": "Wikipedia — Spider-Man: Beyond the Spider-Verse",
+  "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Beyond_the_Spider-Verse",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "one-shots-wiki",
+  "label": "Wikipedia — Marvel One-Shots",
+  "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "legion-wiki",
+  "label": "Wikipedia — Legion (TV series)",
+  "url": "https://en.wikipedia.org/wiki/Legion_(TV_series)",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "gifted-wiki",
+  "label": "Wikipedia — The Gifted (American TV series)",
+  "url": "https://en.wikipedia.org/wiki/The_Gifted_(American_TV_series)",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "wonder-man-wiki",
+  "label": "Wikipedia — Wonder Man (TV series)",
+  "url": "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)",
+  "kind": "reference",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "xmen97-s34-gamesradar",
+  "label": "GamesRadar+ — X-Men '97 season 3 complete, season 4 in development",
+  "url": "https://www.gamesradar.com/entertainment/marvel-movies/marvel-tv-head-confirms-x-men-97-season-3-is-complete-and-season-4-is-officially-in-development-with-scripts-already-underway/",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "nycc-2026-looper",
+  "label": "Looper — Marvel's NYCC 2026 television and animation panel",
+  "url": "https://www.looper.com/2280153/marvel-television-animation-panel-nycc-2026-live-updates/",
+  "kind": "press",
+  "publisher": "Looper",
+  "published": "2026-10-08",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "d23-2026-thedirect",
+  "label": "The Direct — Marvel Studios' D23 2026 live updates",
+  "url": "https://thedirect.com/article/marvel-studios-d23-disney-2026-live-updates-mcu-x-men-visionquest",
+  "kind": "press",
+  "publisher": "The Direct",
+  "published": "2026-08-15",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "zodiac-newsbytes",
+  "label": "NewsBytes — Marvel's Zodiac unveiled for 2028",
+  "url": "https://www.newsbytesapp.com/news/entertainment/marvel-s-zodiac-unveiled-for-2028-release/story",
+  "kind": "press",
+  "publisher": "NewsBytes",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "blade-gamesradar",
+  "label": "GamesRadar+ — Mahershala Ali on Marvel not going ahead with Blade",
+  "url": "https://www.gamesradar.com/entertainment/marvel-movies/mahershala-ali-blames-marvel-for-not-going-ahead-with-mcu-blade-reboot-if-they-wanted-to-do-the-movie-we-wouldve-done-the-movie/",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "wonder-man-cancel-gamesradar",
+  "label": "GamesRadar+ — Marvel cancels Wonder Man season 2",
+  "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-cancels-wonder-man-season-2-just-4-months-after-announcement/",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "visionquest-time-inverse",
+  "label": "Inverse — VisionQuest finale release date and time",
+  "url": "https://www.inverse.com/entertainment/visionquest-finale-release-date-time-trailer-plot",
+  "kind": "press",
+  "publisher": "Inverse",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "encore-screencrush",
+  "label": "ScreenCrush — What is Avengers: Endgame Encore?",
+  "url": "https://screencrush.com/what-is-avengers-endgame-encore/",
+  "kind": "press",
+  "publisher": "ScreenCrush",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "encore-gamesradar",
+  "label": "GamesRadar+ — Endgame Encore footage and its Doomsday connection",
+  "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-new-avengers-endgame-encore-footage-has-leaked-revealing-how-the-marvel-re-release-connects-to-avengers-doomsday/",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "spider-noir-tvinsider",
+  "label": "TV Insider — Spider-Noir trailer, cast and premiere date",
+  "url": "https://www.tvinsider.com/1191579/spider-noir-cast-premiere-date-details/",
+  "kind": "press",
+  "publisher": "TV Insider",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "btsv-thewrap",
+  "label": "TheWrap — Beyond the Spider-Verse gets June 2027 release date",
+  "url": "https://www.thewrap.com/spider-man-beyond-the-spider-verse-gets-june-2027-release-date",
+  "kind": "press",
+  "publisher": "TheWrap",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "one-shots-syfy",
+  "label": "SYFY WIRE — All the MCU's One-Shots are now on Disney+",
+  "url": "https://www.syfy.com/syfy-wire/a-guide-to-marvels-one-shot-short-films",
+  "kind": "press",
+  "publisher": "SYFY WIRE",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "secret-wars-gamesradar",
+  "label": "GamesRadar+ — The Russo brothers on when Secret Wars starts filming",
+  "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-are-starting-to-sweat-over-how-soon-avengers-secret-wars-starts-filming/",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "nova-pause-nerdist",
+  "label": "Nerdist — Marvel Television pauses Nova and two other series",
+  "url": "https://nerdist.com/article/marvel-television-pauses-nova-horror-inc-strange-academy-development/",
+  "kind": "press",
+  "publisher": "Nerdist",
+  "published": "2025-02-20",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "born-again-final-tvguide",
+  "label": "TV Guide — Daredevil: Born Again season 3 release date, cast",
+  "url": "https://www.tvguide.com/news/daredevil-born-again-season-3-release-date-cast-trailer/",
+  "kind": "press",
+  "publisher": "TV Guide",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "d23-ff-earth-828",
+  "label": "D23 — The Fantastic Four: First Steps cast talks putting their “whole hearts” into Marvel Studios' cosmic action-adventure",
+  "url": "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/",
+  "kind": "official",
+  "publisher": "D23 (The Walt Disney Company)",
+  "published": "2025-07-24",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-mcu-multiverse",
+  "label": "Wikipedia — Multiverse (Marvel Cinematic Universe)",
+  "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Cinematic_Universe)",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-xmen-tas",
+  "label": "Wikipedia — X-Men: The Animated Series",
+  "url": "https://en.wikipedia.org/wiki/X-Men:_The_Animated_Series",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "slashfilm-mom-616",
+  "label": "/Film — Doctor Strange in the Multiverse of Madness finally gives the MCU an official designation",
+  "url": "https://www.slashfilm.com/855101/doctor-strange-in-the-multiverse-of-madness-finally-gives-the-mcu-an-official-designation",
+  "kind": "press",
+  "publisher": "/Film",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "inverse-616-838-199999",
+  "label": "Inverse — The Marvel multiverse explained: Earth-616 vs. Earth-838 vs. Earth-199999",
+  "url": "https://www.inverse.com/entertainment/marvel-earth-616-earth-838-doctor-strange-2",
+  "kind": "press",
+  "publisher": "Inverse",
+  "published": "2022-05-05",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "inverse-dw-10005",
+  "label": "Inverse — Deadpool & Wolverine's Earth-10005 and the X-Men, explained",
+  "url": "https://www.inverse.com/entertainment/deadpool-and-wolverine-earth-10005-x-men-explained",
+  "kind": "press",
+  "publisher": "Inverse",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "gamesradar-dw-canon",
+  "label": "GamesRadar+ — Is Deadpool & Wolverine part of the MCU? Its ties to canon explained",
+  "url": "https://www.gamesradar.com/entertainment/marvel-movies/is-deadpool-and-wolverine-part-of-the-mcu",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "cbm-shakman-828",
+  "label": "ComicBookMovie.com — The Fantastic Four director reveals designation of First Steps' Earth",
+  "url": "https://comicbookmovie.com/fantastic-four/the-fantastic-four-director-reveals-designation-of-first-steps-earth-four-new-villains-confirmed-a222704",
+  "kind": "press",
+  "publisher": "ComicBookMovie.com",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "gamesradar-atsv-worlds",
+  "label": "GamesRadar+ — All the alternate worlds and Spidey variants in Spider-Man: Across the Spider-Verse",
+  "url": "https://www.gamesradar.com/spider-man-across-the-spider-verse-alternate-worlds",
+  "kind": "press",
+  "publisher": "GamesRadar+",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "thedirect-spider-universes",
+  "label": "The Direct — Marvel's cinematic Spider-Man universes (fan-database designations)",
+  "url": "https://thedirect.com/article/marvel-cinematic-spider-man-universes",
+  "kind": "interpretation",
+  "publisher": "The Direct",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "fandomwire-timeline-book-616",
+  "label": "FandomWire — report that the official MCU timeline book places the Sacred Timeline on Earth-616",
+  "url": "https://fandomwire.com/the-marvels-star-iman-vellani-might-have-been-upset-with-new-marvel-book-that-completely-demolishes-mcus-continuity-with-one-revelation/",
+  "kind": "interpretation",
+  "publisher": "FandomWire",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-dofp",
+  "label": "Wikipedia — X-Men: Days of Future Past",
+  "url": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-x-men-film-series",
+  "label": "Wikipedia — X-Men (film series)",
+  "url": "https://en.wikipedia.org/wiki/X-Men_(film_series)",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "slashfilm-dw-fox-characters",
+  "label": "/Film — Deadpool & Wolverine finally confirms exactly where in the multiverse Fox's X-Men characters exist",
+  "url": "https://slashfilm.com/1626342/deadpool-and-wolverine-timeline-explained-fox-x-men-characters",
+  "kind": "press",
+  "publisher": "/Film",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "slashfilm-dw-logan-ending",
+  "label": "/Film — Deadpool & Wolverine gives Logan's ending a twist",
+  "url": "https://slashfilm.com/1626101/deadpool-wolverine-logan-ending-mcu-canon",
+  "kind": "press",
+  "publisher": "/Film",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "nerdist-dw-anchor",
+  "label": "Nerdist — Deadpool & Wolverine's revelations about the TVA (anchor beings)",
+  "url": "https://nerdist.com/article/deadpool-and-wolverine-tva-mcu-future-anchor-being/",
+  "kind": "press",
+  "publisher": "Nerdist",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "fandom-earth-17315",
+  "label": "Marvel Database (Fandom) — Earth-17315 (fan-assigned designation for Logan)",
+  "url": "https://marvel.fandom.com/wiki/Earth-17315",
+  "kind": "interpretation",
+  "publisher": "Marvel Database (Fandom)",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "fandom-earth-96283",
+  "label": "Marvel Database (Fandom) — Earth-96283",
+  "url": "https://marvel.fandom.com/wiki/Earth-96283",
+  "kind": "reference",
+  "publisher": "Marvel Database (Fandom)",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "fandom-earth-120703",
+  "label": "Marvel Database (Fandom) — Earth-120703",
+  "url": "https://marvel.fandom.com/wiki/Earth-120703",
+  "kind": "reference",
+  "publisher": "Marvel Database (Fandom)",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wikidata-earth-120703",
+  "label": "Wikidata — Earth-120703",
+  "url": "https://www.wikidata.org/wiki/Q69921417",
+  "kind": "reference",
+  "publisher": "Wikidata",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-raimi-trilogy",
+  "label": "Wikipedia — Spider-Man trilogy (Sam Raimi)",
+  "url": "https://en.wikipedia.org/wiki/Spider-Man_trilogy",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-amazing-spider-man-series",
+  "label": "Wikipedia — The Amazing Spider-Man (film series)",
+  "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film_series)",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "wiki-no-way-home",
+  "label": "Wikipedia — Spider-Man: No Way Home",
+  "url": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+  "kind": "reference",
+  "checked": "2026-11-23"
+ },
+ {
+  "id": "doomsday-final-trailer-movieweb",
+  "label": "MovieWeb — Avengers: Doomsday final trailer breaks Disney record (Nov 2026)",
+  "url": "https://movieweb.com/avengers-doomsday-final-trailer-record/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "doomsday-runtime-joblo",
+  "label": "JoBlo — Joe Russo on Avengers: Doomsday's runtime (Nov 2026)",
+  "url": "https://www.joblo.com/avengers-doomsday-runtime/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "wonder-man-cancel-variety",
+  "label": "Variety — ‘Wonder Man’ not returning for season 2 at Disney+ (Jul 2026)",
+  "url": "https://au.variety.com/2026/tv/news/wonder-man-canceled-disney-season-2-renewal-39015/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "wonder-man-cancel-tvline",
+  "label": "TVLine — Wonder Man canceled at Disney+ despite earlier season 2 renewal",
+  "url": "https://www.tvline.com/2227363/wonder-man-season-2-canceled-disney-plus-marvel/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "visionquest-variety",
+  "label": "Variety — ‘VisionQuest’ gets fall release date on Disney+",
+  "url": "https://variety.com/2026/tv/news/visionquest-release-date-disney-plus-1236746599/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "visionquest-forbes-schedule",
+  "label": "Forbes — VisionQuest premiere date and full Disney+ episode schedule (Oct 2026)",
+  "url": "https://www.forbes.com/sites/erikkain/2026/10/13/visionquest-premiere-date-release-time-and-full-disney-episode-schedule/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "nycc-2026-marvel-recap",
+  "label": "Marvel.com — All the Marvel Television and Marvel Animation news from NYCC 2026",
+  "url": "https://www.marvel.com/articles/tv-shows/marvel-television-marvel-animation-news-recap-new-york-comic-con-2026",
+  "kind": "official",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "marvel-zombies-specials-cbr",
+  "label": "CBR — Marvel Zombies: three specials starting Halloween 2027",
+  "url": "https://www.cbr.com/marvel-zombies-three-new-specials-starting-halloween-2027/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "xmen97-s3-techradar",
+  "label": "TechRadar — X-Men '97 season 3 release window",
+  "url": "https://www.techradar.com/streaming/disney-plus/x-men-97-season-3-hub",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "ddba-s3-gamesradar",
+  "label": "GamesRadar+ — Daredevil: Born Again season 3 release date and details",
+  "url": "https://www.gamesradar.com/entertainment/superhero-shows/daredevil-born-again-season-3-release-date-cast-plot/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "secret-wars-hiatus-murphys",
+  "label": "Murphy's Multiverse — Marvel reportedly delays Avengers: Secret Wars production again",
+  "url": "https://www.murphysmultiverse.com/marvel-delays-avengers-secret-wars/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "spider-noir-wrap-cast",
+  "label": "TheWrap — Spider-Noir cast and characters",
+  "url": "https://www.thewrap.com/creative-content/tv-shows/spider-noir-cast-characters/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "visionquest-cast-tvmaze",
+  "label": "TVmaze — VisionQuest cast",
+  "url": "https://www.tvmaze.com/shows/64950/visionquest/cast",
+  "kind": "reference",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "marvel-2029-dates-knightedge",
+  "label": "Knight Edge Media — Marvel dates untitled films for 2028 and 2029 (Mar 2026)",
+  "url": "https://knightedgemedia.com/2026/03/marvel-studios-dates-several-untitled-movies-for-2028-2029/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "blade-ali-exit-hollywoodlife",
+  "label": "HollywoodLife — Why was Blade cancelled? (Aug 2026)",
+  "url": "https://hollywoodlife.com/feature/why-was-blade-cancelled-mahershala-ali-5553506/",
+  "kind": "press",
+  "checked": "2026-11-27"
+ },
+ {
+  "id": "doomsday-bbfc",
+  "label": "BBFC — Avengers: Doomsday classification record (classified 3 Dec 2026)",
+  "url": "https://www.bbfc.co.uk/release/avengers-doomsday-q29sbgvjdglvbjpwwc0xmdm0nzi1",
+  "kind": "official",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-runtime-slashfilm",
+  "label": "/Film — Avengers: Doomsday's final runtime, from the BBFC filing (Dec 2026)",
+  "url": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-rating-stampede",
+  "label": "It's a Stampede — Avengers: Doomsday rated 12A (UK) and PG-13 (US) (Dec 2026)",
+  "url": "https://itsastampede.com/2026/12/03/the-rating-for-avengers-doomsday-has-been-revealed/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-steinfeld-cbm",
+  "label": "ComicBookMovie — Marvel Studios confirms Hailee Steinfeld's Kate Bishop for Avengers: Doomsday (Nov 2026)",
+  "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-hailee-steinfeld-officially-announces-her-return-as-kate-bishop-a231138",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-premiere-comicbasics",
+  "label": "ComicBasics — Avengers: Doomsday world premiere reportedly set for Los Angeles (Dec 2026)",
+  "url": "https://www.comicbasics.com/avengers-doomsday-world-premiere-reportedly-set-for-los-angeles-ahead-of-its-theatrical-debut/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "encore-five-cbm",
+  "label": "ComicBookMovie — Endgame Encore's new scenes add Ruffalo, Wilson, Quan, Cordero and Strong (Sep 2026)",
+  "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-officially-adds-five-more-mcu-actors-following-avengers-endgame-encore-a230052",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-ruffalo-comicbasics",
+  "label": "ComicBasics — Mark Ruffalo's Hulk and Avengers: Doomsday; Joe Russo declines to confirm (Nov 2026)",
+  "url": "https://www.comicbasics.com/mark-ruffalos-hulk-is-officially-back-for-avengers-doomsday-after-months-of-denials-and-winks/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-wilson-comicbasics",
+  "label": "ComicBasics — Owen Wilson on Mobius's return in Avengers: Doomsday (Nov 2026)",
+  "url": "https://www.comicbasics.com/?p=203640",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "doomsday-wanda-screenrant",
+  "label": "Screen Rant — Scarlet Witch's VisionQuest tease and Avengers: Doomsday",
+  "url": "https://screenrant.com/avengers-doomsday-scarlet-witch-doom-villain-team/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "bnd-extended-screenrant",
+  "label": "Screen Rant — Brand New Day's extended cut reveals Doctor Strange (Dec 2026)",
+  "url": "https://screenrant.com/spiderman-brand-new-day-extended-cut-doctor-strange-cameo-revealed/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "bnd-extended-strange-cbm",
+  "label": "ComicBookMovie — Doctor Strange and Wong in the Brand New Day re-release, read as a Doomsday lead-in (Dec 2026)",
+  "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-officially-adds-benedict-cumberbatchs-doctor-strange-to-its-cast-a231288",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "shang-chi-2-callaham-9to5",
+  "label": "9to5Marvel — Shang-Chi 2: Dave Callaham on the sequel's progress (updated 26 Nov 2026)",
+  "url": "https://www.9to5marvel.com/shang-chi-2-release-date-cast-everything-we-know/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "btsv-trailer-sfcrowsnest",
+  "label": "SFcrowsnest — Beyond the Spider-Verse trailer expected Monday 7 December (3 Dec 2026)",
+  "url": "https://sfcrowsnest.info/beyond-the-spider-verse-trailer-monday-7-december/",
+  "kind": "press",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "btsv-trailer-thr",
+  "label": "The Hollywood Reporter — Beyond the Spider-Verse reveals first trailer at CCXP (4 Dec 2026)",
+  "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/",
+  "kind": "press",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "btsv-trailer-gizmodo",
+  "label": "Gizmodo — The first Beyond the Spider-Verse trailer is now in theaters (4 Dec 2026)",
+  "url": "https://gizmodo.com/the-first-spider-man-beyond-the-spider-verse-trailer-is-now-in-theaters-2000849345",
+  "kind": "press",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "btsv-imax-deadline",
+  "label": "Deadline — Beyond the Spider-Verse first look; Lord and Miller on the IMAX format (4 Dec 2026)",
+  "url": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
+  "kind": "press",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "doomsday-footage-shh",
+  "label": "SuperHeroHype — Avengers: Doomsday's first 16 minutes screened (4 Dec 2026)",
+  "url": "https://www.superherohype.com/movies/712229-avengers-doomsday-16-minute-footage-fan-reactions",
+  "kind": "press",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "doomsday-cyclops-clip",
+  "label": "Yahoo / ComingSoon — Avengers: Doomsday Cyclops clip (7 Dec 2026)",
+  "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-trailer-cyclops-action-103337031.html",
+  "kind": "press",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "wiki-atsv",
+  "label": "Wikipedia — Spider-Man: Across the Spider-Verse",
+  "url": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse",
+  "kind": "reference",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "wiki-itsv",
+  "label": "Wikipedia — Spider-Man: Into the Spider-Verse",
+  "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse",
+  "kind": "reference",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "visionquest-finale-kotaku",
+  "label": "Kotaku — VisionQuest's post-credits scene and what it means for Wanda",
+  "url": "https://kotaku.com/visionquest-post-credits-wanda-scarlet-witch-doctor-doom-doomsday-2000755899",
+  "kind": "press",
+  "publisher": "Kotaku",
+  "published": "2026-11-11",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "visionquest-finale-ibtimes",
+  "label": "IBTimes UK — Is Wanda alive? VisionQuest finale reveals Scarlet Witch's fate",
+  "url": "https://www.ibtimes.co.uk/visionquest-finale-scarlet-witch-return-doctor-doom-1831573",
+  "kind": "press",
+  "publisher": "IBTimes UK",
+  "published": "2026-11-11",
+  "checked": "2026-12-08"
+ }
+]

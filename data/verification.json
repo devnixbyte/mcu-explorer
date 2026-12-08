@@ -1,0 +1,2537 @@
+{
+ "checked": "2026-12-07",
+ "projects": {
+  "iron-man": {
+   "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+   "revision": "2026-12-06T08:29:33Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2008-05-02",
+     "reference": "2008-05-02"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 126,
+     "reference": 126
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jon Favreau"
+     ],
+     "reference": "Jon Favreau"
+    }
+   }
+  },
+  "incredible-hulk": {
+   "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+   "revision": "2026-12-03T20:26:19Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2008-06-13",
+     "reference": "2008-06-13"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 112,
+     "reference": 112
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Louis Leterrier"
+     ],
+     "reference": "Louis Leterrier"
+    }
+   }
+  },
+  "iron-man-2": {
+   "url": "https://en.wikipedia.org/wiki/Iron_Man_2",
+   "revision": "2026-12-03T20:26:33Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2010-05-07",
+     "reference": "2010-05-07"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 125,
+     "reference": 125
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jon Favreau"
+     ],
+     "reference": "Jon Favreau"
+    }
+   }
+  },
+  "thor": {
+   "url": "https://en.wikipedia.org/wiki/Thor_(film)",
+   "revision": "2026-12-07T08:32:57Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2011-05-06",
+     "reference": "2011-05-06"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 114,
+     "reference": 114
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Kenneth Branagh"
+     ],
+     "reference": "Kenneth Branagh"
+    }
+   }
+  },
+  "captain-america-first-avenger": {
+   "url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
+   "revision": "2026-12-03T20:26:59Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2011-07-22",
+     "reference": "2011-07-22"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 124,
+     "reference": 124
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Joe Johnston"
+     ],
+     "reference": "Joe Johnston"
+    }
+   }
+  },
+  "the-avengers": {
+   "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
+   "revision": "2026-12-03T20:27:10Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2012-05-04",
+     "reference": "2012-05-04"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 143,
+     "reference": 143
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Joss Whedon"
+     ],
+     "reference": "Joss Whedon"
+    }
+   }
+  },
+  "iron-man-3": {
+   "url": "https://en.wikipedia.org/wiki/Iron_Man_3",
+   "revision": "2026-12-03T20:42:20Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2013-05-03",
+     "reference": "2013-05-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 130,
+     "reference": 130
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Shane Black"
+     ],
+     "reference": "Shane Black"
+    }
+   }
+  },
+  "thor-dark-world": {
+   "url": "https://en.wikipedia.org/wiki/Thor%3A_The_Dark_World",
+   "revision": "2026-12-03T20:42:26Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2013-11-08",
+     "reference": "2013-11-08"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 112,
+     "reference": 112
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Alan Taylor"
+     ],
+     "reference": "Alan Taylor"
+    }
+   }
+  },
+  "winter-soldier": {
+   "url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_Winter_Soldier",
+   "revision": "2026-12-05T16:11:01Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2014-04-04",
+     "reference": "2014-04-04"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 136,
+     "reference": 136
+    }
+   }
+  },
+  "guardians-of-the-galaxy": {
+   "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+   "revision": "2026-12-03T20:42:39Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2014-08-01",
+     "reference": "2014-08-01"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 122,
+     "reference": 122
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "James Gunn"
+     ],
+     "reference": "James Gunn"
+    }
+   }
+  },
+  "age-of-ultron": {
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron",
+   "revision": "2026-12-03T20:43:09Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2015-05-01",
+     "reference": "2015-05-01"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 141,
+     "reference": 141
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Joss Whedon"
+     ],
+     "reference": "Joss Whedon"
+    }
+   }
+  },
+  "ant-man": {
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)",
+   "revision": "2026-12-03T20:43:16Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2015-07-17",
+     "reference": "2015-07-17"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 117,
+     "reference": 117
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Peyton Reed"
+     ],
+     "reference": "Peyton Reed"
+    }
+   }
+  },
+  "civil-war": {
+   "url": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
+   "revision": "2026-12-03T20:52:40Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2016-05-06",
+     "reference": "2016-05-06"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 147,
+     "reference": 147
+    }
+   }
+  },
+  "doctor-strange": {
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+   "revision": "2026-12-03T20:52:47Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2016-11-04",
+     "reference": "2016-11-04"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 115,
+     "reference": 115
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Scott Derrickson"
+     ],
+     "reference": "Scott Derrickson"
+    }
+   }
+  },
+  "guardians-vol-2": {
+   "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+   "revision": "2026-12-03T20:52:54Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-05-05",
+     "reference": "2017-05-05"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 136,
+     "reference": 136
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "James Gunn"
+     ],
+     "reference": "James Gunn"
+    }
+   }
+  },
+  "homecoming": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Homecoming",
+   "revision": "2026-12-05T00:27:57Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-07-07",
+     "reference": "2017-07-07"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 133,
+     "reference": 133
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jon Watts"
+     ],
+     "reference": "Jon Watts"
+    }
+   }
+  },
+  "thor-ragnarok": {
+   "url": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
+   "revision": "2026-12-03T20:53:26Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-11-03",
+     "reference": "2017-11-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 130,
+     "reference": 130
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Taika Waititi"
+     ],
+     "reference": "Taika Waititi"
+    }
+   }
+  },
+  "black-panther": {
+   "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)",
+   "revision": "2026-12-03T20:53:34Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-02-16",
+     "reference": "2018-02-16"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 134,
+     "reference": 134
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Ryan Coogler"
+     ],
+     "reference": "Ryan Coogler"
+    }
+   }
+  },
+  "infinity-war": {
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+   "revision": "2026-12-05T08:05:56Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-04-27",
+     "reference": "2018-04-27"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 149,
+     "reference": 149
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Anthony Russo",
+      "Joe Russo"
+     ],
+     "reference": "Anthony Russo, Joe Russo"
+    }
+   }
+  },
+  "ant-man-and-the-wasp": {
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
+   "revision": "2026-12-03T20:54:39Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-07-06",
+     "reference": "2018-07-06"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 118,
+     "reference": 118
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Peyton Reed"
+     ],
+     "reference": "Peyton Reed"
+    }
+   }
+  },
+  "captain-marvel": {
+   "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)",
+   "revision": "2026-12-05T18:40:14Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2019-03-08",
+     "reference": "2019-03-08"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 124,
+     "reference": 124
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Anna Boden",
+      "Ryan Fleck"
+     ],
+     "reference": "Anna Boden, Ryan Fleck"
+    }
+   }
+  },
+  "endgame": {
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
+   "revision": "2026-12-06T16:26:03Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2019-04-26",
+     "reference": "2019-04-26"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 181,
+     "reference": 181
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Anthony Russo",
+      "Joe Russo"
+     ],
+     "reference": "Anthony Russo, Joe Russo"
+    }
+   }
+  },
+  "far-from-home": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home",
+   "revision": "2026-12-04T06:11:27Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2019-07-02",
+     "reference": "2019-07-02"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 129,
+     "reference": 129
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jon Watts"
+     ],
+     "reference": "Jon Watts"
+    }
+   }
+  },
+  "black-widow": {
+   "url": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)",
+   "revision": "2026-12-03T21:11:45Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-07-09",
+     "reference": "2021-07-09"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 134,
+     "reference": 134
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Cate Shortland"
+     ],
+     "reference": "Cate Shortland"
+    }
+   }
+  },
+  "shang-chi": {
+   "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+   "revision": "2026-12-06T21:58:08Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-09-03",
+     "reference": "2021-09-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 132,
+     "reference": 132
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Destin Daniel Cretton"
+     ],
+     "reference": "Destin Daniel Cretton"
+    }
+   }
+  },
+  "eternals": {
+   "url": "https://en.wikipedia.org/wiki/Eternals_(film)",
+   "revision": "2026-12-03T21:12:02Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-11-05",
+     "reference": "2021-11-05"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 156,
+     "reference": 156
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Chloé Zhao"
+     ],
+     "reference": "Chloé Zhao"
+    }
+   }
+  },
+  "no-way-home": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+   "revision": "2026-12-06T11:03:07Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-12-17",
+     "reference": "2021-12-17"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 148,
+     "reference": 148
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jon Watts"
+     ],
+     "reference": "Jon Watts"
+    }
+   }
+  },
+  "multiverse-of-madness": {
+   "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+   "revision": "2026-12-04T23:27:18Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-05-06",
+     "reference": "2022-05-06"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 126,
+     "reference": 126
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Sam Raimi"
+     ],
+     "reference": "Sam Raimi"
+    }
+   }
+  },
+  "love-and-thunder": {
+   "url": "https://en.wikipedia.org/wiki/Thor%3A_Love_and_Thunder",
+   "revision": "2026-12-04T00:49:08Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-07-08",
+     "reference": "2022-07-08"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 119,
+     "reference": 119
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Taika Waititi"
+     ],
+     "reference": "Taika Waititi"
+    }
+   }
+  },
+  "wakanda-forever": {
+   "url": "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever",
+   "revision": "2026-12-03T21:12:49Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-11-11",
+     "reference": "2022-11-11"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 161,
+     "reference": 161
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Ryan Coogler"
+     ],
+     "reference": "Ryan Coogler"
+    }
+   }
+  },
+  "quantumania": {
+   "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp%3A_Quantumania",
+   "revision": "2026-12-04T21:20:06Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2023-02-17",
+     "reference": "2023-02-17"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 124,
+     "reference": 124
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Peyton Reed"
+     ],
+     "reference": "Peyton Reed"
+    }
+   }
+  },
+  "guardians-vol-3": {
+   "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+   "revision": "2026-12-05T23:59:15Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2023-05-05",
+     "reference": "2023-05-05"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 150,
+     "reference": 150
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "James Gunn"
+     ],
+     "reference": "James Gunn"
+    }
+   }
+  },
+  "the-marvels": {
+   "url": "https://en.wikipedia.org/wiki/The_Marvels",
+   "revision": "2026-12-04T21:20:23Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2023-11-10",
+     "reference": "2023-11-10"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 105,
+     "reference": 105
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Nia DaCosta"
+     ],
+     "reference": "Nia DaCosta"
+    }
+   }
+  },
+  "deadpool-and-wolverine": {
+   "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+   "revision": "2026-12-04T21:20:32Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-07-26",
+     "reference": "2024-07-26"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 128,
+     "reference": 128
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Shawn Levy"
+     ],
+     "reference": "Shawn Levy"
+    }
+   }
+  },
+  "brave-new-world": {
+   "url": "https://en.wikipedia.org/wiki/Captain_America%3A_Brave_New_World",
+   "revision": "2026-12-04T21:20:39Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-02-14",
+     "reference": "2025-02-14"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 118,
+     "reference": 118
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Julius Onah"
+     ],
+     "reference": "Julius Onah"
+    }
+   }
+  },
+  "thunderbolts": {
+   "url": "https://en.wikipedia.org/wiki/Thunderbolts*",
+   "revision": "2026-12-04T21:20:46Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-05-02",
+     "reference": "2025-05-02"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 127,
+     "reference": 127
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jake Schreier"
+     ],
+     "reference": "Jake Schreier"
+    }
+   }
+  },
+  "fantastic-four-first-steps": {
+   "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four%3A_First_Steps",
+   "revision": "2026-12-05T23:59:15Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-07-25",
+     "reference": "2025-07-25"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 114,
+     "reference": 114
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Matt Shakman"
+     ],
+     "reference": "Matt Shakman"
+    }
+   }
+  },
+  "brand-new-day": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+   "revision": "2026-12-07T18:20:40Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2026-07-31",
+     "reference": "2026-07-31"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 145,
+     "reference": 145
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Destin Daniel Cretton"
+     ],
+     "reference": "Destin Daniel Cretton"
+    }
+   }
+  },
+  "the-consultant": {
+   "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+   "revision": "2026-08-08T03:07:23Z",
+   "checks": {}
+  },
+  "a-funny-thing-thors-hammer": {
+   "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
+   "revision": "2026-08-08T03:07:23Z",
+   "checks": {}
+  },
+  "item-47": {
+   "url": "https://en.wikipedia.org/wiki/Item_47",
+   "revision": "2026-12-03T20:28:28Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2012-09-25",
+     "reference": "2012-09-25"
+    }
+   }
+  },
+  "agent-carter-one-shot": {
+   "url": "https://en.wikipedia.org/wiki/Agent_Carter_(film)",
+   "revision": "2026-12-03T20:43:30Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2013-09-03",
+     "reference": "2013-09-03"
+    }
+   }
+  },
+  "all-hail-the-king": {
+   "url": "https://en.wikipedia.org/wiki/All_Hail_the_King",
+   "revision": "2026-12-03T20:43:39Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2014-02-04",
+     "reference": "2014-02-04"
+    }
+   }
+  },
+  "wandavision": {
+   "url": "https://en.wikipedia.org/wiki/WandaVision",
+   "revision": "2026-12-03T21:13:16Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-01-15",
+     "reference": "2021-01-15"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 9,
+     "reference": 9
+    }
+   }
+  },
+  "falcon-and-winter-soldier": {
+   "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
+   "revision": "2026-12-03T21:13:37Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-03-19",
+     "reference": "2021-03-19"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 6,
+     "reference": 6
+    }
+   }
+  },
+  "loki": {
+   "url": "https://en.wikipedia.org/wiki/Loki_(TV_series)",
+   "revision": "2026-12-05T12:28:12Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-06-09",
+     "reference": "2021-06-09"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 12,
+     "reference": 12
+    }
+   }
+  },
+  "what-if": {
+   "url": "https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)",
+   "revision": "2026-12-04T21:21:33Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-08-11",
+     "reference": "2021-08-11"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 26,
+     "reference": 26
+    }
+   }
+  },
+  "hawkeye": {
+   "url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)",
+   "revision": "2026-12-03T21:15:50Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-11-24",
+     "reference": "2021-11-24"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 6,
+     "reference": 6
+    }
+   }
+  },
+  "moon-knight": {
+   "url": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)",
+   "revision": "2026-12-03T21:16:05Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-03-30",
+     "reference": "2022-03-30"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 6,
+     "reference": 6
+    }
+   }
+  },
+  "ms-marvel": {
+   "url": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)",
+   "revision": "2026-12-03T21:16:14Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-06-08",
+     "reference": "2022-06-08"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 6,
+     "reference": 6
+    }
+   }
+  },
+  "she-hulk": {
+   "url": "https://en.wikipedia.org/wiki/She-Hulk%3A_Attorney_at_Law",
+   "revision": "2026-12-03T21:16:22Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-08-18",
+     "reference": "2022-08-18"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 9,
+     "reference": 9
+    }
+   }
+  },
+  "werewolf-by-night": {
+   "url": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)",
+   "revision": "2026-12-03T21:16:48Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-10-07",
+     "reference": "2022-10-07"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 53,
+     "reference": 53
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Michael Giacchino"
+     ],
+     "reference": "Michael Giacchino"
+    }
+   }
+  },
+  "guardians-holiday-special": {
+   "url": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+   "revision": "2026-12-07T04:02:57Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-11-25",
+     "reference": "2022-11-25"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 42,
+     "reference": 42
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "James Gunn"
+     ],
+     "reference": "James Gunn"
+    }
+   }
+  },
+  "secret-invasion": {
+   "url": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)",
+   "revision": "2026-12-04T21:21:05Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2023-06-21",
+     "reference": "2023-06-21"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 6,
+     "reference": 6
+    }
+   }
+  },
+  "echo": {
+   "url": "https://en.wikipedia.org/wiki/Echo_(miniseries)",
+   "revision": "2026-12-04T21:22:14Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-01-09",
+     "reference": "2024-01-09"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 5,
+     "reference": 5
+    }
+   }
+  },
+  "agatha-all-along": {
+   "url": "https://en.wikipedia.org/wiki/Agatha_All_Along",
+   "revision": "2026-12-04T21:22:21Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-09-18",
+     "reference": "2024-09-18"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 9,
+     "reference": 9
+    }
+   }
+  },
+  "daredevil-born-again": {
+   "url": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again",
+   "revision": "2026-12-04T21:36:04Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-03-04",
+     "reference": "2025-03-04"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 17,
+     "reference": 17
+    }
+   }
+  },
+  "ironheart": {
+   "url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)",
+   "revision": "2026-12-04T21:23:01Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-06-24",
+     "reference": "2025-06-24"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 6,
+     "reference": 6
+    }
+   }
+  },
+  "wonder-man": {
+   "url": "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)",
+   "revision": "2026-12-04T21:35:50Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2026-01-27",
+     "reference": "2026-01-27"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 8,
+     "reference": 8
+    }
+   }
+  },
+  "punisher-one-last-kill": {
+   "url": "https://en.wikipedia.org/wiki/The_Punisher%3A_One_Last_Kill",
+   "revision": "2026-12-04T21:37:16Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2026-05-12",
+     "reference": "2026-05-12"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 51,
+     "reference": 51
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Reinaldo Marcus Green"
+     ],
+     "reference": "Reinaldo Marcus Green"
+    }
+   }
+  },
+  "visionquest": {
+   "url": "https://en.wikipedia.org/wiki/VisionQuest",
+   "revision": "2026-12-07T18:33:08Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2026-10-13",
+     "reference": "2026-10-13"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 8,
+     "reference": 8
+    }
+   }
+  },
+  "i-am-groot": {
+   "url": "https://en.wikipedia.org/wiki/I_Am_Groot",
+   "revision": "2026-12-07T18:50:55Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-08-10",
+     "reference": "2022-08-10"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 10,
+     "reference": 10
+    }
+   }
+  },
+  "eyes-of-wakanda": {
+   "url": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda",
+   "revision": "2026-12-04T21:35:36Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-08-01",
+     "reference": "2025-08-01"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 4,
+     "reference": 4
+    }
+   }
+  },
+  "marvel-zombies": {
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+   "revision": "2026-12-04T21:35:43Z",
+   "checks": {}
+  },
+  "your-friendly-neighborhood-spider-man": {
+   "url": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+   "revision": "2026-12-05T14:47:55Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2025-01-29",
+     "reference": "2025-01-29"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 10,
+     "reference": 10
+    }
+   }
+  },
+  "x-men-97": {
+   "url": "https://en.wikipedia.org/wiki/X-Men_'97",
+   "revision": "2026-12-04T21:38:38Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-03-20",
+     "reference": "2024-03-20"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 19,
+     "reference": 19
+    }
+   }
+  },
+  "daredevil-netflix": {
+   "url": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)",
+   "revision": "2026-12-04T21:59:45Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2015-04-10",
+     "reference": "2015-04-10"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 39,
+     "reference": 39
+    }
+   }
+  },
+  "jessica-jones": {
+   "url": "https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)",
+   "revision": "2026-12-04T22:00:33Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2015-11-20",
+     "reference": "2015-11-20"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 39,
+     "reference": 39
+    }
+   }
+  },
+  "luke-cage": {
+   "url": "https://en.wikipedia.org/wiki/Luke_Cage_(TV_series)",
+   "revision": "2026-12-04T22:01:20Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2016-09-30",
+     "reference": "2016-09-30"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 26,
+     "reference": 26
+    }
+   }
+  },
+  "iron-fist": {
+   "url": "https://en.wikipedia.org/wiki/Iron_Fist_(TV_series)",
+   "revision": "2026-12-04T22:02:02Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-03-17",
+     "reference": "2017-03-17"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 23,
+     "reference": 23
+    }
+   }
+  },
+  "the-defenders": {
+   "url": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)",
+   "revision": "2026-12-04T22:02:20Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-08-18",
+     "reference": "2017-08-18"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 8,
+     "reference": 8
+    }
+   }
+  },
+  "punisher-netflix": {
+   "url": "https://en.wikipedia.org/wiki/The_Punisher_(TV_series)",
+   "revision": "2026-12-04T22:02:27Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-11-17",
+     "reference": "2017-11-17"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 26,
+     "reference": 26
+    }
+   }
+  },
+  "agents-of-shield": {
+   "url": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+   "revision": "2026-12-04T21:56:55Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2013-09-24",
+     "reference": "2013-09-24"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 136,
+     "reference": 136
+    }
+   }
+  },
+  "agent-carter": {
+   "url": "https://en.wikipedia.org/wiki/Agent_Carter_(TV_series)",
+   "revision": "2026-12-04T21:58:26Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2015-01-06",
+     "reference": "2015-01-06"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 18,
+     "reference": 18
+    }
+   }
+  },
+  "inhumans": {
+   "url": "https://en.wikipedia.org/wiki/Inhumans_(TV_series)",
+   "revision": "2026-12-04T21:58:43Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-09-29",
+     "reference": "2017-09-29"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 8,
+     "reference": 8
+    }
+   }
+  },
+  "runaways": {
+   "url": "https://en.wikipedia.org/wiki/Runaways_(TV_series)",
+   "revision": "2026-12-04T22:03:30Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-11-21",
+     "reference": "2017-11-21"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 33,
+     "reference": 33
+    }
+   }
+  },
+  "cloak-and-dagger": {
+   "url": "https://en.wikipedia.org/wiki/Cloak_%26_Dagger_(TV_series)",
+   "revision": "2026-12-04T22:04:54Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-06-07",
+     "reference": "2018-06-07"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 20,
+     "reference": 20
+    }
+   }
+  },
+  "helstrom": {
+   "url": "https://en.wikipedia.org/wiki/Helstrom_(TV_series)",
+   "revision": "2026-12-04T22:07:33Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2020-10-16",
+     "reference": "2020-10-16"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 10,
+     "reference": 10
+    }
+   }
+  },
+  "x-men-animated-series": {
+   "url": "https://en.wikipedia.org/wiki/X-Men%3A_The_Animated_Series",
+   "revision": "2026-11-29T10:19:40Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "1992-10-31",
+     "reference": "1992-10-31"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 76,
+     "reference": 76
+    }
+   }
+  },
+  "x-men": {
+   "url": "https://en.wikipedia.org/wiki/X-Men_(film)",
+   "revision": "2026-11-28T10:58:18Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2000-07-14",
+     "reference": "2000-07-14"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 104,
+     "reference": 104
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Bryan Singer"
+     ],
+     "reference": "Bryan Singer"
+    }
+   }
+  },
+  "x2": {
+   "url": "https://en.wikipedia.org/wiki/X2_(film)",
+   "revision": "2026-11-22T06:14:46Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2003-05-02",
+     "reference": "2003-05-02"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 133,
+     "reference": 133
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Bryan Singer"
+     ],
+     "reference": "Bryan Singer"
+    }
+   }
+  },
+  "x-men-last-stand": {
+   "url": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+   "revision": "2026-12-07T08:29:27Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2006-05-26",
+     "reference": "2006-05-26"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 104,
+     "reference": 104
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Brett Ratner"
+     ],
+     "reference": "Brett Ratner"
+    }
+   }
+  },
+  "x-men-origins-wolverine": {
+   "url": "https://en.wikipedia.org/wiki/X-Men_Origins%3A_Wolverine",
+   "revision": "2026-12-06T09:24:41Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2009-05-01",
+     "reference": "2009-05-01"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 107,
+     "reference": 107
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Gavin Hood"
+     ],
+     "reference": "Gavin Hood"
+    }
+   }
+  },
+  "x-men-first-class": {
+   "url": "https://en.wikipedia.org/wiki/X-Men%3A_First_Class",
+   "revision": "2026-11-24T14:33:06Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2011-06-03",
+     "reference": "2011-06-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 132,
+     "reference": 132
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Matthew Vaughn"
+     ],
+     "reference": "Matthew Vaughn"
+    }
+   }
+  },
+  "the-wolverine": {
+   "url": "https://en.wikipedia.org/wiki/The_Wolverine_(film)",
+   "revision": "2026-11-28T10:40:59Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2013-07-26",
+     "reference": "2013-07-26"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 126,
+     "reference": 126
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "James Mangold"
+     ],
+     "reference": "James Mangold"
+    }
+   }
+  },
+  "days-of-future-past": {
+   "url": "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+   "revision": "2026-12-02T20:53:58Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2014-05-23",
+     "reference": "2014-05-23"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 131,
+     "reference": 131
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Bryan Singer"
+     ],
+     "reference": "Bryan Singer"
+    }
+   }
+  },
+  "x-men-apocalypse": {
+   "url": "https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse",
+   "revision": "2026-11-23T23:48:16Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2016-05-27",
+     "reference": "2016-05-27"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 144,
+     "reference": 144
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Bryan Singer"
+     ],
+     "reference": "Bryan Singer"
+    }
+   }
+  },
+  "dark-phoenix": {
+   "url": "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)",
+   "revision": "2026-12-06T08:13:44Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2019-06-07",
+     "reference": "2019-06-07"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 114,
+     "reference": 114
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Simon Kinberg"
+     ],
+     "reference": "Simon Kinberg"
+    }
+   }
+  },
+  "deadpool": {
+   "url": "https://en.wikipedia.org/wiki/Deadpool_(film)",
+   "revision": "2026-12-03T18:32:36Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2016-02-12",
+     "reference": "2016-02-12"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 108,
+     "reference": 108
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Tim Miller"
+     ],
+     "reference": "Tim Miller"
+    }
+   }
+  },
+  "deadpool-2": {
+   "url": "https://en.wikipedia.org/wiki/Deadpool_2",
+   "revision": "2026-12-06T11:27:14Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-05-18",
+     "reference": "2018-05-18"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 119,
+     "reference": 119
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "David Leitch"
+     ],
+     "reference": "David Leitch"
+    }
+   }
+  },
+  "logan": {
+   "url": "https://en.wikipedia.org/wiki/Logan_(film)",
+   "revision": "2026-12-02T07:03:44Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-03-03",
+     "reference": "2017-03-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 137,
+     "reference": 137
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "James Mangold"
+     ],
+     "reference": "James Mangold"
+    }
+   }
+  },
+  "new-mutants": {
+   "url": "https://en.wikipedia.org/wiki/The_New_Mutants_(film)",
+   "revision": "2026-12-02T03:35:38Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2020-08-28",
+     "reference": "2020-08-28"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 94,
+     "reference": 94
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Josh Boone"
+     ],
+     "reference": "Josh Boone"
+    }
+   }
+  },
+  "spider-man-2002": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+   "revision": "2026-12-07T07:19:03Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2002-05-03",
+     "reference": "2002-05-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 121,
+     "reference": 121
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Sam Raimi"
+     ],
+     "reference": "Sam Raimi"
+    }
+   }
+  },
+  "spider-man-2": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man_2",
+   "revision": "2026-12-03T17:24:37Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2004-06-30",
+     "reference": "2004-06-30"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 127,
+     "reference": 127
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Sam Raimi"
+     ],
+     "reference": "Sam Raimi"
+    }
+   }
+  },
+  "spider-man-3": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man_3",
+   "revision": "2026-12-06T09:10:34Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2007-05-04",
+     "reference": "2007-05-04"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 139,
+     "reference": 139
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Sam Raimi"
+     ],
+     "reference": "Sam Raimi"
+    }
+   }
+  },
+  "amazing-spider-man": {
+   "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)",
+   "revision": "2026-11-28T10:32:45Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2012-07-03",
+     "reference": "2012-07-03"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 136,
+     "reference": 136
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Marc Webb"
+     ],
+     "reference": "Marc Webb"
+    }
+   }
+  },
+  "amazing-spider-man-2": {
+   "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2",
+   "revision": "2026-12-05T11:45:29Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2014-05-02",
+     "reference": "2014-05-02"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 142,
+     "reference": 142
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Marc Webb"
+     ],
+     "reference": "Marc Webb"
+    }
+   }
+  },
+  "venom": {
+   "url": "https://en.wikipedia.org/wiki/Venom_(2018_film)",
+   "revision": "2026-12-06T09:20:51Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-10-05",
+     "reference": "2018-10-05"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 112,
+     "reference": 112
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Ruben Fleischer"
+     ],
+     "reference": "Ruben Fleischer"
+    }
+   }
+  },
+  "venom-let-there-be-carnage": {
+   "url": "https://en.wikipedia.org/wiki/Venom%3A_Let_There_Be_Carnage",
+   "revision": "2026-09-25T03:47:08Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2021-10-01",
+     "reference": "2021-10-01"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 97,
+     "reference": 97
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Andy Serkis"
+     ],
+     "reference": "Andy Serkis"
+    }
+   }
+  },
+  "venom-the-last-dance": {
+   "url": "https://en.wikipedia.org/wiki/Venom%3A_The_Last_Dance",
+   "revision": "2026-12-05T19:08:53Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-10-25",
+     "reference": "2024-10-25"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 109,
+     "reference": 109
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Kelly Marcel"
+     ],
+     "reference": "Kelly Marcel"
+    }
+   }
+  },
+  "morbius": {
+   "url": "https://en.wikipedia.org/wiki/Morbius_(film)",
+   "revision": "2026-10-26T08:49:18Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2022-04-01",
+     "reference": "2022-04-01"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 104,
+     "reference": 104
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Daniel Espinosa"
+     ],
+     "reference": "Daniel Espinosa"
+    }
+   }
+  },
+  "madame-web": {
+   "url": "https://en.wikipedia.org/wiki/Madame_Web_(film)",
+   "revision": "2026-11-23T21:33:05Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-02-14",
+     "reference": "2024-02-14"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 116,
+     "reference": 116
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "S.J. Clarkson"
+     ],
+     "reference": "S. J. Clarkson"
+    }
+   }
+  },
+  "kraven-the-hunter": {
+   "url": "https://en.wikipedia.org/wiki/Kraven_the_Hunter_(film)",
+   "revision": "2026-11-28T03:09:02Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2024-12-13",
+     "reference": "2024-12-13"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 127,
+     "reference": 127
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "J.C. Chandor"
+     ],
+     "reference": "J.C. Chandor"
+    }
+   }
+  },
+  "into-the-spider-verse": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse",
+   "revision": "2026-11-30T18:25:06Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2018-12-14",
+     "reference": "2018-12-14"
+    }
+   }
+  },
+  "across-the-spider-verse": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Across_the_Spider-Verse",
+   "revision": "2026-12-06T07:57:35Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2023-06-02",
+     "reference": "2023-06-02"
+    }
+   }
+  },
+  "blade": {
+   "url": "https://en.wikipedia.org/wiki/Blade_(1998_film)",
+   "revision": "2026-12-05T16:13:54Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "1998-08-21",
+     "reference": "1998-08-21"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 120,
+     "reference": 120
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Stephen Norrington"
+     ],
+     "reference": "Stephen Norrington"
+    }
+   }
+  },
+  "blade-ii": {
+   "url": "https://en.wikipedia.org/wiki/Blade_II",
+   "revision": "2026-11-19T20:20:59Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2002-03-22",
+     "reference": "2002-03-22"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 117,
+     "reference": 117
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Guillermo del Toro"
+     ],
+     "reference": "Guillermo del Toro"
+    }
+   }
+  },
+  "blade-trinity": {
+   "url": "https://en.wikipedia.org/wiki/Blade%3A_Trinity",
+   "revision": "2026-11-28T21:56:23Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2004-12-08",
+     "reference": "2004-12-08"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 113,
+     "reference": 113
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "David S. Goyer"
+     ],
+     "reference": "David S. Goyer"
+    }
+   }
+  },
+  "daredevil-2003": {
+   "url": "https://en.wikipedia.org/wiki/Daredevil_(film)",
+   "revision": "2026-11-28T03:43:24Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2003-02-14",
+     "reference": "2003-02-14"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 103,
+     "reference": 103
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Mark Steven Johnson"
+     ],
+     "reference": "Mark Steven Johnson"
+    }
+   }
+  },
+  "elektra": {
+   "url": "https://en.wikipedia.org/wiki/Elektra_(2005_film)",
+   "revision": "2026-11-26T09:47:35Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2005-01-14",
+     "reference": "2005-01-14"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 97,
+     "reference": 97
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Rob Bowman"
+     ],
+     "reference": "Rob Bowman"
+    }
+   }
+  },
+  "hulk-2003": {
+   "url": "https://en.wikipedia.org/wiki/Hulk_(film)",
+   "revision": "2026-12-05T12:18:37Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2003-06-20",
+     "reference": "2003-06-20"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 138,
+     "reference": 138
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Ang Lee"
+     ],
+     "reference": "Ang Lee"
+    }
+   }
+  },
+  "ghost-rider": {
+   "url": "https://en.wikipedia.org/wiki/Ghost_Rider_(2007_film)",
+   "revision": "2026-11-25T22:39:43Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2007-02-16",
+     "reference": "2007-02-16"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 110,
+     "reference": 110
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Mark Steven Johnson"
+     ],
+     "reference": "Mark Steven Johnson"
+    }
+   }
+  },
+  "ghost-rider-spirit-of-vengeance": {
+   "url": "https://en.wikipedia.org/wiki/Ghost_Rider%3A_Spirit_of_Vengeance",
+   "revision": "2026-11-21T21:19:38Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2012-02-17",
+     "reference": "2012-02-17"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 95,
+     "reference": 95
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Mark Neveldine",
+      "Brian Taylor"
+     ],
+     "reference": "Neveldine/Taylor"
+    }
+   }
+  },
+  "punisher-2004": {
+   "url": "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)",
+   "revision": "2026-12-02T17:07:19Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2004-04-16",
+     "reference": "2004-04-16"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 123,
+     "reference": 123
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Jonathan Hensleigh"
+     ],
+     "reference": "Jonathan Hensleigh"
+    }
+   }
+  },
+  "punisher-war-zone": {
+   "url": "https://en.wikipedia.org/wiki/Punisher%3A_War_Zone",
+   "revision": "2026-12-06T09:01:06Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2008-12-05",
+     "reference": "2008-12-05"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 103,
+     "reference": 103
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Lexi Alexander"
+     ],
+     "reference": "Lexi Alexander"
+    }
+   }
+  },
+  "fantastic-four-2005": {
+   "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)",
+   "revision": "2026-12-07T12:03:45Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2005-07-08",
+     "reference": "2005-07-08"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 106,
+     "reference": 106
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Tim Story"
+     ],
+     "reference": "Tim Story"
+    }
+   }
+  },
+  "rise-of-the-silver-surfer": {
+   "url": "https://en.wikipedia.org/wiki/Fantastic_Four%3A_Rise_of_the_Silver_Surfer",
+   "revision": "2026-11-21T21:32:13Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2007-06-15",
+     "reference": "2007-06-15"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 92,
+     "reference": 92
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Tim Story"
+     ],
+     "reference": "Tim Story"
+    }
+   }
+  },
+  "fantastic-four-2015": {
+   "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)",
+   "revision": "2026-12-04T10:01:16Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2015-08-07",
+     "reference": "2015-08-07"
+    },
+    "runtime": {
+     "status": "match",
+     "ours": 100,
+     "reference": 100
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Josh Trank"
+     ],
+     "reference": "Josh Trank"
+    }
+   }
+  },
+  "spider-noir": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Noir",
+   "revision": "2026-12-07T18:59:00Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2026-05-25",
+     "reference": "2026-05-25"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 8,
+     "reference": 8
+    }
+   }
+  },
+  "legion": {
+   "url": "https://en.wikipedia.org/wiki/Legion_(TV_series)",
+   "revision": "2026-11-26T00:57:26Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-02-08",
+     "reference": "2017-02-08"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 27,
+     "reference": 27
+    }
+   }
+  },
+  "the-gifted": {
+   "url": "https://en.wikipedia.org/wiki/The_Gifted_(American_TV_series)",
+   "revision": "2026-11-23T01:37:27Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2017-10-02",
+     "reference": "2017-10-02"
+    },
+    "episodes": {
+     "status": "match",
+     "ours": 29,
+     "reference": 29
+    }
+   }
+  },
+  "avengers-doomsday": {
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+   "revision": "2026-12-07T15:06:19Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2026-12-18",
+     "reference": "2026-12-18"
+    },
+    "runtime": {
+     "status": "mismatch",
+     "ours": 151,
+     "reference": 150
+    },
+    "directors": {
+     "status": "match",
+     "ours": [
+      "Anthony Russo",
+      "Joe Russo"
+     ],
+     "reference": "Anthony Russo (director), Anthony Russo, Joe Russo (director), Joe Russo"
+    }
+   }
+  },
+  "daredevil-born-again-s3": {
+   "url": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again_season_3",
+   "revision": "2026-12-07T18:59:46Z",
+   "checks": {
+    "release": {
+     "status": "missing",
+     "ours": null,
+     "reference": null
+    }
+   }
+  },
+  "yfnsm-season-2": {
+   "url": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_2",
+   "revision": "2026-12-05T14:47:05Z",
+   "checks": {
+    "release": {
+     "status": "missing",
+     "ours": "2027-01-13",
+     "reference": null
+    }
+   }
+  },
+  "marvel-zombies-winter-soldier": {
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+   "revision": "2026-12-04T21:35:43Z",
+   "checks": {}
+  },
+  "x-men-mcu": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+   "revision": "2026-12-06T19:26:23Z",
+   "checks": {}
+  },
+  "ghost-rider-2028": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+   "revision": "2026-12-06T19:26:23Z",
+   "checks": {}
+  },
+  "black-panther-3": {
+   "url": "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever",
+   "revision": "2026-12-03T21:12:49Z",
+   "checks": {}
+  },
+  "armor-wars": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+   "revision": "2026-12-06T19:26:23Z",
+   "checks": {}
+  },
+  "shang-chi-2": {
+   "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+   "revision": "2026-12-06T21:58:08Z",
+   "checks": {}
+  },
+  "beyond-the-spider-verse": {
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Beyond_the_Spider-Verse",
+   "revision": "2026-12-07T18:34:38Z",
+   "checks": {
+    "release": {
+     "status": "match",
+     "ours": "2027-06-18",
+     "reference": "2027-06-18"
+    }
+   }
+  },
+  "marvel-zombies-fist-of-khonshu": {
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+   "revision": "2026-12-04T21:35:43Z",
+   "checks": {}
+  },
+  "marvel-zombies-last-guardian": {
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+   "revision": "2026-12-04T21:35:43Z",
+   "checks": {}
+  },
+  "zodiac": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
+   "revision": "2026-11-05T15:31:11Z",
+   "checks": {}
+  },
+  "nova": {
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+   "revision": "2026-12-06T19:26:23Z",
+   "checks": {}
+  },
+  "blade-mcu": {
+   "url": "https://en.wikipedia.org/wiki/Blade_(unproduced_film)",
+   "revision": "2026-11-21T19:35:12Z",
+   "checks": {
+    "release": {
+     "status": "missing",
+     "ours": null,
+     "reference": null
+    }
+   }
+  }
+ }
+}

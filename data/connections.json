@@ -1,0 +1,1916 @@
+{
+ "connections": [
+  {
+   "from": "iron-man",
+   "to": "iron-man-2",
+   "type": "continues",
+   "note": "Tony Stark's story continues.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man",
+   "to": "the-avengers",
+   "type": "sets-up",
+   "note": "Nick Fury's post-credits pitch for the Avenger Initiative.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man",
+   "to": "incredible-hulk",
+   "type": "character",
+   "note": "Tony Stark appears in the closing scene.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man",
+   "to": "shang-chi",
+   "type": "references",
+   "note": "The Ten Rings organisation first appears here.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man",
+   "to": "ironheart",
+   "type": "references",
+   "note": "Zeke Stane is the son of this film's villain, Obadiah Stane.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "incredible-hulk",
+   "to": "the-avengers",
+   "type": "continues",
+   "note": "Bruce Banner's story continues, with Mark Ruffalo taking over the role.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "incredible-hulk",
+   "to": "she-hulk",
+   "type": "character",
+   "note": "Tim Roth returns as Emil Blonsky.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "incredible-hulk",
+   "to": "brave-new-world",
+   "type": "continues",
+   "note": "Samuel Sterns, Thaddeus Ross and Betty Ross return.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-2",
+   "to": "the-avengers",
+   "type": "sets-up",
+   "note": "Introduces Natasha Romanoff and expands S.H.I.E.L.D.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-2",
+   "to": "thor",
+   "type": "sets-up",
+   "note": "Post-credits scene: Coulson finds Mjolnir.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-2",
+   "to": "iron-man-3",
+   "type": "continues",
+   "note": "Tony Stark's story continues.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor",
+   "to": "the-avengers",
+   "type": "continues",
+   "note": "Loki, the Tesseract, Erik Selvig and Clint Barton carry over.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor",
+   "to": "thor-dark-world",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor",
+   "to": "wandavision",
+   "type": "character",
+   "note": "Darcy Lewis returns as an astrophysicist.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-america-first-avenger",
+   "to": "the-avengers",
+   "type": "continues",
+   "note": "Steve Rogers wakes in the present; the Tesseract resurfaces.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-america-first-avenger",
+   "to": "winter-soldier",
+   "type": "continues",
+   "note": "Steve, Bucky and Hydra.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-america-first-avenger",
+   "to": "captain-marvel",
+   "type": "references",
+   "note": "The Tesseract's journey between 1945 and 2012 is filled in.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-america-first-avenger",
+   "to": "agent-carter",
+   "type": "continues",
+   "note": "Peggy Carter's life after the war.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-marvel",
+   "to": "the-avengers",
+   "type": "sets-up",
+   "note": "Explains the origin of the Avengers Initiative and where the Tesseract was.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-marvel",
+   "to": "endgame",
+   "type": "continues",
+   "note": "Carol Danvers answers Fury's pager.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-marvel",
+   "to": "secret-invasion",
+   "type": "continues",
+   "note": "Fury, Talos and the Skrull refugees.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-marvel",
+   "to": "the-marvels",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "iron-man-3",
+   "type": "continues",
+   "note": "Tony Stark deals with the aftermath of New York.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "thor-dark-world",
+   "type": "continues",
+   "note": "Loki is imprisoned on Asgard.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "winter-soldier",
+   "type": "continues",
+   "note": "Steve and Natasha now work for S.H.I.E.L.D.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "age-of-ultron",
+   "type": "continues",
+   "note": "The next Avengers film.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "endgame",
+   "type": "references",
+   "note": "The Time Heist returns to the Battle of New York.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "loki",
+   "type": "sets-up",
+   "note": "The series follows the Loki of 2012.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "agents-of-shield",
+   "type": "continues",
+   "note": "Phil Coulson's death is the series' starting point. The films never acknowledge the series in return.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-3",
+   "to": "age-of-ultron",
+   "type": "character",
+   "note": "Tony Stark's fear of another invasion drives Ultron's creation.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-3",
+   "to": "shang-chi",
+   "type": "sets-up",
+   "note": "Trevor Slattery and the real Mandarin.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-3",
+   "to": "wonder-man",
+   "type": "character",
+   "note": "Trevor Slattery returns.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor-dark-world",
+   "to": "guardians-of-the-galaxy",
+   "type": "sets-up",
+   "note": "Post-credits scene introduces the Collector.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor-dark-world",
+   "to": "thor-ragnarok",
+   "type": "continues",
+   "note": "Loki is on the throne disguised as Odin.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor-dark-world",
+   "to": "endgame",
+   "type": "references",
+   "note": "The Time Heist returns to Asgard in 2013.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "winter-soldier",
+   "to": "age-of-ultron",
+   "type": "sets-up",
+   "note": "Post-credits scene: the sceptre and the Maximoff twins.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "winter-soldier",
+   "to": "civil-war",
+   "type": "continues",
+   "note": "The search for Bucky Barnes.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "winter-soldier",
+   "to": "agents-of-shield",
+   "type": "references",
+   "note": "The Hydra reveal reshapes the series.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-of-the-galaxy",
+   "to": "guardians-vol-2",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-of-the-galaxy",
+   "to": "infinity-war",
+   "type": "sets-up",
+   "note": "Thanos and the Power Stone.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-of-the-galaxy",
+   "to": "i-am-groot",
+   "type": "continues",
+   "note": "Shorts about Baby Groot.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-of-the-galaxy",
+   "to": "endgame",
+   "type": "references",
+   "note": "The Time Heist returns to Morag in 2014.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-vol-2",
+   "to": "infinity-war",
+   "type": "continues",
+   "note": "The Guardians meet the Avengers.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-vol-2",
+   "to": "guardians-vol-3",
+   "type": "sets-up",
+   "note": "Ayesha creates Adam.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-vol-2",
+   "to": "guardians-holiday-special",
+   "type": "character",
+   "note": "The team, now with Mantis.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "guardians-holiday-special",
+   "to": "guardians-vol-3",
+   "type": "continues",
+   "note": "Knowhere, Cosmo and Mantis's secret.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "age-of-ultron",
+   "to": "civil-war",
+   "type": "continues",
+   "note": "Sokovia's destruction leads to the Accords.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "age-of-ultron",
+   "to": "thor-ragnarok",
+   "type": "sets-up",
+   "note": "Thor's visions; Hulk leaves in the Quinjet.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "age-of-ultron",
+   "to": "infinity-war",
+   "type": "sets-up",
+   "note": "The Mind Stone and Thanos's gauntlet.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "age-of-ultron",
+   "to": "black-panther",
+   "type": "sets-up",
+   "note": "Ulysses Klaue and stolen vibranium.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "age-of-ultron",
+   "to": "wandavision",
+   "type": "character",
+   "note": "Wanda and Vision's relationship begins.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "age-of-ultron",
+   "to": "visionquest",
+   "type": "continues",
+   "note": "Ultron returns.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ant-man",
+   "to": "civil-war",
+   "type": "sets-up",
+   "note": "Post-credits scene: Sam recommends Scott Lang.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ant-man",
+   "to": "ant-man-and-the-wasp",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "ant-man-and-the-wasp",
+   "type": "continues",
+   "note": "Scott is under house arrest for siding with Steve.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "black-panther",
+   "type": "continues",
+   "note": "T'Challa returns home after his father's death.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "homecoming",
+   "type": "continues",
+   "note": "Peter Parker after his first outing with the Avengers.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "black-widow",
+   "type": "continues",
+   "note": "Natasha on the run from the Accords.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "infinity-war",
+   "type": "continues",
+   "note": "The Avengers are still divided when Thanos arrives.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "falcon-and-winter-soldier",
+   "type": "character",
+   "note": "Helmut Zemo returns.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "civil-war",
+   "to": "your-friendly-neighborhood-spider-man",
+   "type": "alternate-timeline",
+   "note": "The series branches from this moment: an alternate timeline in which Norman Osborn, not Tony Stark, mentors Peter Parker.",
+   "confidence": "officially-confirmed",
+   "source": "yfnsm-s2-wiki"
+  },
+  {
+   "from": "doctor-strange",
+   "to": "thor-ragnarok",
+   "type": "sets-up",
+   "note": "Post-credits scene: Strange helps Thor find Odin.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "doctor-strange",
+   "to": "infinity-war",
+   "type": "continues",
+   "note": "The Time Stone.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "doctor-strange",
+   "to": "multiverse-of-madness",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "doctor-strange",
+   "to": "no-way-home",
+   "type": "character",
+   "note": "Stephen Strange casts the spell.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "homecoming",
+   "to": "far-from-home",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "homecoming",
+   "to": "infinity-war",
+   "type": "character",
+   "note": "Peter Parker joins the fight against Thanos.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "homecoming",
+   "to": "morbius",
+   "type": "multiverse",
+   "note": "Adrian Toomes appears in Sony's universe.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "homecoming",
+   "to": "brand-new-day",
+   "type": "character",
+   "note": "Mac Gargan returns as Scorpion.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "homecoming",
+   "to": "across-the-spider-verse",
+   "type": "multiverse",
+   "note": "Donald Glover reprises Aaron Davis in a live-action cameo.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor-ragnarok",
+   "to": "infinity-war",
+   "type": "continues",
+   "note": "Thanos intercepts the Asgardian ship.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thor-ragnarok",
+   "to": "love-and-thunder",
+   "type": "continues",
+   "note": "Thor, Valkyrie and Korg.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "black-panther",
+   "to": "infinity-war",
+   "type": "continues",
+   "note": "The battle for Wakanda.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "black-panther",
+   "to": "wakanda-forever",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "black-panther",
+   "to": "falcon-and-winter-soldier",
+   "type": "character",
+   "note": "Bucky's time in Wakanda and the Dora Milaje.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "eyes-of-wakanda",
+   "to": "black-panther",
+   "type": "thematic",
+   "note": "Wakanda's history before T'Challa.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ant-man-and-the-wasp",
+   "to": "endgame",
+   "type": "continues",
+   "note": "Scott returns from the Quantum Realm with the key to time travel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ant-man-and-the-wasp",
+   "to": "quantumania",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ant-man-and-the-wasp",
+   "to": "wandavision",
+   "type": "character",
+   "note": "Jimmy Woo returns.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ant-man-and-the-wasp",
+   "to": "thunderbolts",
+   "type": "character",
+   "note": "Ava Starr / Ghost returns.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "infinity-war",
+   "to": "endgame",
+   "type": "continues",
+   "note": "Direct continuation.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "infinity-war",
+   "to": "captain-marvel",
+   "type": "sets-up",
+   "note": "Post-credits scene: Fury's pager.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "far-from-home",
+   "type": "continues",
+   "note": "A world without Tony Stark.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "loki",
+   "type": "continues",
+   "note": "The 2012 Loki escapes with the Tesseract.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "wandavision",
+   "type": "continues",
+   "note": "Wanda's grief for Vision.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "falcon-and-winter-soldier",
+   "type": "continues",
+   "note": "Sam is given the shield.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "hawkeye",
+   "type": "continues",
+   "note": "Clint's years as Ronin and Natasha's death.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "love-and-thunder",
+   "type": "continues",
+   "note": "Thor leaves with the Guardians.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "guardians-vol-3",
+   "type": "character",
+   "note": "The Gamora of 2014 remains in the present.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "black-widow",
+   "type": "references",
+   "note": "Released after Natasha's death; the post-credits scene is set after it.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "eternals",
+   "type": "references",
+   "note": "The Blip's reversal triggers the Emergence.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "quantumania",
+   "type": "character",
+   "note": "Scott Lang, now famous for saving the universe.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "endgame",
+   "to": "avengers-doomsday",
+   "type": "character",
+   "note": "Chris Evans returns as Steve Rogers.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "agent-carter",
+   "to": "endgame",
+   "type": "character",
+   "note": "James D'Arcy's Edwin Jarvis appears in 1970.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "far-from-home",
+   "to": "no-way-home",
+   "type": "continues",
+   "note": "Peter's identity is exposed.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "far-from-home",
+   "to": "secret-invasion",
+   "type": "sets-up",
+   "note": "Fury is in space while Talos covers for him.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "black-widow",
+   "to": "hawkeye",
+   "type": "sets-up",
+   "note": "Valentina sends Yelena after Clint Barton.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "black-widow",
+   "to": "thunderbolts",
+   "type": "continues",
+   "note": "Yelena and Alexei.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "falcon-and-winter-soldier",
+   "to": "brave-new-world",
+   "type": "continues",
+   "note": "Sam Wilson as Captain America; Joaquin Torres and Isaiah Bradley.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "falcon-and-winter-soldier",
+   "to": "thunderbolts",
+   "type": "continues",
+   "note": "John Walker, Bucky Barnes and Valentina.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "hawkeye",
+   "to": "echo",
+   "type": "continues",
+   "note": "Maya Lopez after shooting Wilson Fisk.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "hawkeye",
+   "to": "thunderbolts",
+   "type": "character",
+   "note": "Yelena Belova.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "hawkeye",
+   "to": "the-marvels",
+   "type": "sets-up",
+   "note": "Kamala Khan recruits Kate Bishop.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "wandavision",
+   "to": "multiverse-of-madness",
+   "type": "continues",
+   "note": "Wanda and the Darkhold.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "wandavision",
+   "to": "agatha-all-along",
+   "type": "continues",
+   "note": "Agatha is left under Wanda's spell in Westview.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "wandavision",
+   "to": "visionquest",
+   "type": "continues",
+   "note": "White Vision's story.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "wandavision",
+   "to": "the-marvels",
+   "type": "character",
+   "note": "Monica Rambeau and her powers.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "agatha-all-along",
+   "to": "visionquest",
+   "type": "continues",
+   "note": "Billy Maximoff searches for Tommy.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "multiverse-of-madness",
+   "to": "agatha-all-along",
+   "type": "references",
+   "note": "Wanda's fate is the backdrop.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "loki",
+   "to": "quantumania",
+   "type": "continues",
+   "note": "Kang is a variant of He Who Remains; the post-credits scene comes from Loki season 2.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "loki",
+   "to": "deadpool-and-wolverine",
+   "type": "continues",
+   "note": "The TVA.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "loki",
+   "to": "multiverse-of-madness",
+   "type": "sets-up",
+   "note": "The multiverse branches at the end of season 1.",
+   "confidence": "strongly-supported",
+   "source": "editorial"
+  },
+  {
+   "from": "loki",
+   "to": "avengers-doomsday",
+   "type": "character",
+   "note": "Tom Hiddleston's Loki is in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "what-if",
+   "to": "multiverse-of-madness",
+   "type": "multiverse",
+   "note": "A Captain Carter variant appears in live action on Earth-838.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "what-if",
+   "to": "marvel-zombies",
+   "type": "continues",
+   "note": "Continues the zombie universe from season 1.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "marvel-zombies",
+   "to": "marvel-zombies-winter-soldier",
+   "type": "continues",
+   "note": "Announced follow-up.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "no-way-home",
+   "to": "multiverse-of-madness",
+   "type": "sets-up",
+   "note": "Strange's tampering with the multiverse; the film ends with a Multiverse of Madness trailer.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "no-way-home",
+   "to": "brand-new-day",
+   "type": "continues",
+   "note": "Peter Parker after the world forgets him.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "no-way-home",
+   "to": "venom-the-last-dance",
+   "type": "multiverse",
+   "note": "Eddie Brock returns home from the MCU.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "no-way-home",
+   "to": "morbius",
+   "type": "multiverse",
+   "note": "The spell is the reason Toomes changes universe.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "no-way-home",
+   "to": "wonder-man",
+   "type": "character",
+   "note": "Agent Cleary of Damage Control.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "no-way-home",
+   "to": "across-the-spider-verse",
+   "type": "references",
+   "note": "Miguel O'Hara mentions the events in dialogue.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "spider-man-2002",
+   "to": "spider-man-2",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "spider-man-2",
+   "to": "spider-man-3",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "spider-man-2002",
+   "to": "no-way-home",
+   "type": "multiverse",
+   "note": "Tobey Maguire's Peter Parker and Willem Dafoe's Green Goblin.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "spider-man-2",
+   "to": "no-way-home",
+   "type": "multiverse",
+   "note": "Alfred Molina's Doctor Octopus.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "spider-man-3",
+   "to": "no-way-home",
+   "type": "multiverse",
+   "note": "Sandman.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "amazing-spider-man",
+   "to": "amazing-spider-man-2",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "amazing-spider-man",
+   "to": "no-way-home",
+   "type": "multiverse",
+   "note": "Andrew Garfield's Peter Parker and the Lizard.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "amazing-spider-man-2",
+   "to": "no-way-home",
+   "type": "multiverse",
+   "note": "Electro, and this Peter's grief over Gwen Stacy.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "venom",
+   "to": "venom-let-there-be-carnage",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "venom-let-there-be-carnage",
+   "to": "venom-the-last-dance",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "venom-let-there-be-carnage",
+   "to": "no-way-home",
+   "type": "multiverse",
+   "note": "Post-credits scene sends Eddie Brock into the MCU.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "venom",
+   "to": "morbius",
+   "type": "thematic",
+   "note": "Part of the same Sony slate; Morbius mentions an incident in San Francisco.",
+   "confidence": "strongly-supported",
+   "source": "editorial"
+  },
+  {
+   "from": "into-the-spider-verse",
+   "to": "across-the-spider-verse",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "the-defenders",
+   "type": "continues",
+   "note": "Matt Murdock joins the other Netflix heroes.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "jessica-jones",
+   "to": "the-defenders",
+   "type": "continues",
+   "note": "Jessica Jones joins the team.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "jessica-jones",
+   "to": "luke-cage",
+   "type": "continues",
+   "note": "Luke Cage is introduced in Jessica Jones.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "luke-cage",
+   "to": "the-defenders",
+   "type": "continues",
+   "note": "Luke Cage joins the team.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-fist",
+   "to": "the-defenders",
+   "type": "continues",
+   "note": "Danny Rand and the war with the Hand.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "punisher-netflix",
+   "type": "continues",
+   "note": "Frank Castle is introduced in Daredevil season 2.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "no-way-home",
+   "type": "character",
+   "note": "Charlie Cox returns as Matt Murdock.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "hawkeye",
+   "type": "character",
+   "note": "Vincent D'Onofrio returns as Wilson Fisk.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "she-hulk",
+   "type": "character",
+   "note": "Matt Murdock guest stars.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "echo",
+   "type": "character",
+   "note": "Fisk and Murdock both appear.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-netflix",
+   "to": "daredevil-born-again",
+   "type": "continues",
+   "note": "Direct continuation.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "echo",
+   "to": "daredevil-born-again",
+   "type": "sets-up",
+   "note": "Fisk turns his attention to the mayor's office.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "punisher-netflix",
+   "to": "daredevil-born-again",
+   "type": "character",
+   "note": "Frank Castle returns in season 1.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "jessica-jones",
+   "to": "daredevil-born-again",
+   "type": "character",
+   "note": "Jessica Jones returns in season 2.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "luke-cage",
+   "to": "daredevil-born-again",
+   "type": "character",
+   "note": "Luke Cage appears briefly in the season 2 finale.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "punisher-netflix",
+   "to": "punisher-one-last-kill",
+   "type": "continues",
+   "note": "Frank Castle's story.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-born-again",
+   "to": "punisher-one-last-kill",
+   "type": "continues",
+   "note": "Follows Castle after Born Again season 1.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "punisher-one-last-kill",
+   "to": "brand-new-day",
+   "type": "continues",
+   "note": "Jon Bernthal's Punisher appears next in this film.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-defenders",
+   "to": "brand-new-day",
+   "type": "references",
+   "note": "The Hand appear among the criminals Spider-Man stops.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "shang-chi",
+   "to": "she-hulk",
+   "type": "references",
+   "note": "Banner's arm device, Wong and the Abomination's cage fight.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "shang-chi",
+   "to": "wonder-man",
+   "type": "character",
+   "note": "Trevor Slattery returns.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "shang-chi",
+   "to": "brand-new-day",
+   "type": "references",
+   "note": "Banner's inhibitor.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "shang-chi",
+   "to": "shang-chi-2",
+   "type": "sequel",
+   "note": "Announced sequel.",
+   "confidence": "officially-confirmed",
+   "source": "films-wiki"
+  },
+  {
+   "from": "shang-chi",
+   "to": "avengers-doomsday",
+   "type": "character",
+   "note": "Simu Liu's Shang-Chi is in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "she-hulk",
+   "to": "brand-new-day",
+   "type": "references",
+   "note": "Banner's inhibitor is explained in She-Hulk.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "she-hulk",
+   "to": "daredevil-born-again",
+   "type": "character",
+   "note": "Matt Murdock's most recent prior appearance in costume.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "eternals",
+   "to": "brave-new-world",
+   "type": "continues",
+   "note": "The Celestial in the Indian Ocean is the source of adamantium.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thunderbolts",
+   "to": "brand-new-day",
+   "type": "character",
+   "note": "Yelena Belova appears.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thunderbolts",
+   "to": "fantastic-four-first-steps",
+   "type": "sets-up",
+   "note": "Post-credits scene: the Fantastic Four's ship arrives.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "thunderbolts",
+   "to": "avengers-doomsday",
+   "type": "continues",
+   "note": "The New Avengers; Doomsday is set fourteen months later.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "brave-new-world",
+   "to": "avengers-doomsday",
+   "type": "continues",
+   "note": "Sam Wilson is asked to rebuild the Avengers.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "fantastic-four-first-steps",
+   "to": "avengers-doomsday",
+   "type": "continues",
+   "note": "Mid-credits scene introduces Doctor Doom.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "avengers-doomsday",
+   "to": "avengers-secret-wars",
+   "type": "continues",
+   "note": "Announced as a two-part finale to the Multiverse Saga.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "brand-new-day",
+   "to": "x-men-mcu",
+   "type": "sets-up",
+   "note": "Sadie Sink's Jean Grey is introduced here and is in the X-Men film's announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "ms-marvel",
+   "to": "the-marvels",
+   "type": "continues",
+   "note": "Leads directly into the film.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ms-marvel",
+   "to": "wonder-man",
+   "type": "character",
+   "note": "Agent Cleary of Damage Control.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ms-marvel",
+   "to": "x-men-mcu",
+   "type": "thematic",
+   "note": "Kamala Khan is the first MCU character said to have a 'mutation'.",
+   "confidence": "strongly-supported",
+   "source": "editorial"
+  },
+  {
+   "from": "secret-invasion",
+   "to": "the-marvels",
+   "type": "character",
+   "note": "Nick Fury.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "secret-invasion",
+   "to": "armor-wars",
+   "type": "sets-up",
+   "note": "James Rhodes's situation at the end of the series is expected to matter, but no plot has been confirmed.",
+   "confidence": "unconfirmed",
+   "source": "editorial"
+  },
+  {
+   "from": "wakanda-forever",
+   "to": "ironheart",
+   "type": "continues",
+   "note": "Riri Williams returns home.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "wakanda-forever",
+   "to": "black-panther-3",
+   "type": "sequel",
+   "note": "Announced sequel.",
+   "confidence": "officially-confirmed",
+   "source": "films-wiki"
+  },
+  {
+   "from": "wakanda-forever",
+   "to": "avengers-doomsday",
+   "type": "character",
+   "note": "Shuri, M'Baku and Namor are in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "quantumania",
+   "to": "avengers-doomsday",
+   "type": "character",
+   "note": "Scott and Cassie Lang are in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "love-and-thunder",
+   "to": "avengers-doomsday",
+   "type": "character",
+   "note": "Thor is in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "multiverse-of-madness",
+   "to": "avengers-doomsday",
+   "type": "sets-up",
+   "note": "Incursions and colliding universes.",
+   "confidence": "strongly-supported",
+   "source": "editorial"
+  },
+  {
+   "from": "multiverse-of-madness",
+   "to": "deadpool-and-wolverine",
+   "type": "references",
+   "note": "The 'Earth-616' naming and the idea of variants carry over.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men",
+   "to": "x2",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x2",
+   "to": "x-men-last-stand",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men",
+   "to": "x-men-origins-wolverine",
+   "type": "character",
+   "note": "Logan's backstory.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men-last-stand",
+   "to": "the-wolverine",
+   "type": "continues",
+   "note": "Logan after Jean Grey's death.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-wolverine",
+   "to": "days-of-future-past",
+   "type": "sets-up",
+   "note": "Post-credits scene.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men-first-class",
+   "to": "days-of-future-past",
+   "type": "continues",
+   "note": "The younger cast.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "days-of-future-past",
+   "to": "x-men-apocalypse",
+   "type": "continues",
+   "note": "The revised timeline.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men-apocalypse",
+   "to": "dark-phoenix",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "days-of-future-past",
+   "to": "logan",
+   "type": "character",
+   "note": "An older Logan and Xavier in a later future.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "dark-phoenix",
+   "to": "new-mutants",
+   "type": "thematic",
+   "note": "Loosely shares the Fox X-Men setting.",
+   "confidence": "strongly-supported",
+   "source": "editorial"
+  },
+  {
+   "from": "x-men-origins-wolverine",
+   "to": "deadpool",
+   "type": "character",
+   "note": "Wade Wilson, reinvented.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "deadpool",
+   "to": "deadpool-2",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "deadpool-2",
+   "to": "deadpool-and-wolverine",
+   "type": "continues",
+   "note": "Wade Wilson and his supporting cast.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "logan",
+   "to": "deadpool-and-wolverine",
+   "type": "continues",
+   "note": "Logan's death and Laura's return.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men",
+   "to": "deadpool-and-wolverine",
+   "type": "character",
+   "note": "Hugh Jackman plays a variant of the Wolverine he originated here.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men",
+   "to": "multiverse-of-madness",
+   "type": "multiverse",
+   "note": "Patrick Stewart plays an Earth-838 Charles Xavier — a variant, not the Fox character.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men",
+   "to": "avengers-doomsday",
+   "type": "multiverse",
+   "note": "Patrick Stewart, Ian McKellen and James Marsden are in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "x2",
+   "to": "avengers-doomsday",
+   "type": "multiverse",
+   "note": "Alan Cumming and Rebecca Romijn are in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "x-men-last-stand",
+   "to": "the-marvels",
+   "type": "multiverse",
+   "note": "Kelsey Grammer's Beast appears in the post-credits scene.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-marvels",
+   "to": "avengers-doomsday",
+   "type": "sets-up",
+   "note": "Kelsey Grammer's Beast is in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "deadpool-and-wolverine",
+   "to": "avengers-doomsday",
+   "type": "sets-up",
+   "note": "Earth-10005's heroes; Channing Tatum's Gambit is in the announced cast.",
+   "confidence": "officially-confirmed",
+   "source": "doomsday-wiki"
+  },
+  {
+   "from": "blade",
+   "to": "blade-ii",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "blade-ii",
+   "to": "blade-trinity",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "blade",
+   "to": "deadpool-and-wolverine",
+   "type": "multiverse",
+   "note": "Wesley Snipes returns as Blade.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "daredevil-2003",
+   "to": "elektra",
+   "type": "continues",
+   "note": "Spin-off.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "elektra",
+   "to": "deadpool-and-wolverine",
+   "type": "multiverse",
+   "note": "Jennifer Garner returns as Elektra.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "fantastic-four-2005",
+   "to": "rise-of-the-silver-surfer",
+   "type": "sequel",
+   "note": "Direct sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "fantastic-four-2005",
+   "to": "deadpool-and-wolverine",
+   "type": "multiverse",
+   "note": "Chris Evans returns as Johnny Storm.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "ghost-rider",
+   "to": "ghost-rider-spirit-of-vengeance",
+   "type": "sequel",
+   "note": "Sequel.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men-animated-series",
+   "to": "x-men-97",
+   "type": "sequel",
+   "note": "Direct revival.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men-animated-series",
+   "to": "ms-marvel",
+   "type": "references",
+   "note": "The series theme plays when Kamala's mutation is mentioned.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "x-men-animated-series",
+   "to": "multiverse-of-madness",
+   "type": "references",
+   "note": "The series theme plays for Xavier's entrance.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "inhumans",
+   "to": "multiverse-of-madness",
+   "type": "multiverse",
+   "note": "Anson Mount plays an Earth-838 variant of Black Bolt.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "agents-of-shield",
+   "to": "agent-carter",
+   "type": "character",
+   "note": "Peggy Carter and the SSR's history.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "runaways",
+   "to": "cloak-and-dagger",
+   "type": "continues",
+   "note": "The two casts cross over in Runaways season 3.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "your-friendly-neighborhood-spider-man",
+   "to": "yfnsm-season-2",
+   "type": "sequel",
+   "note": "Next season.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "werewolf-by-night",
+   "to": "ghost-rider-2028",
+   "type": "thematic",
+   "note": "Fan theory: the supernatural characters are being gathered for a Midnight Sons team. Nothing has been announced.",
+   "confidence": "fan-theory",
+   "source": "editorial"
+  },
+  {
+   "from": "quantumania",
+   "to": "avengers-secret-wars",
+   "type": "thematic",
+   "note": "Fan theory: the Council of Kangs will be paid off in Secret Wars. Marvel has not said so.",
+   "confidence": "fan-theory",
+   "source": "editorial"
+  },
+  {
+   "from": "brand-new-day",
+   "to": "avengers-secret-wars",
+   "type": "thematic",
+   "note": "Fan theory: the off-world Spider-Man sighting in the post-credits scene points at Secret Wars. Unconfirmed.",
+   "confidence": "fan-theory",
+   "source": "editorial"
+  },
+  {
+   "from": "endgame",
+   "to": "endgame-encore",
+   "type": "continues",
+   "note": "Re-release of Endgame with updated colour grading and four new scenes.",
+   "confidence": "officially-confirmed",
+   "source": "encore-screencrush"
+  },
+  {
+   "from": "endgame-encore",
+   "to": "avengers-doomsday",
+   "type": "sets-up",
+   "note": "Its four new scenes connect directly to Avengers: Doomsday.",
+   "confidence": "officially-confirmed",
+   "source": "encore-gamesradar"
+  },
+  {
+   "from": "incredible-hulk",
+   "to": "the-consultant",
+   "type": "references",
+   "note": "Shows how Tony Stark came to visit General Ross in the film's closing scene.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "iron-man-2",
+   "to": "the-consultant",
+   "type": "continues",
+   "note": "Set after Iron Man 2, as S.H.I.E.L.D. builds the Avengers Initiative.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "a-funny-thing-thors-hammer",
+   "to": "thor",
+   "type": "continues",
+   "note": "Coulson on his way to the crater in New Mexico.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "the-avengers",
+   "to": "item-47",
+   "type": "continues",
+   "note": "A Chitauri weapon left behind after the Battle of New York.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "captain-america-first-avenger",
+   "to": "agent-carter-one-shot",
+   "type": "continues",
+   "note": "Peggy Carter a year after the war.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "agent-carter-one-shot",
+   "to": "agent-carter",
+   "type": "sets-up",
+   "note": "The ABC series grew out of this short.",
+   "confidence": "officially-connected",
+   "source": "one-shots-wiki"
+  },
+  {
+   "from": "iron-man-3",
+   "to": "all-hail-the-king",
+   "type": "continues",
+   "note": "Trevor Slattery in prison after the events of Iron Man 3.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "all-hail-the-king",
+   "to": "shang-chi",
+   "type": "sets-up",
+   "note": "Reveals that a real Mandarin exists and is not pleased.",
+   "confidence": "officially-confirmed",
+   "source": "on-screen"
+  },
+  {
+   "from": "across-the-spider-verse",
+   "to": "beyond-the-spider-verse",
+   "type": "sequel",
+   "note": "The concluding film of the Spider-Verse trilogy.",
+   "confidence": "officially-confirmed",
+   "source": "btsv-wiki"
+  },
+  {
+   "from": "x-men-97",
+   "to": "x-men-97-season-3",
+   "type": "sequel",
+   "note": "Next season.",
+   "confidence": "officially-confirmed",
+   "source": "xmen97-s34-gamesradar"
+  },
+  {
+   "from": "x-men-97-season-3",
+   "to": "x-men-97-season-4",
+   "type": "sequel",
+   "note": "Next season.",
+   "confidence": "officially-confirmed",
+   "source": "xmen97-s34-gamesradar"
+  },
+  {
+   "from": "yfnsm-season-2",
+   "to": "yfnsm-season-3",
+   "type": "sequel",
+   "note": "Next season.",
+   "confidence": "officially-confirmed",
+   "source": "tv-wiki"
+  },
+  {
+   "from": "marvel-zombies-winter-soldier",
+   "to": "marvel-zombies-fist-of-khonshu",
+   "type": "sequel",
+   "note": "The next of three yearly Marvel Zombies specials.",
+   "confidence": "officially-confirmed",
+   "source": "marvel-zombies-wiki"
+  },
+  {
+   "from": "marvel-zombies-fist-of-khonshu",
+   "to": "marvel-zombies-last-guardian",
+   "type": "sequel",
+   "note": "The last of three yearly Marvel Zombies specials.",
+   "confidence": "officially-confirmed",
+   "source": "marvel-zombies-wiki"
+  },
+  {
+   "from": "into-the-spider-verse",
+   "to": "spider-noir",
+   "type": "thematic",
+   "note": "Nicolas Cage voiced Spider-Man Noir in Into the Spider-Verse; Sony has not said the live-action series is connected.",
+   "confidence": "unconfirmed",
+   "source": "spider-noir-wiki"
+  },
+  {
+   "from": "guardians-of-the-galaxy",
+   "to": "nova",
+   "type": "references",
+   "note": "The Nova Corps were introduced in Guardians of the Galaxy.",
+   "confidence": "strongly-supported",
+   "source": "films-wiki"
+  },
+  {
+   "from": "daredevil-born-again",
+   "to": "daredevil-born-again-s3",
+   "type": "sequel",
+   "note": "The third and final season.",
+   "confidence": "officially-confirmed",
+   "source": "born-again-s3-wiki"
+  }
+ ]
+}

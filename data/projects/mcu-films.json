@@ -1,0 +1,2847 @@
+[
+ {
+  "id": "iron-man",
+  "title": "Iron Man",
+  "type": "movie",
+  "status": "released",
+  "release": "2008-05-02",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "2008",
+  "chrono": 2008,
+  "runtime": "126 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Jon Favreau"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Gwyneth Paltrow",
+    "Pepper Potts"
+   ],
+   [
+    "Terrence Howard",
+    "James Rhodes"
+   ],
+   [
+    "Jeff Bridges",
+    "Obadiah Stane"
+   ]
+  ],
+  "introduces": [
+   "Obadiah Stane",
+   "Ho Yinsen",
+   "J.A.R.V.I.S."
+  ],
+  "postCredits": [
+   "Nick Fury visits Tony Stark to talk about the Avenger Initiative."
+  ],
+  "plot": [
+   "Tony Stark builds the first Iron Man armor while held captive by the Ten Rings and publicly reveals his identity.",
+   "The Ten Rings organisation returns in Iron Man 3 and Shang-Chi."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "iron-man"
+  ],
+  "imdb": 7.9,
+  "rt": 94,
+  "synopsis": "A weapons manufacturer escapes captivity by building an armored suit and decides to change what his legacy will be.",
+  "wikipedia": "Iron Man (2008 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "incredible-hulk",
+  "title": "The Incredible Hulk",
+  "type": "movie",
+  "status": "released",
+  "release": "2008-06-13",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "2010–2011",
+  "chrono": 2010.1,
+  "runtime": "112 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Louis Leterrier"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Edward Norton",
+    "Bruce Banner / Hulk"
+   ],
+   [
+    "Liv Tyler",
+    "Betty Ross"
+   ],
+   [
+    "William Hurt",
+    "Thaddeus Ross"
+   ],
+   [
+    "Tim Roth",
+    "Emil Blonsky / Abomination"
+   ],
+   [
+    "Tim Blake Nelson",
+    "Samuel Sterns"
+   ]
+  ],
+  "introduces": [
+   "Betty Ross",
+   "Emil Blonsky / Abomination",
+   "Samuel Sterns"
+  ],
+  "postCredits": [
+   "Tony Stark approaches General Ross in a bar about a team being put together (this scene plays before the credits)."
+  ],
+  "plot": [
+   "Samuel Sterns is exposed to Banner's blood; the thread is picked up in Captain America: Brave New World.",
+   "Bruce Banner is recast with Mark Ruffalo from The Avengers onward."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "hulk"
+  ],
+  "imdb": 6.6,
+  "rt": 67,
+  "synopsis": "On the run from the military, Bruce Banner searches for a cure for the condition that turns him into the Hulk.",
+  "wikipedia": "The Incredible Hulk (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "iron-man-2",
+  "title": "Iron Man 2",
+  "type": "movie",
+  "status": "released",
+  "release": "2010-05-07",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "2010–2011",
+  "chrono": 2010,
+  "runtime": "125 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Jon Favreau"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Don Cheadle",
+    "James Rhodes / War Machine"
+   ],
+   [
+    "Scarlett Johansson",
+    "Natasha Romanoff / Black Widow"
+   ],
+   [
+    "Mickey Rourke",
+    "Ivan Vanko"
+   ],
+   [
+    "Sam Rockwell",
+    "Justin Hammer"
+   ]
+  ],
+  "introduces": [
+   "Ivan Vanko",
+   "Justin Hammer"
+  ],
+  "postCredits": [
+   "Agent Coulson finds Thor's hammer in a crater in New Mexico."
+  ],
+  "plot": [
+   "Rhodes becomes War Machine; Natasha Romanoff is introduced as a S.H.I.E.L.D. agent.",
+   "Don Cheadle takes over the role of James Rhodes."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "iron-man"
+  ],
+  "imdb": 6.9,
+  "rt": 71,
+  "synopsis": "With the world aware he is Iron Man, Tony Stark faces government pressure, a failing arc reactor and a rival with a grudge.",
+  "wikipedia": "Iron Man 2",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "thor",
+  "title": "Thor",
+  "type": "movie",
+  "status": "released",
+  "release": "2011-05-06",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "2010–2011",
+  "chrono": 2010.2,
+  "runtime": "114 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Kenneth Branagh"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Tom Hiddleston",
+    "Loki"
+   ],
+   [
+    "Natalie Portman",
+    "Jane Foster"
+   ],
+   [
+    "Anthony Hopkins",
+    "Odin"
+   ],
+   [
+    "Stellan Skarsgård",
+    "Erik Selvig"
+   ]
+  ],
+  "introduces": [
+   "Odin",
+   "Frigga",
+   "Heimdall",
+   "Erik Selvig",
+   "Darcy Lewis",
+   "Sif"
+  ],
+  "postCredits": [
+   "Nick Fury shows Erik Selvig the Tesseract while Loki, unseen, influences him."
+  ],
+  "plot": [
+   "Loki learns he is a Frost Giant and falls from the Bifrost, leading into The Avengers.",
+   "Clint Barton makes his first appearance as a S.H.I.E.L.D. marksman."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "asgard"
+  ],
+  "imdb": 7,
+  "rt": 77,
+  "synopsis": "The arrogant heir to Asgard is banished to Earth and must become worthy of his hammer.",
+  "wikipedia": "Thor (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "captain-america-first-avenger",
+  "title": "Captain America: The First Avenger",
+  "type": "movie",
+  "status": "released",
+  "release": "2011-07-22",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "1943–1945",
+  "chrono": 1943,
+  "runtime": "124 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Joe Johnston"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Hayley Atwell",
+    "Peggy Carter"
+   ],
+   [
+    "Sebastian Stan",
+    "Bucky Barnes"
+   ],
+   [
+    "Hugo Weaving",
+    "Johann Schmidt / Red Skull"
+   ],
+   [
+    "Tommy Lee Jones",
+    "Chester Phillips"
+   ]
+  ],
+  "introduces": [
+   "Red Skull",
+   "Howard Stark",
+   "Arnim Zola",
+   "Abraham Erskine"
+  ],
+  "postCredits": [
+   "A teaser for The Avengers."
+  ],
+  "plot": [
+   "Introduces the Tesseract (the Space Stone) and Hydra.",
+   "Steve Rogers is frozen in 1945 and wakes in the present day."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "captain-america",
+   "infinity-stones"
+  ],
+  "imdb": 6.9,
+  "rt": 80,
+  "synopsis": "A frail Brooklyn kid volunteers for a super-soldier experiment during World War II.",
+  "wikipedia": "Captain America: The First Avenger",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "the-avengers",
+  "title": "The Avengers",
+  "type": "movie",
+  "status": "released",
+  "release": "2012-05-04",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "2012",
+  "chrono": 2012,
+  "runtime": "143 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Joss Whedon"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Mark Ruffalo",
+    "Bruce Banner / Hulk"
+   ],
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Scarlett Johansson",
+    "Natasha Romanoff / Black Widow"
+   ],
+   [
+    "Jeremy Renner",
+    "Clint Barton / Hawkeye"
+   ],
+   [
+    "Tom Hiddleston",
+    "Loki"
+   ]
+  ],
+  "introduces": [
+   "Maria Hill",
+   "The Chitauri"
+  ],
+  "postCredits": [
+   "The Other reports to Thanos that attacking Earth would be 'to court death'.",
+   "The Avengers silently eat shawarma."
+  ],
+  "plot": [
+   "The Battle of New York reshapes the world and haunts Tony Stark in Iron Man 3.",
+   "Loki's sceptre contains the Mind Stone; the 2012 Loki who escapes in Endgame starts the Loki series."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "infinity-stones"
+  ],
+  "imdb": 8,
+  "rt": 91,
+  "synopsis": "Nick Fury assembles a team of remarkable people to stop Loki and an alien army.",
+  "wikipedia": "The Avengers (2012 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "iron-man-3",
+  "title": "Iron Man 3",
+  "type": "movie",
+  "status": "released",
+  "release": "2013-05-03",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "December 2012",
+  "chrono": 2012.9,
+  "runtime": "130 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Shane Black"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Gwyneth Paltrow",
+    "Pepper Potts"
+   ],
+   [
+    "Don Cheadle",
+    "James Rhodes"
+   ],
+   [
+    "Guy Pearce",
+    "Aldrich Killian"
+   ],
+   [
+    "Ben Kingsley",
+    "Trevor Slattery"
+   ]
+  ],
+  "introduces": [
+   "Aldrich Killian",
+   "Trevor Slattery",
+   "Harley Keener"
+  ],
+  "postCredits": [
+   "Tony finishes telling his story to a dozing Bruce Banner."
+  ],
+  "plot": [
+   "The 'Mandarin' is revealed to be actor Trevor Slattery, who returns in Shang-Chi and Wonder Man."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "infinity-saga",
+   "iron-man"
+  ],
+  "imdb": 7.1,
+  "rt": 79,
+  "synopsis": "Shaken by New York, Tony Stark faces a terrorist called the Mandarin without his armor to rely on.",
+  "wikipedia": "Iron Man 3",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "thor-dark-world",
+  "title": "Thor: The Dark World",
+  "type": "movie",
+  "status": "released",
+  "release": "2013-11-08",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "2013",
+  "chrono": 2013,
+  "runtime": "112 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Alan Taylor"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Natalie Portman",
+    "Jane Foster"
+   ],
+   [
+    "Tom Hiddleston",
+    "Loki"
+   ],
+   [
+    "Christopher Eccleston",
+    "Malekith"
+   ]
+  ],
+  "introduces": [
+   "Malekith",
+   "The Collector"
+  ],
+  "postCredits": [
+   "Sif and Volstagg deliver the Aether to the Collector.",
+   "Thor returns to Jane on Earth."
+  ],
+  "plot": [
+   "The Aether is the Reality Stone.",
+   "Frigga dies; Endgame revisits this day."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "asgard",
+   "infinity-stones"
+  ],
+  "imdb": 6.7,
+  "rt": 66,
+  "synopsis": "Thor allies with the imprisoned Loki to stop the Dark Elves from plunging the Nine Realms into darkness.",
+  "wikipedia": "Thor: The Dark World",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "winter-soldier",
+  "title": "Captain America: The Winter Soldier",
+  "type": "movie",
+  "status": "released",
+  "release": "2014-04-04",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "2014",
+  "chrono": 2014,
+  "runtime": "136 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Scarlett Johansson",
+    "Natasha Romanoff / Black Widow"
+   ],
+   [
+    "Sebastian Stan",
+    "Bucky Barnes / Winter Soldier"
+   ],
+   [
+    "Anthony Mackie",
+    "Sam Wilson / Falcon"
+   ],
+   [
+    "Robert Redford",
+    "Alexander Pierce"
+   ]
+  ],
+  "introduces": [
+   "Alexander Pierce",
+   "Brock Rumlow",
+   "Sharon Carter"
+  ],
+  "postCredits": [
+   "Baron Strucker experiments with Loki's sceptre and the Maximoff twins.",
+   "Bucky visits the Captain America exhibit at the Smithsonian."
+  ],
+  "plot": [
+   "Hydra is revealed inside S.H.I.E.L.D., which collapses.",
+   "Bucky Barnes is alive as the brainwashed Winter Soldier."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "captain-america",
+   "avengers"
+  ],
+  "imdb": 7.7,
+  "rt": 90,
+  "synopsis": "Steve Rogers uncovers a conspiracy inside S.H.I.E.L.D. and faces an assassin from his past.",
+  "wikipedia": "Captain America: The Winter Soldier",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "guardians-of-the-galaxy",
+  "title": "Guardians of the Galaxy",
+  "type": "movie",
+  "status": "released",
+  "release": "2014-08-01",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "2014",
+  "chrono": 2014.1,
+  "runtime": "122 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "James Gunn"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Pratt",
+    "Peter Quill / Star-Lord"
+   ],
+   [
+    "Zoe Saldaña",
+    "Gamora"
+   ],
+   [
+    "Dave Bautista",
+    "Drax"
+   ],
+   [
+    "Bradley Cooper",
+    "Rocket (voice)"
+   ],
+   [
+    "Vin Diesel",
+    "Groot (voice)"
+   ],
+   [
+    "Lee Pace",
+    "Ronan the Accuser"
+   ]
+  ],
+  "introduces": [
+   "Ronan the Accuser",
+   "Yondu Udonta",
+   "Nova Corps",
+   "Kraglin"
+  ],
+  "postCredits": [
+   "Baby Groot dances while Drax isn't looking.",
+   "The Collector sits in his ruined archive with Howard the Duck."
+  ],
+  "plot": [
+   "The Orb contains the Power Stone.",
+   "Thanos is shown as the force behind Ronan, Gamora and Nebula."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "cosmic",
+   "infinity-stones"
+  ],
+  "imdb": 8,
+  "rt": 92,
+  "synopsis": "A band of outlaws stumbles into protecting the galaxy from a fanatic with an Infinity Stone.",
+  "wikipedia": "Guardians of the Galaxy (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "age-of-ultron",
+  "title": "Avengers: Age of Ultron",
+  "type": "movie",
+  "status": "released",
+  "release": "2015-05-01",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "2015",
+  "chrono": 2015.2,
+  "runtime": "141 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Joss Whedon"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Mark Ruffalo",
+    "Bruce Banner / Hulk"
+   ],
+   [
+    "Elizabeth Olsen",
+    "Wanda Maximoff"
+   ],
+   [
+    "Paul Bettany",
+    "Vision"
+   ],
+   [
+    "James Spader",
+    "Ultron (voice)"
+   ]
+  ],
+  "introduces": [
+   "Pietro Maximoff",
+   "Ulysses Klaue",
+   "Helen Cho",
+   "F.R.I.D.A.Y."
+  ],
+  "postCredits": [
+   "Thanos puts on the Infinity Gauntlet: 'Fine. I'll do it myself.'"
+  ],
+  "plot": [
+   "Sokovia's destruction leads directly to the Sokovia Accords in Civil War.",
+   "Vision is created with the Mind Stone; Ultron returns in VisionQuest."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "infinity-stones",
+   "wanda-vision"
+  ],
+  "imdb": 7.3,
+  "rt": 76,
+  "synopsis": "Tony Stark's peacekeeping program becomes Ultron, an artificial intelligence bent on human extinction.",
+  "wikipedia": "Avengers: Age of Ultron",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "ant-man",
+  "title": "Ant-Man",
+  "type": "movie",
+  "status": "released",
+  "release": "2015-07-17",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "2015",
+  "chrono": 2015.3,
+  "runtime": "117 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Peyton Reed"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Paul Rudd",
+    "Scott Lang / Ant-Man"
+   ],
+   [
+    "Evangeline Lilly",
+    "Hope van Dyne"
+   ],
+   [
+    "Michael Douglas",
+    "Hank Pym"
+   ],
+   [
+    "Corey Stoll",
+    "Darren Cross"
+   ]
+  ],
+  "introduces": [
+   "Darren Cross",
+   "Luis",
+   "Janet van Dyne (flashback)"
+  ],
+  "postCredits": [
+   "Hank Pym shows Hope the Wasp prototype suit.",
+   "Steve and Sam, holding Bucky, decide to call Scott Lang."
+  ],
+  "plot": [
+   "Introduces the Quantum Realm, which becomes the key to time travel in Endgame."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "infinity-saga",
+   "ant-man"
+  ],
+  "imdb": 7.2,
+  "rt": 83,
+  "synopsis": "A well-meaning thief is recruited to pull off a heist with a suit that shrinks him.",
+  "wikipedia": "Ant-Man (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "civil-war",
+  "title": "Captain America: Civil War",
+  "type": "movie",
+  "status": "released",
+  "release": "2016-05-06",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2016",
+  "chrono": 2016,
+  "runtime": "147 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Sebastian Stan",
+    "Bucky Barnes"
+   ],
+   [
+    "Chadwick Boseman",
+    "T'Challa / Black Panther"
+   ],
+   [
+    "Tom Holland",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Daniel Brühl",
+    "Helmut Zemo"
+   ]
+  ],
+  "introduces": [
+   "Helmut Zemo",
+   "Everett Ross",
+   "May Parker",
+   "T'Chaka"
+  ],
+  "postCredits": [
+   "Bucky goes back into cryo-sleep in Wakanda.",
+   "Peter Parker tests a Spider-Signal from his web-shooter."
+  ],
+  "plot": [
+   "The Sokovia Accords split the Avengers.",
+   "Introduces T'Challa and the MCU's Peter Parker."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "captain-america",
+   "spider-man",
+   "wakanda"
+  ],
+  "imdb": 7.8,
+  "rt": 90,
+  "synopsis": "Political oversight of the Avengers divides the team into two opposing camps.",
+  "wikipedia": "Captain America: Civil War",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "doctor-strange",
+  "title": "Doctor Strange",
+  "type": "movie",
+  "status": "released",
+  "release": "2016-11-04",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2016–2017",
+  "chrono": 2016.6,
+  "runtime": "115 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Scott Derrickson"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Benedict Cumberbatch",
+    "Stephen Strange"
+   ],
+   [
+    "Chiwetel Ejiofor",
+    "Karl Mordo"
+   ],
+   [
+    "Benedict Wong",
+    "Wong"
+   ],
+   [
+    "Tilda Swinton",
+    "The Ancient One"
+   ],
+   [
+    "Rachel McAdams",
+    "Christine Palmer"
+   ]
+  ],
+  "introduces": [
+   "Karl Mordo",
+   "The Ancient One",
+   "Kaecilius",
+   "Dormammu",
+   "Christine Palmer"
+  ],
+  "postCredits": [
+   "Strange offers to help Thor find Odin.",
+   "Mordo begins taking power from other sorcerers."
+  ],
+  "plot": [
+   "The Eye of Agamotto holds the Time Stone.",
+   "First on-screen mention of the multiverse."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "mystic",
+   "infinity-stones"
+  ],
+  "imdb": 7.5,
+  "rt": 89,
+  "synopsis": "A brilliant surgeon loses the use of his hands and finds the mystic arts.",
+  "wikipedia": "Doctor Strange (2016 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "guardians-vol-2",
+  "title": "Guardians of the Galaxy Vol. 2",
+  "type": "movie",
+  "status": "released",
+  "release": "2017-05-05",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2014",
+  "chrono": 2014.2,
+  "runtime": "136 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "James Gunn"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Pratt",
+    "Peter Quill / Star-Lord"
+   ],
+   [
+    "Zoe Saldaña",
+    "Gamora"
+   ],
+   [
+    "Kurt Russell",
+    "Ego"
+   ],
+   [
+    "Pom Klementieff",
+    "Mantis"
+   ],
+   [
+    "Karen Gillan",
+    "Nebula"
+   ]
+  ],
+  "introduces": [
+   "Ego",
+   "Ayesha",
+   "Stakar Ogord"
+  ],
+  "postCredits": [
+   "Five scenes, including Ayesha naming her creation 'Adam' and a teenage Groot."
+  ],
+  "plot": [
+   "Yondu sacrifices himself; Mantis and Nebula join the team.",
+   "Adam Warlock is set up for Vol. 3."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "infinity-saga",
+   "cosmic"
+  ],
+  "imdb": 7.6,
+  "rt": 85,
+  "synopsis": "The Guardians meet Peter Quill's father and learn what family means to each of them.",
+  "wikipedia": "Guardians of the Galaxy Vol. 2",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "homecoming",
+  "title": "Spider-Man: Homecoming",
+  "type": "movie",
+  "status": "released",
+  "release": "2017-07-07",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2016",
+  "chrono": 2016.3,
+  "runtime": "133 min",
+  "studio": "Columbia Pictures / Marvel Studios",
+  "directors": [
+   "Jon Watts"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Holland",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Michael Keaton",
+    "Adrian Toomes / Vulture"
+   ],
+   [
+    "Robert Downey Jr.",
+    "Tony Stark"
+   ],
+   [
+    "Zendaya",
+    "Michelle 'MJ' Jones"
+   ],
+   [
+    "Jacob Batalon",
+    "Ned Leeds"
+   ]
+  ],
+  "introduces": [
+   "Adrian Toomes / Vulture",
+   "Mac Gargan",
+   "Flash Thompson",
+   "Aaron Davis"
+  ],
+  "postCredits": [
+   "Mac Gargan asks Toomes in prison who Spider-Man is.",
+   "Captain America delivers a PSA about patience."
+  ],
+  "plot": [
+   "Mac Gargan returns as Scorpion in Spider-Man: Brand New Day.",
+   "Toomes later appears in Sony's Morbius."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "infinity-saga",
+   "spider-man"
+  ],
+  "imdb": 7.4,
+  "rt": 92,
+  "synopsis": "Peter Parker balances high school with proving himself to Tony Stark.",
+  "wikipedia": "Spider-Man: Homecoming",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "thor-ragnarok",
+  "title": "Thor: Ragnarok",
+  "type": "movie",
+  "status": "released",
+  "release": "2017-11-03",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2017",
+  "chrono": 2017,
+  "runtime": "130 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Taika Waititi"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Tom Hiddleston",
+    "Loki"
+   ],
+   [
+    "Cate Blanchett",
+    "Hela"
+   ],
+   [
+    "Tessa Thompson",
+    "Valkyrie"
+   ],
+   [
+    "Mark Ruffalo",
+    "Bruce Banner / Hulk"
+   ]
+  ],
+  "introduces": [
+   "Hela",
+   "The Grandmaster",
+   "Korg",
+   "Skurge"
+  ],
+  "postCredits": [
+   "Thanos's ship looms over the Asgardian refugee vessel.",
+   "The Grandmaster faces his former subjects."
+  ],
+  "plot": [
+   "Asgard is destroyed and Odin dies.",
+   "Leads directly into the opening of Infinity War."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "asgard",
+   "hulk"
+  ],
+  "imdb": 7.9,
+  "rt": 93,
+  "synopsis": "Thor is stranded on a gladiator planet while his sister Hela seizes Asgard.",
+  "wikipedia": "Thor: Ragnarok",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "black-panther",
+  "title": "Black Panther",
+  "type": "movie",
+  "status": "released",
+  "release": "2018-02-16",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2016",
+  "chrono": 2016.2,
+  "runtime": "134 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Ryan Coogler"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chadwick Boseman",
+    "T'Challa / Black Panther"
+   ],
+   [
+    "Michael B. Jordan",
+    "Erik Killmonger"
+   ],
+   [
+    "Lupita Nyong'o",
+    "Nakia"
+   ],
+   [
+    "Danai Gurira",
+    "Okoye"
+   ],
+   [
+    "Letitia Wright",
+    "Shuri"
+   ]
+  ],
+  "introduces": [
+   "Erik Killmonger",
+   "Nakia",
+   "Ramonda",
+   "W'Kabi"
+  ],
+  "postCredits": [
+   "T'Challa announces to the UN that Wakanda will share its knowledge.",
+   "Bucky wakes in Wakanda, called the 'White Wolf'."
+  ],
+  "plot": [
+   "Wakanda opens to the world."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "wakanda"
+  ],
+  "imdb": 7.3,
+  "rt": 96,
+  "synopsis": "T'Challa returns home to be crowned king and is challenged by a rival with a claim to the throne.",
+  "wikipedia": "Black Panther (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "infinity-war",
+  "title": "Avengers: Infinity War",
+  "type": "movie",
+  "status": "released",
+  "release": "2018-04-27",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2018",
+  "chrono": 2018.1,
+  "runtime": "149 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Josh Brolin",
+    "Thanos"
+   ],
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers"
+   ],
+   [
+    "Zoe Saldaña",
+    "Gamora"
+   ],
+   [
+    "Benedict Cumberbatch",
+    "Stephen Strange"
+   ]
+  ],
+  "introduces": [
+   "The Black Order",
+   "Eitri"
+  ],
+  "postCredits": [
+   "Nick Fury pages Captain Marvel as he turns to dust."
+  ],
+  "plot": [
+   "Thanos collects all six Infinity Stones and erases half of all life.",
+   "Gamora, Loki, Heimdall and Vision die."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "infinity-stones",
+   "cosmic"
+  ],
+  "imdb": 8.4,
+  "rt": 85,
+  "synopsis": "The Avengers and the Guardians try to stop Thanos from collecting the Infinity Stones.",
+  "wikipedia": "Avengers: Infinity War",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "ant-man-and-the-wasp",
+  "title": "Ant-Man and the Wasp",
+  "type": "movie",
+  "status": "released",
+  "release": "2018-07-06",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2018",
+  "chrono": 2018,
+  "runtime": "118 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Peyton Reed"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Paul Rudd",
+    "Scott Lang / Ant-Man"
+   ],
+   [
+    "Evangeline Lilly",
+    "Hope van Dyne / Wasp"
+   ],
+   [
+    "Michael Douglas",
+    "Hank Pym"
+   ],
+   [
+    "Michelle Pfeiffer",
+    "Janet van Dyne"
+   ],
+   [
+    "Hannah John-Kamen",
+    "Ava Starr / Ghost"
+   ]
+  ],
+  "introduces": [
+   "Ava Starr / Ghost",
+   "Bill Foster",
+   "Jimmy Woo"
+  ],
+  "postCredits": [
+   "Scott is stranded in the Quantum Realm when Hank, Janet and Hope are snapped.",
+   "A giant ant plays Scott's drum kit."
+  ],
+  "plot": [
+   "Janet van Dyne is rescued from the Quantum Realm.",
+   "Ghost returns in Thunderbolts*."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "ant-man"
+  ],
+  "imdb": 7,
+  "rt": 87,
+  "synopsis": "Under house arrest, Scott Lang is pulled into a mission to rescue the original Wasp.",
+  "wikipedia": "Ant-Man and the Wasp",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "captain-marvel",
+  "title": "Captain Marvel",
+  "type": "movie",
+  "status": "released",
+  "release": "2019-03-08",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "1995",
+  "chrono": 1995,
+  "runtime": "124 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anna Boden",
+   "Ryan Fleck"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Brie Larson",
+    "Carol Danvers / Captain Marvel"
+   ],
+   [
+    "Samuel L. Jackson",
+    "Nick Fury"
+   ],
+   [
+    "Ben Mendelsohn",
+    "Talos"
+   ],
+   [
+    "Jude Law",
+    "Yon-Rogg"
+   ],
+   [
+    "Lashana Lynch",
+    "Maria Rambeau"
+   ]
+  ],
+  "introduces": [
+   "Talos",
+   "Maria Rambeau",
+   "Yon-Rogg",
+   "Goose"
+  ],
+  "postCredits": [
+   "Carol answers Fury's pager at the Avengers compound.",
+   "Goose coughs up the Tesseract on Fury's desk."
+  ],
+  "plot": [
+   "Explains the Avengers Initiative's name and Fury's pager.",
+   "Introduces the Skrulls and a young Monica Rambeau."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "infinity-saga",
+   "cosmic",
+   "avengers"
+  ],
+  "imdb": 6.8,
+  "rt": 79,
+  "synopsis": "In 1995 a Kree warrior crash-lands on Earth and discovers her human past.",
+  "wikipedia": "Captain Marvel (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "endgame",
+  "title": "Avengers: Endgame",
+  "type": "movie",
+  "status": "released",
+  "release": "2019-04-26",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2018–2023",
+  "chrono": 2018.2,
+  "runtime": "181 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Mark Ruffalo",
+    "Bruce Banner / Hulk"
+   ],
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Scarlett Johansson",
+    "Natasha Romanoff / Black Widow"
+   ],
+   [
+    "Jeremy Renner",
+    "Clint Barton / Hawkeye"
+   ],
+   [
+    "Josh Brolin",
+    "Thanos"
+   ]
+  ],
+  "introduces": [
+   "Morgan Stark"
+  ],
+  "postCredits": [
+   "No scene; the sound of a hammer on metal plays over the logo."
+  ],
+  "plot": [
+   "The Time Heist revisits The Avengers, Thor: The Dark World and Guardians of the Galaxy.",
+   "Tony Stark and Natasha Romanoff die; Steve Rogers passes the shield to Sam Wilson.",
+   "The 2012 Loki escapes with the Tesseract, starting the Loki series."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "avengers",
+   "infinity-stones"
+  ],
+  "imdb": 8.4,
+  "rt": 94,
+  "synopsis": "Five years after the Snap, the surviving Avengers attempt a final plan to undo it.",
+  "wikipedia": "Avengers: Endgame",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "far-from-home",
+  "title": "Spider-Man: Far From Home",
+  "type": "movie",
+  "status": "released",
+  "release": "2019-07-02",
+  "phase": 3,
+  "universe": "earth-616",
+  "setting": "2024",
+  "chrono": 2024.3,
+  "runtime": "129 min",
+  "studio": "Columbia Pictures / Marvel Studios",
+  "directors": [
+   "Jon Watts"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Holland",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Jake Gyllenhaal",
+    "Quentin Beck / Mysterio"
+   ],
+   [
+    "Zendaya",
+    "MJ"
+   ],
+   [
+    "Samuel L. Jackson",
+    "Nick Fury"
+   ],
+   [
+    "Jon Favreau",
+    "Happy Hogan"
+   ]
+  ],
+  "introduces": [
+   "Quentin Beck / Mysterio",
+   "E.D.I.T.H."
+  ],
+  "postCredits": [
+   "J. Jonah Jameson broadcasts Mysterio's video revealing Peter Parker's identity.",
+   "'Fury' and 'Hill' are revealed to be the Skrulls Talos and Soren."
+  ],
+  "plot": [
+   "Peter's identity is exposed, leading directly into No Way Home."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "infinity-saga",
+   "spider-man"
+  ],
+  "imdb": 7.4,
+  "rt": 90,
+  "synopsis": "On a school trip to Europe, Peter Parker is recruited to fight elemental creatures alongside a new hero.",
+  "wikipedia": "Spider-Man: Far From Home",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "black-widow",
+  "title": "Black Widow",
+  "type": "movie",
+  "status": "released",
+  "release": "2021-07-09",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2016",
+  "chrono": 2016.1,
+  "runtime": "134 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Cate Shortland"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Scarlett Johansson",
+    "Natasha Romanoff / Black Widow"
+   ],
+   [
+    "Florence Pugh",
+    "Yelena Belova"
+   ],
+   [
+    "David Harbour",
+    "Alexei Shostakov / Red Guardian"
+   ],
+   [
+    "Rachel Weisz",
+    "Melina Vostokoff"
+   ]
+  ],
+  "introduces": [
+   "Melina Vostokoff",
+   "Dreykov",
+   "Taskmaster"
+  ],
+  "postCredits": [
+   "Valentina Allegra de Fontaine points Yelena toward Clint Barton at Natasha's grave."
+  ],
+  "plot": [
+   "Sets up Yelena's hunt for Clint in Hawkeye and her role in Thunderbolts*."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "multiverse-saga",
+   "thunderbolts"
+  ],
+  "imdb": 6.7,
+  "rt": 79,
+  "synopsis": "On the run after Civil War, Natasha Romanoff confronts the Red Room that made her.",
+  "wikipedia": "Black Widow (2021 film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "shang-chi",
+  "title": "Shang-Chi and the Legend of the Ten Rings",
+  "type": "movie",
+  "status": "released",
+  "release": "2021-09-03",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2024",
+  "chrono": 2024.1,
+  "runtime": "132 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Destin Daniel Cretton"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Simu Liu",
+    "Xu Shang-Chi"
+   ],
+   [
+    "Awkwafina",
+    "Katy"
+   ],
+   [
+    "Tony Leung",
+    "Xu Wenwu"
+   ],
+   [
+    "Meng'er Zhang",
+    "Xialing"
+   ],
+   [
+    "Michelle Yeoh",
+    "Ying Nan"
+   ]
+  ],
+  "introduces": [
+   "Katy",
+   "Xu Wenwu",
+   "Xialing"
+  ],
+  "postCredits": [
+   "Wong, Bruce Banner and Carol Danvers examine the Ten Rings, which are sending a signal.",
+   "Xialing takes over the Ten Rings organisation."
+  ],
+  "plot": [
+   "The real leader of the Ten Rings is revealed.",
+   "Bruce Banner is human again with his arm in a sling, explained in She-Hulk."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "multiverse-saga",
+   "mystic"
+  ],
+  "imdb": 7.4,
+  "rt": 92,
+  "synopsis": "A San Francisco valet is pulled back into the secret organisation run by his father.",
+  "wikipedia": "Shang-Chi and the Legend of the Ten Rings",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "eternals",
+  "title": "Eternals",
+  "type": "movie",
+  "status": "released",
+  "release": "2021-11-05",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2024",
+  "chrono": 2024.2,
+  "runtime": "156 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Chloé Zhao"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Gemma Chan",
+    "Sersi"
+   ],
+   [
+    "Richard Madden",
+    "Ikaris"
+   ],
+   [
+    "Angelina Jolie",
+    "Thena"
+   ],
+   [
+    "Kumail Nanjiani",
+    "Kingo"
+   ],
+   [
+    "Kit Harington",
+    "Dane Whitman"
+   ]
+  ],
+  "introduces": [
+   "Sersi",
+   "Ikaris",
+   "Thena",
+   "Kingo",
+   "Dane Whitman",
+   "Arishem"
+  ],
+  "postCredits": [
+   "Eros (Harry Styles) and Pip the Troll board the Eternals' ship.",
+   "Dane Whitman opens the Ebony Blade and hears an off-screen voice."
+  ],
+  "plot": [
+   "A Celestial partially emerges from the Earth; its body is the source of adamantium in Captain America: Brave New World."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "multiverse-saga",
+   "cosmic"
+  ],
+  "imdb": 6.3,
+  "rt": 47,
+  "synopsis": "Immortal beings who have hidden on Earth for millennia reunite against an ancient threat.",
+  "wikipedia": "Eternals (film)",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "no-way-home",
+  "title": "Spider-Man: No Way Home",
+  "type": "movie",
+  "status": "released",
+  "release": "2021-12-17",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2024",
+  "chrono": 2024.4,
+  "runtime": "148 min",
+  "studio": "Columbia Pictures / Marvel Studios",
+  "directors": [
+   "Jon Watts"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Holland",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Zendaya",
+    "MJ"
+   ],
+   [
+    "Benedict Cumberbatch",
+    "Stephen Strange"
+   ],
+   [
+    "Tobey Maguire",
+    "Peter Parker (Raimi universe)"
+   ],
+   [
+    "Andrew Garfield",
+    "Peter Parker (Webb universe)"
+   ],
+   [
+    "Willem Dafoe",
+    "Norman Osborn / Green Goblin"
+   ],
+   [
+    "Alfred Molina",
+    "Otto Octavius"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "Eddie Brock is sent back to his universe, leaving a piece of the symbiote behind.",
+   "A trailer for Doctor Strange in the Multiverse of Madness."
+  ],
+  "plot": [
+   "Villains and Spider-Men from the Raimi and Webb films cross into the MCU.",
+   "Matt Murdock appears as Peter's lawyer.",
+   "A spell makes the whole world forget Peter Parker; Brand New Day picks up from here."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "spider-man",
+   "multiverse"
+  ],
+  "imdb": 8.2,
+  "rt": 93,
+  "synopsis": "Peter Parker asks Doctor Strange to make the world forget he is Spider-Man, and the spell goes wrong.",
+  "wikipedia": "Spider-Man: No Way Home",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "multiverse-of-madness",
+  "title": "Doctor Strange in the Multiverse of Madness",
+  "type": "movie",
+  "status": "released",
+  "release": "2022-05-06",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2024–2025",
+  "chrono": 2024.5,
+  "runtime": "126 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Sam Raimi"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Benedict Cumberbatch",
+    "Stephen Strange"
+   ],
+   [
+    "Elizabeth Olsen",
+    "Wanda Maximoff / Scarlet Witch"
+   ],
+   [
+    "Xochitl Gomez",
+    "America Chavez"
+   ],
+   [
+    "Benedict Wong",
+    "Wong"
+   ],
+   [
+    "Patrick Stewart",
+    "Charles Xavier (Earth-838)"
+   ]
+  ],
+  "introduces": [
+   "America Chavez",
+   "Clea",
+   "The Illuminati of Earth-838"
+  ],
+  "postCredits": [
+   "Clea recruits Strange to fix an incursion.",
+   "Bruce Campbell's pizza vendor stops punching himself."
+  ],
+  "plot": [
+   "Names the main MCU universe 'Earth-616' and introduces incursions.",
+   "Wanda, corrupted by the Darkhold after WandaVision, brings Mount Wundagore down on herself."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "multiverse",
+   "mystic",
+   "wanda-vision"
+  ],
+  "imdb": 6.9,
+  "rt": 74,
+  "synopsis": "Doctor Strange protects a girl who can travel the multiverse from a former ally.",
+  "wikipedia": "Doctor Strange in the Multiverse of Madness",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "love-and-thunder",
+  "title": "Thor: Love and Thunder",
+  "type": "movie",
+  "status": "released",
+  "release": "2022-07-08",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2025",
+  "chrono": 2025.4,
+  "runtime": "119 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Taika Waititi"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Hemsworth",
+    "Thor"
+   ],
+   [
+    "Natalie Portman",
+    "Jane Foster / Mighty Thor"
+   ],
+   [
+    "Christian Bale",
+    "Gorr"
+   ],
+   [
+    "Tessa Thompson",
+    "Valkyrie"
+   ]
+  ],
+  "introduces": [
+   "Gorr",
+   "Love",
+   "Zeus"
+  ],
+  "postCredits": [
+   "Zeus sends his son Hercules after Thor.",
+   "Jane Foster arrives in Valhalla."
+  ],
+  "plot": [
+   "Thor adopts Gorr's daughter, Love."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "multiverse-saga",
+   "asgard"
+  ],
+  "imdb": 6.2,
+  "rt": 63,
+  "synopsis": "Thor's retirement is interrupted by a killer of gods and by Jane Foster wielding Mjolnir.",
+  "wikipedia": "Thor: Love and Thunder",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "wakanda-forever",
+  "title": "Black Panther: Wakanda Forever",
+  "type": "movie",
+  "status": "released",
+  "release": "2022-11-11",
+  "phase": 4,
+  "universe": "earth-616",
+  "setting": "2025",
+  "chrono": 2025.1,
+  "runtime": "161 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Ryan Coogler"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Letitia Wright",
+    "Shuri"
+   ],
+   [
+    "Angela Bassett",
+    "Ramonda"
+   ],
+   [
+    "Tenoch Huerta Mejía",
+    "Namor"
+   ],
+   [
+    "Danai Gurira",
+    "Okoye"
+   ],
+   [
+    "Dominique Thorne",
+    "Riri Williams"
+   ]
+  ],
+  "introduces": [
+   "Namor",
+   "Riri Williams / Ironheart",
+   "Namora",
+   "Attuma"
+  ],
+  "postCredits": [
+   "Nakia introduces Shuri to T'Challa's son."
+  ],
+  "plot": [
+   "T'Challa has died; Shuri becomes the Black Panther.",
+   "Riri Williams continues into Ironheart."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "multiverse-saga",
+   "wakanda"
+  ],
+  "imdb": 6.7,
+  "rt": 84,
+  "synopsis": "Grieving their king, the Wakandans face a hidden undersea nation.",
+  "wikipedia": "Black Panther: Wakanda Forever",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "quantumania",
+  "title": "Ant-Man and the Wasp: Quantumania",
+  "type": "movie",
+  "status": "released",
+  "release": "2023-02-17",
+  "phase": 5,
+  "universe": "earth-616",
+  "setting": "2026 (approx.)",
+  "chrono": 2025.8,
+  "runtime": "124 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Peyton Reed"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Paul Rudd",
+    "Scott Lang / Ant-Man"
+   ],
+   [
+    "Evangeline Lilly",
+    "Hope van Dyne / Wasp"
+   ],
+   [
+    "Jonathan Majors",
+    "Kang the Conqueror"
+   ],
+   [
+    "Kathryn Newton",
+    "Cassie Lang"
+   ],
+   [
+    "Michelle Pfeiffer",
+    "Janet van Dyne"
+   ]
+  ],
+  "introduces": [
+   "Kang the Conqueror",
+   "M.O.D.O.K."
+  ],
+  "postCredits": [
+   "The Council of Kangs gathers.",
+   "Loki and Mobius watch Victor Timely on stage in the early 1900s."
+  ],
+  "plot": [
+   "Introduces Kang the Conqueror, a variant of He Who Remains from Loki."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "multiverse-saga",
+   "ant-man",
+   "kang-tva"
+  ],
+  "imdb": 6,
+  "rt": 46,
+  "synopsis": "The Lang and Pym families are pulled into the Quantum Realm and meet an exiled conqueror.",
+  "wikipedia": "Ant-Man and the Wasp: Quantumania",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "guardians-vol-3",
+  "title": "Guardians of the Galaxy Vol. 3",
+  "type": "movie",
+  "status": "released",
+  "release": "2023-05-05",
+  "phase": 5,
+  "universe": "earth-616",
+  "setting": "2026 (approx.)",
+  "chrono": 2026,
+  "runtime": "150 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "James Gunn"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Chris Pratt",
+    "Peter Quill / Star-Lord"
+   ],
+   [
+    "Bradley Cooper",
+    "Rocket (voice)"
+   ],
+   [
+    "Zoe Saldaña",
+    "Gamora"
+   ],
+   [
+    "Chukwudi Iwuji",
+    "The High Evolutionary"
+   ],
+   [
+    "Will Poulter",
+    "Adam Warlock"
+   ]
+  ],
+  "introduces": [
+   "The High Evolutionary",
+   "Adam Warlock",
+   "Phyla"
+  ],
+  "postCredits": [
+   "Rocket leads a new Guardians line-up.",
+   "Peter Quill has breakfast with his grandfather on Earth."
+  ],
+  "plot": [
+   "Rocket's origin is revealed and the original team disbands."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "multiverse-saga",
+   "cosmic"
+  ],
+  "imdb": 7.9,
+  "rt": 82,
+  "synopsis": "The Guardians race to save Rocket from the scientist who created him.",
+  "wikipedia": "Guardians of the Galaxy Vol. 3",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "the-marvels",
+  "title": "The Marvels",
+  "type": "movie",
+  "status": "released",
+  "release": "2023-11-10",
+  "phase": 5,
+  "universe": "earth-616",
+  "setting": "2026 (approx.)",
+  "chrono": 2026.2,
+  "runtime": "105 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Nia DaCosta"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Brie Larson",
+    "Carol Danvers / Captain Marvel"
+   ],
+   [
+    "Teyonah Parris",
+    "Monica Rambeau"
+   ],
+   [
+    "Iman Vellani",
+    "Kamala Khan / Ms. Marvel"
+   ],
+   [
+    "Zawe Ashton",
+    "Dar-Benn"
+   ],
+   [
+    "Samuel L. Jackson",
+    "Nick Fury"
+   ]
+  ],
+  "introduces": [
+   "Dar-Benn",
+   "Prince Yan"
+  ],
+  "postCredits": [
+   "Monica wakes in another universe beside a variant of her mother and Kelsey Grammer's Beast."
+  ],
+  "plot": [
+   "Kamala Khan recruits Kate Bishop for a young team.",
+   "Monica Rambeau is stranded in a universe with X-Men."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "multiverse-saga",
+   "cosmic",
+   "mutants"
+  ],
+  "imdb": 5.5,
+  "rt": 62,
+  "synopsis": "Three heroes whose light-based powers become entangled must work as a team.",
+  "wikipedia": "The Marvels",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "deadpool-and-wolverine",
+  "title": "Deadpool & Wolverine",
+  "type": "movie",
+  "status": "released",
+  "release": "2024-07-26",
+  "phase": 5,
+  "universe": "earth-10005",
+  "setting": "2024 · Earth-10005 and the Void",
+  "chrono": 2024.6,
+  "runtime": "128 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Shawn Levy"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ryan Reynolds",
+    "Wade Wilson / Deadpool"
+   ],
+   [
+    "Hugh Jackman",
+    "Logan / Wolverine"
+   ],
+   [
+    "Emma Corrin",
+    "Cassandra Nova"
+   ],
+   [
+    "Matthew Macfadyen",
+    "Mr. Paradox"
+   ],
+   [
+    "Dafne Keen",
+    "Laura / X-23"
+   ]
+  ],
+  "introduces": [
+   "Cassandra Nova",
+   "Mr. Paradox"
+  ],
+  "postCredits": [
+   "Johnny Storm's full, unflattering opinion of Cassandra Nova is played back."
+  ],
+  "plot": [
+   "The TVA from Loki recruits Deadpool; his home universe is identified as Earth-10005.",
+   "Legacy heroes appear in the Void: Wesley Snipes's Blade, Jennifer Garner's Elektra, Chris Evans's Johnny Storm, Channing Tatum's Gambit and Dafne Keen's X-23.",
+   "Wade briefly visits the Sacred Timeline (Earth-616)."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "multiverse",
+   "mutants",
+   "kang-tva"
+  ],
+  "imdb": 7.5,
+  "rt": 78,
+  "synopsis": "Deadpool is recruited by the TVA and drags a reluctant Wolverine variant along to save his universe.",
+  "wikipedia": "Deadpool & Wolverine",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "brave-new-world",
+  "title": "Captain America: Brave New World",
+  "type": "movie",
+  "status": "released",
+  "release": "2025-02-14",
+  "phase": 5,
+  "universe": "earth-616",
+  "setting": "2027 (approx.)",
+  "chrono": 2027,
+  "runtime": "118 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Julius Onah"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Anthony Mackie",
+    "Sam Wilson / Captain America"
+   ],
+   [
+    "Harrison Ford",
+    "Thaddeus Ross / Red Hulk"
+   ],
+   [
+    "Danny Ramirez",
+    "Joaquin Torres / Falcon"
+   ],
+   [
+    "Tim Blake Nelson",
+    "Samuel Sterns"
+   ],
+   [
+    "Giancarlo Esposito",
+    "Seth Voelker / Sidewinder"
+   ]
+  ],
+  "introduces": [
+   "Ruth Bat-Seraph",
+   "Seth Voelker / Sidewinder"
+  ],
+  "postCredits": [
+   "An imprisoned Samuel Sterns warns Sam about others coming from other worlds."
+  ],
+  "plot": [
+   "Picks up Samuel Sterns from The Incredible Hulk and the Celestial from Eternals.",
+   "President Ross becomes the Red Hulk; adamantium is discovered."
+  ],
+  "tier": "recommended",
+  "storylines": [
+   "multiverse-saga",
+   "captain-america",
+   "hulk"
+  ],
+  "imdb": 5.7,
+  "rt": 46,
+  "synopsis": "Sam Wilson, the new Captain America, is caught in an international incident involving President Ross.",
+  "wikipedia": "Captain America: Brave New World",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "thunderbolts",
+  "title": "Thunderbolts*",
+  "type": "movie",
+  "status": "released",
+  "release": "2025-05-02",
+  "phase": 5,
+  "universe": "earth-616",
+  "setting": "2027 (approx.)",
+  "chrono": 2027.1,
+  "runtime": "127 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Jake Schreier"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Florence Pugh",
+    "Yelena Belova"
+   ],
+   [
+    "Sebastian Stan",
+    "Bucky Barnes"
+   ],
+   [
+    "David Harbour",
+    "Alexei Shostakov / Red Guardian"
+   ],
+   [
+    "Wyatt Russell",
+    "John Walker / U.S. Agent"
+   ],
+   [
+    "Lewis Pullman",
+    "Bob Reynolds / Sentry"
+   ],
+   [
+    "Julia Louis-Dreyfus",
+    "Valentina Allegra de Fontaine"
+   ]
+  ],
+  "introduces": [
+   "Bob Reynolds / Sentry",
+   "Mel"
+  ],
+  "postCredits": [
+   "Alexei pitches cereal-box fame in a supermarket.",
+   "Fourteen months later, the New Avengers detect a ship marked with a '4' entering their universe."
+  ],
+  "plot": [
+   "The team is unveiled as the New Avengers.",
+   "The post-credits scene leads into The Fantastic Four: First Steps and Avengers: Doomsday."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "thunderbolts",
+   "avengers"
+  ],
+  "imdb": 7.2,
+  "rt": 88,
+  "synopsis": "A group of disposable operatives is set up to die and decides to stick together instead.",
+  "wikipedia": "Thunderbolts*",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "fantastic-four-first-steps",
+  "title": "The Fantastic Four: First Steps",
+  "type": "movie",
+  "status": "released",
+  "release": "2025-07-25",
+  "phase": 6,
+  "universe": "earth-828",
+  "setting": "Earth-828 · retro-future 1960s",
+  "chrono": 2027.15,
+  "runtime": "114 min",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Matt Shakman"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Pedro Pascal",
+    "Reed Richards / Mister Fantastic"
+   ],
+   [
+    "Vanessa Kirby",
+    "Sue Storm / Invisible Woman"
+   ],
+   [
+    "Joseph Quinn",
+    "Johnny Storm / Human Torch"
+   ],
+   [
+    "Ebon Moss-Bachrach",
+    "Ben Grimm / The Thing"
+   ],
+   [
+    "Julia Garner",
+    "Shalla-Bal / Silver Surfer"
+   ],
+   [
+    "Ralph Ineson",
+    "Galactus"
+   ]
+  ],
+  "introduces": [
+   "Franklin Richards",
+   "Galactus",
+   "Shalla-Bal / Silver Surfer",
+   "H.E.R.B.I.E."
+  ],
+  "postCredits": [
+   "Four years later, a hooded figure holding a metal mask sits with young Franklin Richards.",
+   "An in-universe Fantastic Four cartoon intro."
+  ],
+  "plot": [
+   "Set in a separate universe, Earth-828.",
+   "The mid-credits scene introduces Doctor Doom ahead of Avengers: Doomsday."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "fantastic-four",
+   "multiverse"
+  ],
+  "imdb": 7.1,
+  "rt": 86,
+  "synopsis": "Marvel's first family defends their retro-futuristic Earth from the planet-eater Galactus.",
+  "wikipedia": "The Fantastic Four: First Steps",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "brand-new-day",
+  "title": "Spider-Man: Brand New Day",
+  "type": "movie",
+  "status": "released",
+  "release": "2026-07-31",
+  "phase": 6,
+  "universe": "earth-616",
+  "setting": "Four years after No Way Home",
+  "chrono": 2028,
+  "runtime": "145 min",
+  "studio": "Columbia Pictures / Marvel Studios",
+  "directors": [
+   "Destin Daniel Cretton"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Tom Holland",
+    "Peter Parker / Spider-Man"
+   ],
+   [
+    "Zendaya",
+    "Michelle 'MJ' Jones-Watson"
+   ],
+   [
+    "Sadie Sink",
+    "Jean Grey"
+   ],
+   [
+    "Jacob Batalon",
+    "Ned Leeds"
+   ],
+   [
+    "Jon Bernthal",
+    "Frank Castle / Punisher"
+   ],
+   [
+    "Mark Ruffalo",
+    "Bruce Banner / Hulk"
+   ],
+   [
+    "Florence Pugh",
+    "Yelena Belova"
+   ]
+  ],
+  "introduces": [
+   "Jean Grey",
+   "Bill Metzger",
+   "Jean DeWolff"
+  ],
+  "postCredits": [
+   "Ned's 'Spidey Tracker' app registers a Spider-Man sighting far from Earth."
+  ],
+  "plot": [
+   "Peter lives anonymously after the spell from No Way Home.",
+   "Jon Bernthal's Punisher follows on from The Punisher: One Last Kill; Mac Gargan returns from Homecoming.",
+   "Introduces Jean Grey ahead of Marvel Studios' X-Men film."
+  ],
+  "tier": "essential",
+  "storylines": [
+   "multiverse-saga",
+   "spider-man",
+   "mutants",
+   "street-level"
+  ],
+  "synopsis": "Forgotten by everyone he loves, Peter Parker protects New York alone until a hunted telepath crosses his path.",
+  "wikipedia": "Spider-Man: Brand New Day",
+  "sources": [],
+  "dateHistory": [],
+  "added": "2026-11-13"
+ },
+ {
+  "id": "endgame-encore",
+  "title": "Avengers: Endgame Encore",
+  "type": "movie",
+  "status": "released",
+  "release": "2026-09-25",
+  "phase": null,
+  "universe": "earth-616",
+  "setting": "2018–2023, with four new scenes",
+  "chrono": 2018.21,
+  "runtime": "About 185 min (cinema listing)",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "writers": [],
+  "showrunners": [],
+  "cast": [
+   [
+    "Robert Downey Jr.",
+    "Tony Stark / Iron Man"
+   ],
+   [
+    "Chris Evans",
+    "Steve Rogers / Captain America"
+   ],
+   [
+    "Mark Ruffalo",
+    "Bruce Banner / Hulk"
+   ],
+   [
+    "Owen Wilson",
+    "Mobius M. Mobius (new scenes)"
+   ],
+   [
+    "Ke Huy Quan",
+    "Ouroboros \"O.B.\" (new scenes)"
+   ],
+   [
+    "Eugene Cordero",
+    "Casey (new scenes)"
+   ],
+   [
+    "Tara Strong",
+    "Miss Minutes (voice, new scenes)"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [
+   "IMAX and Infinity Vision screenings add an extended look at Avengers: Doomsday."
+  ],
+  "plot": [
+   "Re-release of Avengers: Endgame with updated colour grading and four new scenes that connect to Avengers: Doomsday."
+  ],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "multiverse-saga",
+   "avengers"
+  ],
+  "synopsis": "A theatrical re-release of Avengers: Endgame with four added scenes that lead into Avengers: Doomsday.",
+  "wikipedia": null,
+  "sources": [
+   "encore-screencrush",
+   "encore-gamesradar",
+   "doomsday-wiki",
+   "encore-five-cbm"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "the-consultant",
+  "title": "The Consultant",
+  "type": "short",
+  "status": "released",
+  "release": "2011-09-13",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "After Iron Man 2 and The Incredible Hulk",
+  "chrono": 2010.15,
+  "runtime": "Short film (under 15 min)",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Leythum"
+  ],
+  "writers": [
+   "Eric Pearson"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Clark Gregg",
+    "Phil Coulson"
+   ],
+   [
+    "Maximiliano Hernández",
+    "Jasper Sitwell"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "shield",
+   "one-shots"
+  ],
+  "synopsis": "Coulson and Sitwell send Tony Stark to sabotage a request to release Emil Blonsky into the Avengers Initiative.",
+  "wikipedia": "Marvel One-Shots",
+  "sources": [
+   "one-shots-wiki",
+   "one-shots-syfy"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "a-funny-thing-thors-hammer",
+  "title": "A Funny Thing Happened on the Way to Thor's Hammer",
+  "type": "short",
+  "status": "released",
+  "release": "2011-10-25",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "Before Thor (2010)",
+  "chrono": 2010.18,
+  "runtime": "Short film (under 15 min)",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Leythum"
+  ],
+  "writers": [
+   "Eric Pearson"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Clark Gregg",
+    "Phil Coulson"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "shield",
+   "one-shots"
+  ],
+  "synopsis": "On his way to New Mexico, Agent Coulson stops a robbery at a gas station.",
+  "wikipedia": "Marvel One-Shots",
+  "sources": [
+   "one-shots-wiki",
+   "one-shots-syfy"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "item-47",
+  "title": "Item 47",
+  "type": "short",
+  "status": "released",
+  "release": "2012-09-25",
+  "phase": 1,
+  "universe": "earth-616",
+  "setting": "After The Avengers (2012)",
+  "chrono": 2012.05,
+  "runtime": "Short film (under 15 min)",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Louis D'Esposito"
+  ],
+  "writers": [
+   "Eric Pearson"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Lizzy Caplan",
+    "Claire Wise"
+   ],
+   [
+    "Jesse Bradford",
+    "Bennie Pollack"
+   ],
+   [
+    "Maximiliano Hernández",
+    "Jasper Sitwell"
+   ],
+   [
+    "Titus Welliver",
+    "Felix Blake"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "shield",
+   "one-shots"
+  ],
+  "synopsis": "A couple find a Chitauri weapon left behind after the Battle of New York and use it to rob banks.",
+  "wikipedia": "Item 47",
+  "sources": [
+   "one-shots-wiki",
+   "one-shots-syfy"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "agent-carter-one-shot",
+  "title": "Agent Carter (One-Shot)",
+  "type": "short",
+  "status": "released",
+  "release": "2013-09-03",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "1946",
+  "chrono": 1946,
+  "runtime": "Short film (under 15 min)",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Louis D'Esposito"
+  ],
+  "writers": [
+   "Eric Pearson"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Hayley Atwell",
+    "Peggy Carter"
+   ],
+   [
+    "Bradley Whitford",
+    "John Flynn"
+   ],
+   [
+    "Dominic Cooper",
+    "Howard Stark"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "shield",
+   "one-shots"
+  ],
+  "synopsis": "A year after the war, Peggy Carter takes on a solo mission and is recruited to co-lead S.H.I.E.L.D.",
+  "wikipedia": "Agent Carter (film)",
+  "sources": [
+   "one-shots-wiki",
+   "one-shots-syfy"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ },
+ {
+  "id": "all-hail-the-king",
+  "title": "All Hail the King",
+  "type": "short",
+  "status": "released",
+  "release": "2014-02-04",
+  "phase": 2,
+  "universe": "earth-616",
+  "setting": "After Iron Man 3",
+  "chrono": 2013.1,
+  "runtime": "Short film (under 15 min)",
+  "studio": "Marvel Studios",
+  "directors": [
+   "Drew Pearce"
+  ],
+  "writers": [
+   "Drew Pearce"
+  ],
+  "showrunners": [],
+  "cast": [
+   [
+    "Ben Kingsley",
+    "Trevor Slattery"
+   ],
+   [
+    "Scoot McNairy",
+    "Jackson Norriss"
+   ],
+   [
+    "Sam Rockwell",
+    "Justin Hammer"
+   ]
+  ],
+  "introduces": [],
+  "postCredits": [],
+  "plot": [],
+  "tier": "optional",
+  "storylines": [
+   "infinity-saga",
+   "shield",
+   "one-shots"
+  ],
+  "synopsis": "Trevor Slattery enjoys prison life until a documentary maker reveals that the real Mandarin is not pleased.",
+  "wikipedia": "All Hail the King",
+  "sources": [
+   "one-shots-wiki",
+   "one-shots-syfy"
+  ],
+  "dateHistory": [],
+  "added": "2026-11-14"
+ }
+]

@@ -1,0 +1,3358 @@
+[
+ {
+  "id": "tony-stark",
+  "name": "Tony Stark",
+  "alias": "Iron Man",
+  "actors": [
+   "Robert Downey Jr."
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man",
+   "incredible-hulk",
+   "iron-man-2",
+   "the-avengers",
+   "iron-man-3",
+   "age-of-ultron",
+   "civil-war",
+   "homecoming",
+   "infinity-war",
+   "endgame",
+   "endgame-encore"
+  ],
+  "relationships": [
+   [
+    "pepper-potts",
+    "Wife"
+   ],
+   [
+    "james-rhodes",
+    "Best friend"
+   ],
+   [
+    "peter-parker",
+    "Protégé"
+   ],
+   [
+    "steve-rogers",
+    "Teammate and rival"
+   ]
+  ],
+  "arcs": [
+   "From arms dealer to the man who gives his life to undo the Snap."
+  ],
+  "status": "Deceased (Avengers: Endgame)",
+  "upcoming": [],
+  "bio": "Genius inventor whose armor starts the age of heroes."
+ },
+ {
+  "id": "steve-rogers",
+  "name": "Steve Rogers",
+  "alias": "Captain America",
+  "actors": [
+   "Chris Evans"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "captain-america-first-avenger",
+   "the-avengers",
+   "winter-soldier",
+   "age-of-ultron",
+   "ant-man",
+   "civil-war",
+   "homecoming",
+   "infinity-war",
+   "captain-marvel",
+   "endgame"
+  ],
+  "relationships": [
+   [
+    "bucky-barnes",
+    "Best friend"
+   ],
+   [
+    "peggy-carter",
+    "Love of his life"
+   ],
+   [
+    "sam-wilson",
+    "Successor"
+   ],
+   [
+    "tony-stark",
+    "Teammate and rival"
+   ]
+  ],
+  "arcs": [
+   "A soldier out of time who finally chooses a life of his own and passes on the shield."
+  ],
+  "status": "Retired; last seen as an old man in Endgame",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "The first Avenger, a super-soldier from the 1940s."
+ },
+ {
+  "id": "thor",
+  "name": "Thor",
+  "alias": "God of Thunder",
+  "actors": [
+   "Chris Hemsworth"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "thor",
+   "the-avengers",
+   "thor-dark-world",
+   "age-of-ultron",
+   "doctor-strange",
+   "thor-ragnarok",
+   "infinity-war",
+   "endgame",
+   "love-and-thunder"
+  ],
+  "relationships": [
+   [
+    "loki",
+    "Adopted brother"
+   ],
+   [
+    "bruce-banner",
+    "Friend from work"
+   ],
+   [
+    "peter-quill",
+    "Reluctant shipmate"
+   ]
+  ],
+  "arcs": [
+   "Loses his hammer, his home and most of his family, and becomes a father."
+  ],
+  "status": "Alive; raising his adopted daughter Love",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Prince, then king, then wandering protector of Asgard."
+ },
+ {
+  "id": "bruce-banner",
+  "name": "Bruce Banner",
+  "alias": "Hulk",
+  "actors": [
+   "Mark Ruffalo",
+   "Edward Norton (2008)"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "incredible-hulk",
+   "the-avengers",
+   "iron-man-3",
+   "age-of-ultron",
+   "thor-ragnarok",
+   "infinity-war",
+   "captain-marvel",
+   "endgame",
+   "shang-chi",
+   "she-hulk",
+   "brand-new-day",
+   "endgame-encore"
+  ],
+  "relationships": [
+   [
+    "natasha-romanoff",
+    "Close bond"
+   ],
+   [
+    "thor",
+    "Friend from work"
+   ],
+   [
+    "thaddeus-ross",
+    "Pursuer"
+   ]
+  ],
+  "arcs": [
+   "From fugitive to 'Smart Hulk', merging the two sides of himself."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "reported"
+   ]
+  ],
+  "bio": "A scientist who shares his body with the Hulk."
+ },
+ {
+  "id": "natasha-romanoff",
+  "name": "Natasha Romanoff",
+  "alias": "Black Widow",
+  "actors": [
+   "Scarlett Johansson"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man-2",
+   "the-avengers",
+   "winter-soldier",
+   "age-of-ultron",
+   "civil-war",
+   "infinity-war",
+   "captain-marvel",
+   "endgame",
+   "black-widow"
+  ],
+  "relationships": [
+   [
+    "clint-barton",
+    "Best friend"
+   ],
+   [
+    "yelena-belova",
+    "Sister"
+   ],
+   [
+    "bruce-banner",
+    "Close bond"
+   ]
+  ],
+  "arcs": [
+   "A former assassin who makes the Avengers her family and dies for them on Vormir."
+  ],
+  "status": "Deceased (Avengers: Endgame)",
+  "upcoming": [],
+  "bio": "Red Room graduate turned S.H.I.E.L.D. agent and Avenger."
+ },
+ {
+  "id": "clint-barton",
+  "name": "Clint Barton",
+  "alias": "Hawkeye",
+  "actors": [
+   "Jeremy Renner"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "thor",
+   "the-avengers",
+   "age-of-ultron",
+   "civil-war",
+   "endgame",
+   "hawkeye"
+  ],
+  "relationships": [
+   [
+    "natasha-romanoff",
+    "Best friend"
+   ],
+   [
+    "kate-bishop",
+    "Protégé"
+   ]
+  ],
+  "arcs": [
+   "Loses his family in the Snap, becomes Ronin, and reckons with it in Hawkeye."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Master archer and founding Avenger."
+ },
+ {
+  "id": "nick-fury",
+  "name": "Nick Fury",
+  "alias": "Director of S.H.I.E.L.D.",
+  "actors": [
+   "Samuel L. Jackson"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man",
+   "iron-man-2",
+   "thor",
+   "captain-america-first-avenger",
+   "the-avengers",
+   "winter-soldier",
+   "age-of-ultron",
+   "captain-marvel",
+   "infinity-war",
+   "endgame",
+   "far-from-home",
+   "secret-invasion",
+   "the-marvels"
+  ],
+  "relationships": [
+   [
+    "carol-danvers",
+    "Old friend"
+   ],
+   [
+    "phil-coulson",
+    "Right-hand agent"
+   ]
+  ],
+  "arcs": [
+   "Builds the Avengers Initiative, then moves his work into space."
+  ],
+  "status": "Alive; running S.A.B.E.R.",
+  "upcoming": [],
+  "bio": "The spy who put the Avengers together."
+ },
+ {
+  "id": "loki",
+  "name": "Loki",
+  "alias": "God of Mischief / God of Stories",
+  "actors": [
+   "Tom Hiddleston"
+  ],
+  "universe": "tva",
+  "appearances": [
+   "thor",
+   "the-avengers",
+   "thor-dark-world",
+   "thor-ragnarok",
+   "infinity-war",
+   "endgame",
+   "loki",
+   "quantumania"
+  ],
+  "relationships": [
+   [
+    "thor",
+    "Adopted brother"
+   ],
+   [
+    "sylvie",
+    "Variant and partner"
+   ],
+   [
+    "mobius",
+    "Friend"
+   ]
+  ],
+  "arcs": [
+   "The Sacred Timeline Loki dies in Infinity War; a 2012 variant becomes the keeper of the multiverse."
+  ],
+  "status": "The variant holds the timelines together at the End of Time",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Thor's brother, in two distinct versions after Endgame."
+ },
+ {
+  "id": "peter-parker",
+  "name": "Peter Parker",
+  "alias": "Spider-Man",
+  "actors": [
+   "Tom Holland"
+  ],
+  "universe": "earth-616",
+  "identity": "peter-parker",
+  "appearances": [
+   "civil-war",
+   "homecoming",
+   "infinity-war",
+   "endgame",
+   "far-from-home",
+   "no-way-home",
+   "brand-new-day"
+  ],
+  "relationships": [
+   [
+    "tony-stark",
+    "Mentor"
+   ],
+   [
+    "mj",
+    "Girlfriend (who no longer remembers him)"
+   ],
+   [
+    "stephen-strange",
+    "Ally"
+   ],
+   [
+    "peter-parker-raimi",
+    "Counterpart"
+   ],
+   [
+    "peter-parker-webb",
+    "Counterpart"
+   ]
+  ],
+  "arcs": [
+   "Loses his mentor, his aunt and his identity, and starts again alone."
+  ],
+  "status": "Alive; operating anonymously",
+  "upcoming": [],
+  "bio": "A Queens teenager recruited by Tony Stark."
+ },
+ {
+  "id": "mj",
+  "name": "Michelle 'MJ' Jones-Watson",
+  "alias": "MJ",
+  "actors": [
+   "Zendaya"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "homecoming",
+   "far-from-home",
+   "no-way-home",
+   "brand-new-day"
+  ],
+  "relationships": [
+   [
+    "peter-parker",
+    "Former boyfriend she has forgotten"
+   ]
+  ],
+  "arcs": [
+   "Works out Peter's secret, then loses every memory of him."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Peter Parker's sharp-witted classmate."
+ },
+ {
+  "id": "tchalla",
+  "name": "T'Challa",
+  "alias": "Black Panther",
+  "actors": [
+   "Chadwick Boseman"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "civil-war",
+   "black-panther",
+   "infinity-war",
+   "endgame"
+  ],
+  "relationships": [
+   [
+    "shuri",
+    "Sister"
+   ],
+   [
+    "okoye",
+    "General"
+   ]
+  ],
+  "arcs": [
+   "Takes the throne and opens Wakanda to the world."
+  ],
+  "status": "Deceased (before Wakanda Forever)",
+  "upcoming": [],
+  "bio": "King of Wakanda."
+ },
+ {
+  "id": "shuri",
+  "name": "Shuri",
+  "alias": "Black Panther",
+  "actors": [
+   "Letitia Wright"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "black-panther",
+   "infinity-war",
+   "endgame",
+   "wakanda-forever"
+  ],
+  "relationships": [
+   [
+    "tchalla",
+    "Brother"
+   ],
+   [
+    "riri-williams",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Grieves her brother and takes up the mantle."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Wakanda's chief scientist and its new protector."
+ },
+ {
+  "id": "okoye",
+  "name": "Okoye",
+  "alias": "",
+  "actors": [
+   "Danai Gurira"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "black-panther",
+   "infinity-war",
+   "endgame",
+   "wakanda-forever"
+  ],
+  "relationships": [
+   [
+    "tchalla",
+    "King"
+   ],
+   [
+    "shuri",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Loses her rank as general and becomes a Midnight Angel."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Former general of the Dora Milaje."
+ },
+ {
+  "id": "stephen-strange",
+  "name": "Stephen Strange",
+  "alias": "Doctor Strange",
+  "actors": [
+   "Benedict Cumberbatch"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "doctor-strange",
+   "thor-ragnarok",
+   "infinity-war",
+   "endgame",
+   "no-way-home",
+   "multiverse-of-madness"
+  ],
+  "relationships": [
+   [
+    "wong",
+    "Colleague"
+   ],
+   [
+    "wanda-maximoff",
+    "Ally turned adversary"
+   ],
+   [
+    "peter-parker",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Learns that he doesn't always have to be the one holding the knife."
+  ],
+  "status": "Alive; left with Clea to deal with an incursion",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "reported"
+   ]
+  ],
+  "bio": "Surgeon turned Master of the Mystic Arts."
+ },
+ {
+  "id": "wong",
+  "name": "Wong",
+  "alias": "Sorcerer Supreme",
+  "actors": [
+   "Benedict Wong"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "doctor-strange",
+   "infinity-war",
+   "endgame",
+   "shang-chi",
+   "no-way-home",
+   "multiverse-of-madness",
+   "she-hulk"
+  ],
+  "relationships": [
+   [
+    "stephen-strange",
+    "Colleague"
+   ]
+  ],
+  "arcs": [
+   "Becomes Sorcerer Supreme during the Blip."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "reported"
+   ]
+  ],
+  "bio": "Librarian of Kamar-Taj and Sorcerer Supreme."
+ },
+ {
+  "id": "wanda-maximoff",
+  "name": "Wanda Maximoff",
+  "alias": "Scarlet Witch",
+  "actors": [
+   "Elizabeth Olsen"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "winter-soldier",
+   "age-of-ultron",
+   "civil-war",
+   "infinity-war",
+   "endgame",
+   "wandavision",
+   "multiverse-of-madness",
+   "visionquest"
+  ],
+  "relationships": [
+   [
+    "vision",
+    "Partner"
+   ],
+   [
+    "billy-maximoff",
+    "Son"
+   ],
+   [
+    "agatha-harkness",
+    "Adversary"
+   ],
+   [
+    "tommy-maximoff",
+    "Son"
+   ]
+  ],
+  "arcs": [
+   "Grief turns her into the Scarlet Witch; the Darkhold turns her into a threat to the multiverse.",
+   "VisionQuest: Vision and Tommy wonder whether they will see her again; after the credits, Doctor Doom claims her from under Mount Wundagore."
+  ],
+  "status": "Alive. VisionQuest's post-credits scene shows Doctor Doom finding her under the rubble of Mount Wundagore and waking her; she opens her eyes, glowing green. How she survived, and whether she is under Doom's control, is not yet explained.",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "reported"
+   ]
+  ],
+  "bio": "A Sokovian with reality-altering chaos magic."
+ },
+ {
+  "id": "vision",
+  "name": "Vision",
+  "alias": "",
+  "actors": [
+   "Paul Bettany"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "age-of-ultron",
+   "civil-war",
+   "infinity-war",
+   "wandavision",
+   "visionquest"
+  ],
+  "relationships": [
+   [
+    "wanda-maximoff",
+    "Partner"
+   ],
+   [
+    "billy-maximoff",
+    "Son"
+   ],
+   [
+    "ultron",
+    "Created from his design"
+   ],
+   [
+    "tommy-maximoff",
+    "Son"
+   ]
+  ],
+  "arcs": [
+   "Killed by Thanos, rebuilt as White Vision, and left to work out who he is."
+  ],
+  "status": "Rebuilt and active",
+  "upcoming": [],
+  "bio": "A synthezoid born from J.A.R.V.I.S., Ultron's design and the Mind Stone."
+ },
+ {
+  "id": "agatha-harkness",
+  "name": "Agatha Harkness",
+  "alias": "",
+  "actors": [
+   "Kathryn Hahn"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wandavision",
+   "agatha-all-along"
+  ],
+  "relationships": [
+   [
+    "wanda-maximoff",
+    "Adversary"
+   ],
+   [
+    "billy-maximoff",
+    "Reluctant mentor"
+   ]
+  ],
+  "arcs": [
+   "Loses her power to Wanda and walks the Witches' Road to get it back."
+  ],
+  "status": "Dead, and continuing as a ghost",
+  "upcoming": [],
+  "bio": "A centuries-old witch."
+ },
+ {
+  "id": "billy-maximoff",
+  "name": "Billy Maximoff",
+  "alias": "Wiccan",
+  "actors": [
+   "Joe Locke",
+   "Julian Hilliard (child)"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wandavision",
+   "agatha-all-along",
+   "visionquest"
+  ],
+  "relationships": [
+   [
+    "wanda-maximoff",
+    "Mother"
+   ],
+   [
+    "vision",
+    "Father"
+   ],
+   [
+    "agatha-harkness",
+    "Mentor"
+   ],
+   [
+    "tommy-maximoff",
+    "Twin brother"
+   ]
+  ],
+  "arcs": [
+   "Survives the end of the Hex in a new body and goes looking for his brother."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "One of Wanda and Vision's twin sons."
+ },
+ {
+  "id": "sam-wilson",
+  "name": "Sam Wilson",
+  "alias": "Falcon / Captain America",
+  "actors": [
+   "Anthony Mackie"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "winter-soldier",
+   "age-of-ultron",
+   "ant-man",
+   "civil-war",
+   "infinity-war",
+   "endgame",
+   "falcon-and-winter-soldier",
+   "brave-new-world"
+  ],
+  "relationships": [
+   [
+    "steve-rogers",
+    "Predecessor"
+   ],
+   [
+    "bucky-barnes",
+    "Partner"
+   ]
+  ],
+  "arcs": [
+   "Accepts the shield on his own terms."
+  ],
+  "status": "Alive; rebuilding the Avengers",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Pararescue veteran who becomes Captain America."
+ },
+ {
+  "id": "bucky-barnes",
+  "name": "Bucky Barnes",
+  "alias": "Winter Soldier",
+  "actors": [
+   "Sebastian Stan"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "captain-america-first-avenger",
+   "winter-soldier",
+   "ant-man",
+   "civil-war",
+   "black-panther",
+   "infinity-war",
+   "endgame",
+   "falcon-and-winter-soldier",
+   "brave-new-world",
+   "thunderbolts"
+  ],
+  "relationships": [
+   [
+    "steve-rogers",
+    "Best friend"
+   ],
+   [
+    "sam-wilson",
+    "Partner"
+   ],
+   [
+    "yelena-belova",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "From brainwashed assassin to congressman to New Avenger."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Steve Rogers's childhood friend."
+ },
+ {
+  "id": "peggy-carter",
+  "name": "Peggy Carter",
+  "alias": "",
+  "actors": [
+   "Hayley Atwell"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "captain-america-first-avenger",
+   "winter-soldier",
+   "age-of-ultron",
+   "ant-man",
+   "endgame",
+   "agent-carter",
+   "agents-of-shield",
+   "agent-carter-one-shot"
+  ],
+  "relationships": [
+   [
+    "steve-rogers",
+    "Love of her life"
+   ]
+  ],
+  "arcs": [
+   "Co-founds S.H.I.E.L.D. A separate variant, Captain Carter, appears in What If...? and Multiverse of Madness."
+  ],
+  "status": "Died of old age (Civil War)",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "SSR agent and S.H.I.E.L.D. founder."
+ },
+ {
+  "id": "scott-lang",
+  "name": "Scott Lang",
+  "alias": "Ant-Man",
+  "actors": [
+   "Paul Rudd"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "ant-man",
+   "civil-war",
+   "ant-man-and-the-wasp",
+   "endgame",
+   "quantumania"
+  ],
+  "relationships": [
+   [
+    "hope-van-dyne",
+    "Partner"
+   ]
+  ],
+  "arcs": [
+   "An ex-con who ends up proposing the Time Heist."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Thief turned size-changing hero."
+ },
+ {
+  "id": "hope-van-dyne",
+  "name": "Hope van Dyne",
+  "alias": "The Wasp",
+  "actors": [
+   "Evangeline Lilly"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "ant-man",
+   "ant-man-and-the-wasp",
+   "endgame",
+   "quantumania"
+  ],
+  "relationships": [
+   [
+    "scott-lang",
+    "Partner"
+   ]
+  ],
+  "arcs": [
+   "Takes up her mother's mantle and brings her home."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Daughter of Hank Pym and Janet van Dyne."
+ },
+ {
+  "id": "carol-danvers",
+  "name": "Carol Danvers",
+  "alias": "Captain Marvel",
+  "actors": [
+   "Brie Larson"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "captain-marvel",
+   "endgame",
+   "shang-chi",
+   "ms-marvel",
+   "the-marvels"
+  ],
+  "relationships": [
+   [
+    "nick-fury",
+    "Old friend"
+   ],
+   [
+    "monica-rambeau",
+    "Family friend"
+   ],
+   [
+    "kamala-khan",
+    "Admirer turned teammate"
+   ]
+  ],
+  "arcs": [
+   "Reclaims her past, then learns to accept help."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Air Force pilot empowered by the Tesseract."
+ },
+ {
+  "id": "monica-rambeau",
+  "name": "Monica Rambeau",
+  "alias": "",
+  "actors": [
+   "Teyonah Parris",
+   "Akira Akbar (child)"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "captain-marvel",
+   "wandavision",
+   "the-marvels"
+  ],
+  "relationships": [
+   [
+    "carol-danvers",
+    "Family friend"
+   ]
+  ],
+  "arcs": [
+   "Gains powers in the Hex and ends up stranded in another universe."
+  ],
+  "status": "Alive in a parallel universe",
+  "upcoming": [],
+  "bio": "S.W.O.R.D. agent who can see and manipulate energy."
+ },
+ {
+  "id": "kamala-khan",
+  "name": "Kamala Khan",
+  "alias": "Ms. Marvel",
+  "actors": [
+   "Iman Vellani"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "ms-marvel",
+   "the-marvels"
+  ],
+  "relationships": [
+   [
+    "carol-danvers",
+    "Idol"
+   ],
+   [
+    "kate-bishop",
+    "Recruit"
+   ]
+  ],
+  "arcs": [
+   "Goes from fan to hero to recruiter of a young team."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Jersey City teenager with a mutation."
+ },
+ {
+  "id": "kate-bishop",
+  "name": "Kate Bishop",
+  "alias": "Hawkeye",
+  "actors": [
+   "Hailee Steinfeld"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "hawkeye",
+   "the-marvels"
+  ],
+  "relationships": [
+   [
+    "clint-barton",
+    "Mentor"
+   ],
+   [
+    "yelena-belova",
+    "Frenemy"
+   ]
+  ],
+  "arcs": [
+   "Earns the Hawkeye name."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A champion archer inspired by Clint Barton."
+ },
+ {
+  "id": "yelena-belova",
+  "name": "Yelena Belova",
+  "alias": "Black Widow",
+  "actors": [
+   "Florence Pugh"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "black-widow",
+   "hawkeye",
+   "thunderbolts",
+   "brand-new-day"
+  ],
+  "relationships": [
+   [
+    "natasha-romanoff",
+    "Sister"
+   ],
+   [
+    "bucky-barnes",
+    "Teammate"
+   ],
+   [
+    "john-walker",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "From Red Room assassin to leader of the New Avengers."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Natasha Romanoff's adoptive sister."
+ },
+ {
+  "id": "john-walker",
+  "name": "John Walker",
+  "alias": "U.S. Agent",
+  "actors": [
+   "Wyatt Russell"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "falcon-and-winter-soldier",
+   "thunderbolts"
+  ],
+  "relationships": [
+   [
+    "valentina",
+    "Handler"
+   ],
+   [
+    "yelena-belova",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "Stripped of the Captain America title; finds a second chance."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Decorated soldier briefly named Captain America."
+ },
+ {
+  "id": "valentina",
+  "name": "Valentina Allegra de Fontaine",
+  "alias": "",
+  "actors": [
+   "Julia Louis-Dreyfus"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "falcon-and-winter-soldier",
+   "black-widow",
+   "wakanda-forever",
+   "thunderbolts"
+  ],
+  "relationships": [
+   [
+    "john-walker",
+    "Recruit"
+   ],
+   [
+    "yelena-belova",
+    "Recruit"
+   ]
+  ],
+  "arcs": [
+   "Assembles her own team from the shadows."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "CIA director with her own agenda."
+ },
+ {
+  "id": "thaddeus-ross",
+  "name": "Thaddeus Ross",
+  "alias": "Red Hulk",
+  "actors": [
+   "William Hurt",
+   "Harrison Ford"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "incredible-hulk",
+   "civil-war",
+   "infinity-war",
+   "endgame",
+   "black-widow",
+   "brave-new-world"
+  ],
+  "relationships": [
+   [
+    "bruce-banner",
+    "Quarry"
+   ],
+   [
+    "sam-wilson",
+    "Uneasy ally"
+   ]
+  ],
+  "arcs": [
+   "General, Secretary of State, President, and finally Red Hulk."
+  ],
+  "status": "Alive; imprisoned at the Raft",
+  "upcoming": [],
+  "bio": "Career soldier who hunted the Hulk."
+ },
+ {
+  "id": "james-rhodes",
+  "name": "James Rhodes",
+  "alias": "War Machine",
+  "actors": [
+   "Don Cheadle",
+   "Terrence Howard (2008)"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man",
+   "iron-man-2",
+   "iron-man-3",
+   "age-of-ultron",
+   "civil-war",
+   "infinity-war",
+   "captain-marvel",
+   "endgame",
+   "falcon-and-winter-soldier",
+   "secret-invasion"
+  ],
+  "relationships": [
+   [
+    "tony-stark",
+    "Best friend"
+   ]
+  ],
+  "arcs": [
+   "Secret Invasion reveals he had been replaced by a Skrull for an unknown length of time."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "armor-wars",
+    "confirmed"
+   ]
+  ],
+  "bio": "Air Force officer and Tony Stark's oldest friend."
+ },
+ {
+  "id": "pepper-potts",
+  "name": "Pepper Potts",
+  "alias": "Rescue",
+  "actors": [
+   "Gwyneth Paltrow"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man",
+   "iron-man-2",
+   "the-avengers",
+   "iron-man-3",
+   "homecoming",
+   "infinity-war",
+   "endgame"
+  ],
+  "relationships": [
+   [
+    "tony-stark",
+    "Husband"
+   ]
+  ],
+  "arcs": [
+   "From assistant to CEO of Stark Industries."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "The person who keeps Tony Stark's life running."
+ },
+ {
+  "id": "phil-coulson",
+  "name": "Phil Coulson",
+  "alias": "",
+  "actors": [
+   "Clark Gregg"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man",
+   "iron-man-2",
+   "thor",
+   "the-avengers",
+   "captain-marvel",
+   "agents-of-shield",
+   "the-consultant",
+   "a-funny-thing-thors-hammer"
+  ],
+  "relationships": [
+   [
+    "nick-fury",
+    "Boss"
+   ]
+  ],
+  "arcs": [
+   "Killed by Loki in The Avengers; his revival happens only in Agents of S.H.I.E.L.D., whose canon status is unconfirmed."
+  ],
+  "status": "Deceased in the films",
+  "upcoming": [],
+  "bio": "S.H.I.E.L.D. agent whose death unites the Avengers."
+ },
+ {
+  "id": "peter-quill",
+  "name": "Peter Quill",
+  "alias": "Star-Lord",
+  "actors": [
+   "Chris Pratt"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "guardians-of-the-galaxy",
+   "guardians-vol-2",
+   "infinity-war",
+   "endgame",
+   "love-and-thunder",
+   "guardians-holiday-special",
+   "guardians-vol-3"
+  ],
+  "relationships": [
+   [
+    "gamora",
+    "Love"
+   ],
+   [
+    "rocket",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "Finds a family in space, then goes home to Earth."
+  ],
+  "status": "Alive; back on Earth",
+  "upcoming": [],
+  "bio": "Abducted from Missouri in 1988 and raised by Ravagers."
+ },
+ {
+  "id": "gamora",
+  "name": "Gamora",
+  "alias": "",
+  "actors": [
+   "Zoe Saldaña"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "guardians-of-the-galaxy",
+   "guardians-vol-2",
+   "infinity-war",
+   "endgame",
+   "guardians-vol-3"
+  ],
+  "relationships": [
+   [
+    "peter-quill",
+    "Love (original version)"
+   ],
+   [
+    "nebula",
+    "Sister"
+   ],
+   [
+    "thanos",
+    "Adoptive father"
+   ]
+  ],
+  "arcs": [
+   "The original is sacrificed on Vormir; a 2014 version remains and joins the Ravagers."
+  ],
+  "status": "Original deceased; 2014 variant alive",
+  "upcoming": [],
+  "bio": "Thanos's adopted daughter."
+ },
+ {
+  "id": "nebula",
+  "name": "Nebula",
+  "alias": "",
+  "actors": [
+   "Karen Gillan"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "guardians-of-the-galaxy",
+   "guardians-vol-2",
+   "infinity-war",
+   "endgame",
+   "love-and-thunder",
+   "guardians-holiday-special",
+   "guardians-vol-3"
+  ],
+  "relationships": [
+   [
+    "gamora",
+    "Sister"
+   ],
+   [
+    "rocket",
+    "Close friend"
+   ]
+  ],
+  "arcs": [
+   "From Thanos's weapon to leader of Knowhere."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Thanos's other daughter."
+ },
+ {
+  "id": "rocket",
+  "name": "Rocket",
+  "alias": "",
+  "actors": [
+   "Bradley Cooper (voice)"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "guardians-of-the-galaxy",
+   "guardians-vol-2",
+   "infinity-war",
+   "endgame",
+   "love-and-thunder",
+   "guardians-holiday-special",
+   "guardians-vol-3",
+   "i-am-groot"
+  ],
+  "relationships": [
+   [
+    "peter-quill",
+    "Teammate"
+   ],
+   [
+    "nebula",
+    "Close friend"
+   ]
+  ],
+  "arcs": [
+   "Faces the man who made him and takes over as captain."
+  ],
+  "status": "Alive; leading the Guardians",
+  "upcoming": [],
+  "bio": "A genetically engineered raccoon."
+ },
+ {
+  "id": "thanos",
+  "name": "Thanos",
+  "alias": "The Mad Titan",
+  "actors": [
+   "Josh Brolin"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "the-avengers",
+   "guardians-of-the-galaxy",
+   "age-of-ultron",
+   "infinity-war",
+   "endgame"
+  ],
+  "relationships": [
+   [
+    "gamora",
+    "Adopted daughter"
+   ],
+   [
+    "nebula",
+    "Adopted daughter"
+   ]
+  ],
+  "arcs": [
+   "Collects the Infinity Stones and erases half of all life."
+  ],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "The antagonist of the Infinity Saga."
+ },
+ {
+  "id": "sylvie",
+  "name": "Sylvie",
+  "alias": "",
+  "actors": [
+   "Sophia Di Martino"
+  ],
+  "universe": "tva",
+  "appearances": [
+   "loki"
+  ],
+  "relationships": [
+   [
+    "loki",
+    "Variant and partner"
+   ]
+  ],
+  "arcs": [
+   "Kills He Who Remains and frees the timeline."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "A Loki variant who spent her life on the run from the TVA."
+ },
+ {
+  "id": "mobius",
+  "name": "Mobius M. Mobius",
+  "alias": "",
+  "actors": [
+   "Owen Wilson"
+  ],
+  "universe": "tva",
+  "appearances": [
+   "loki",
+   "quantumania",
+   "endgame-encore"
+  ],
+  "relationships": [
+   [
+    "loki",
+    "Friend"
+   ]
+  ],
+  "arcs": [
+   "Learns he had a life on the timeline before the TVA."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "reported"
+   ]
+  ],
+  "bio": "TVA analyst."
+ },
+ {
+  "id": "shang-chi",
+  "name": "Xu Shang-Chi",
+  "alias": "",
+  "actors": [
+   "Simu Liu"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "shang-chi"
+  ],
+  "relationships": [
+   [
+    "wong",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Inherits the Ten Rings from his father."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ],
+   [
+    "shang-chi-2",
+    "confirmed"
+   ]
+  ],
+  "bio": "Martial artist raised inside the Ten Rings."
+ },
+ {
+  "id": "riri-williams",
+  "name": "Riri Williams",
+  "alias": "Ironheart",
+  "actors": [
+   "Dominique Thorne"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wakanda-forever",
+   "ironheart"
+  ],
+  "relationships": [
+   [
+    "shuri",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Builds her own armor and pays a price for her ambition."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "MIT student and armor builder."
+ },
+ {
+  "id": "maya-lopez",
+  "name": "Maya Lopez",
+  "alias": "Echo",
+  "actors": [
+   "Alaqua Cox"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "hawkeye",
+   "echo"
+  ],
+  "relationships": [
+   [
+    "wilson-fisk",
+    "Adoptive uncle"
+   ]
+  ],
+  "arcs": [
+   "Breaks from Fisk and reconnects with her Choctaw family."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Former Tracksuit Mafia commander."
+ },
+ {
+  "id": "matt-murdock",
+  "name": "Matt Murdock",
+  "alias": "Daredevil",
+  "actors": [
+   "Charlie Cox"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "daredevil-netflix",
+   "the-defenders",
+   "no-way-home",
+   "she-hulk",
+   "echo",
+   "daredevil-born-again"
+  ],
+  "relationships": [
+   [
+    "wilson-fisk",
+    "Nemesis"
+   ],
+   [
+    "frank-castle",
+    "Uneasy ally"
+   ],
+   [
+    "jessica-jones",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Tries to give up the mask, and fails."
+  ],
+  "status": "Alive; imprisoned at the end of Born Again season 2",
+  "upcoming": [
+   [
+    "daredevil-born-again-s3",
+    "confirmed"
+   ]
+  ],
+  "bio": "Blind lawyer and vigilante from Hell's Kitchen."
+ },
+ {
+  "id": "wilson-fisk",
+  "name": "Wilson Fisk",
+  "alias": "Kingpin",
+  "actors": [
+   "Vincent D'Onofrio"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "daredevil-netflix",
+   "hawkeye",
+   "echo",
+   "daredevil-born-again"
+  ],
+  "relationships": [
+   [
+    "matt-murdock",
+    "Nemesis"
+   ],
+   [
+    "maya-lopez",
+    "Adoptive niece"
+   ]
+  ],
+  "arcs": [
+   "From crime lord to mayor of New York."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "daredevil-born-again-s3",
+    "confirmed"
+   ]
+  ],
+  "bio": "New York's most powerful criminal."
+ },
+ {
+  "id": "frank-castle",
+  "name": "Frank Castle",
+  "alias": "The Punisher",
+  "actors": [
+   "Jon Bernthal"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "daredevil-netflix",
+   "punisher-netflix",
+   "daredevil-born-again",
+   "punisher-one-last-kill",
+   "brand-new-day"
+  ],
+  "relationships": [
+   [
+    "matt-murdock",
+    "Uneasy ally"
+   ]
+  ],
+  "arcs": [
+   "A one-man war on crime that he can't walk away from."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Marine veteran whose family was murdered."
+ },
+ {
+  "id": "jessica-jones",
+  "name": "Jessica Jones",
+  "alias": "",
+  "actors": [
+   "Krysten Ritter"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "jessica-jones",
+   "the-defenders",
+   "daredevil-born-again"
+  ],
+  "relationships": [
+   [
+    "luke-cage",
+    "Former partner"
+   ],
+   [
+    "matt-murdock",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Returns in Born Again season 2 as an ally against Fisk."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "daredevil-born-again-s3",
+    "confirmed"
+   ]
+  ],
+  "bio": "Super-strong private investigator."
+ },
+ {
+  "id": "luke-cage",
+  "name": "Luke Cage",
+  "alias": "",
+  "actors": [
+   "Mike Colter"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "jessica-jones",
+   "luke-cage",
+   "the-defenders",
+   "daredevil-born-again"
+  ],
+  "relationships": [
+   [
+    "jessica-jones",
+    "Former partner"
+   ]
+  ],
+  "arcs": [
+   "Harlem's protector."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "daredevil-born-again-s3",
+    "confirmed"
+   ]
+  ],
+  "bio": "A man with unbreakable skin."
+ },
+ {
+  "id": "jean-grey",
+  "name": "Jean Grey",
+  "alias": "",
+  "actors": [
+   "Sadie Sink"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "brand-new-day"
+  ],
+  "relationships": [
+   [
+    "peter-parker",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "A telepath hunted by Damage Control while searching for her sister."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "x-men-mcu",
+    "confirmed"
+   ]
+  ],
+  "bio": "The MCU's Jean Grey, distinct from the Fox films' character."
+ },
+ {
+  "id": "reed-richards",
+  "name": "Reed Richards",
+  "alias": "Mister Fantastic",
+  "actors": [
+   "Pedro Pascal"
+  ],
+  "universe": "earth-828",
+  "appearances": [
+   "fantastic-four-first-steps"
+  ],
+  "relationships": [
+   [
+    "sue-storm",
+    "Wife"
+   ],
+   [
+    "victor-von-doom",
+    "Adversary"
+   ]
+  ],
+  "arcs": [
+   "A separate Earth-838 variant, played by John Krasinski, appears in Multiverse of Madness."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Leader of the Fantastic Four of Earth-828."
+ },
+ {
+  "id": "sue-storm",
+  "name": "Sue Storm",
+  "alias": "Invisible Woman",
+  "actors": [
+   "Vanessa Kirby"
+  ],
+  "universe": "earth-828",
+  "appearances": [
+   "fantastic-four-first-steps"
+  ],
+  "relationships": [
+   [
+    "reed-richards",
+    "Husband"
+   ]
+  ],
+  "arcs": [
+   "Becomes a mother while facing Galactus."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Diplomat and the team's most powerful member."
+ },
+ {
+  "id": "victor-von-doom",
+  "name": "Victor von Doom",
+  "alias": "Doctor Doom",
+  "actors": [
+   "Robert Downey Jr."
+  ],
+  "universe": "earth-828",
+  "appearances": [
+   "fantastic-four-first-steps"
+  ],
+  "relationships": [
+   [
+    "reed-richards",
+    "Adversary"
+   ]
+  ],
+  "arcs": [
+   "Seen only from behind in the First Steps mid-credits scene."
+  ],
+  "status": "Active",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "The announced antagonist of Avengers: Doomsday. Played by Robert Downey Jr., but a different character from Tony Stark."
+ },
+ {
+  "id": "wade-wilson",
+  "name": "Wade Wilson",
+  "alias": "Deadpool",
+  "actors": [
+   "Ryan Reynolds"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men-origins-wolverine",
+   "deadpool",
+   "deadpool-2",
+   "deadpool-and-wolverine"
+  ],
+  "relationships": [
+   [
+    "logan",
+    "Reluctant partner"
+   ]
+  ],
+  "arcs": [
+   "The Origins version is a different take that the later films mock."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "A mercenary who knows he's in a film."
+ },
+ {
+  "id": "logan",
+  "name": "Logan",
+  "alias": "Wolverine",
+  "actors": [
+   "Hugh Jackman"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men",
+   "x2",
+   "x-men-last-stand",
+   "x-men-origins-wolverine",
+   "x-men-first-class",
+   "the-wolverine",
+   "days-of-future-past",
+   "x-men-apocalypse",
+   "logan",
+   "deadpool-and-wolverine"
+  ],
+  "relationships": [
+   [
+    "charles-xavier",
+    "Mentor"
+   ],
+   [
+    "wade-wilson",
+    "Reluctant partner"
+   ]
+  ],
+  "arcs": [
+   "The Earth-10005 Logan dies in Logan; Deadpool & Wolverine follows a variant from another universe."
+  ],
+  "status": "Original deceased; a variant lives on Earth-10005",
+  "upcoming": [],
+  "bio": "The X-Men's clawed, long-lived loner."
+ },
+ {
+  "id": "charles-xavier",
+  "name": "Charles Xavier",
+  "alias": "Professor X",
+  "actors": [
+   "Patrick Stewart",
+   "James McAvoy"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men",
+   "x2",
+   "x-men-last-stand",
+   "x-men-origins-wolverine",
+   "x-men-first-class",
+   "the-wolverine",
+   "days-of-future-past",
+   "x-men-apocalypse",
+   "logan",
+   "dark-phoenix",
+   "multiverse-of-madness"
+  ],
+  "relationships": [
+   [
+    "erik-lehnsherr",
+    "Oldest friend and opponent"
+   ],
+   [
+    "logan",
+    "Student"
+   ]
+  ],
+  "arcs": [
+   "The Multiverse of Madness appearance is an Earth-838 variant."
+  ],
+  "status": "Varies by timeline",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Founder of the X-Men."
+ },
+ {
+  "id": "erik-lehnsherr",
+  "name": "Erik Lehnsherr",
+  "alias": "Magneto",
+  "actors": [
+   "Ian McKellen",
+   "Michael Fassbender"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men",
+   "x2",
+   "x-men-last-stand",
+   "x-men-first-class",
+   "the-wolverine",
+   "days-of-future-past",
+   "x-men-apocalypse",
+   "dark-phoenix"
+  ],
+  "relationships": [
+   [
+    "charles-xavier",
+    "Oldest friend and opponent"
+   ]
+  ],
+  "arcs": [
+   "Holocaust survivor who believes mutants must fight to survive."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Master of magnetism."
+ },
+ {
+  "id": "eddie-brock",
+  "name": "Eddie Brock",
+  "alias": "Venom",
+  "actors": [
+   "Tom Hardy"
+  ],
+  "universe": "ssu",
+  "identity": "eddie-brock",
+  "appearances": [
+   "venom",
+   "venom-let-there-be-carnage",
+   "no-way-home",
+   "venom-the-last-dance"
+  ],
+  "relationships": [],
+  "arcs": [
+   "Briefly pulled into the MCU, leaving a piece of the symbiote behind."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Journalist bonded to an alien symbiote."
+ },
+ {
+  "id": "peter-parker-raimi",
+  "name": "Peter Parker (Raimi universe)",
+  "alias": "Spider-Man",
+  "actors": [
+   "Tobey Maguire"
+  ],
+  "universe": "raimi",
+  "identity": "peter-parker",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "peter-parker",
+    "Counterpart"
+   ],
+   [
+    "peter-parker-webb",
+    "Counterpart"
+   ],
+   [
+    "mary-jane-watson-raimi",
+    "Love interest"
+   ],
+   [
+    "harry-osborn-raimi",
+    "Best friend"
+   ],
+   [
+    "norman-osborn-raimi",
+    "Enemy"
+   ],
+   [
+    "otto-octavius-raimi",
+    "Mentor turned enemy"
+   ],
+   [
+    "flint-marko-raimi",
+    "Enemy"
+   ],
+   [
+    "eddie-brock-raimi",
+    "Rival"
+   ],
+   [
+    "curt-connors-raimi",
+    "Teacher"
+   ],
+   [
+    "j-jonah-jameson-raimi",
+    "Employer"
+   ],
+   [
+    "may-parker-raimi",
+    "Aunt"
+   ],
+   [
+    "ben-parker-raimi",
+    "Uncle"
+   ]
+  ],
+  "arcs": [
+   "Returns years later to help another Peter."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "The Spider-Man of Sam Raimi's trilogy (Earth-96283), played by Tobey Maguire. Years later he is pulled into Earth-616 and helps its Peter Parker."
+ },
+ {
+  "id": "peter-parker-webb",
+  "name": "Peter Parker (Webb universe)",
+  "alias": "Spider-Man",
+  "actors": [
+   "Andrew Garfield"
+  ],
+  "universe": "webb",
+  "identity": "peter-parker",
+  "appearances": [
+   "amazing-spider-man",
+   "amazing-spider-man-2",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "peter-parker",
+    "Counterpart"
+   ],
+   [
+    "peter-parker-raimi",
+    "Counterpart"
+   ],
+   [
+    "gwen-stacy-webb",
+    "Love interest"
+   ],
+   [
+    "harry-osborn-webb",
+    "Childhood friend"
+   ],
+   [
+    "max-dillon-webb",
+    "Enemy"
+   ],
+   [
+    "curt-connors-webb",
+    "Enemy"
+   ],
+   [
+    "aleksei-sytsevich-webb",
+    "Enemy"
+   ],
+   [
+    "richard-parker-webb",
+    "Father"
+   ],
+   [
+    "may-parker-webb",
+    "Aunt"
+   ],
+   [
+    "ben-parker-webb",
+    "Uncle"
+   ]
+  ],
+  "arcs": [
+   "Finds some peace over Gwen Stacy's death."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "The Spider-Man of The Amazing Spider-Man films (Earth-120703), played by Andrew Garfield. He is pulled into Earth-616 and helps its Peter Parker."
+ },
+ {
+  "id": "miles-morales",
+  "name": "Miles Morales",
+  "alias": "Spider-Man",
+  "actors": [
+   "Shameik Moore (voice)"
+  ],
+  "universe": "spider-verse",
+  "appearances": [
+   "into-the-spider-verse",
+   "across-the-spider-verse"
+  ],
+  "relationships": [],
+  "arcs": [
+   "Refuses to accept that his story has to follow the canon."
+  ],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Brooklyn's animated Spider-Man. Has not appeared in the MCU."
+ },
+ {
+  "id": "mary-jane-watson-raimi",
+  "name": "Mary Jane Watson (Raimi universe)",
+  "alias": "",
+  "actors": [
+   "Kirsten Dunst"
+  ],
+  "universe": "raimi",
+  "identity": "mary-jane-watson",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Love interest"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Peter's neighbour and great love in the Raimi trilogy."
+ },
+ {
+  "id": "harry-osborn-raimi",
+  "name": "Harry Osborn (Raimi universe)",
+  "alias": "New Goblin",
+  "actors": [
+   "James Franco"
+  ],
+  "universe": "raimi",
+  "identity": "harry-osborn",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Best friend"
+   ],
+   [
+    "norman-osborn-raimi",
+    "Son"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "Peter's best friend, who blames Spider-Man for his father's death before taking up the Goblin mantle."
+ },
+ {
+  "id": "norman-osborn-raimi",
+  "name": "Norman Osborn (Raimi universe)",
+  "alias": "Green Goblin",
+  "actors": [
+   "Willem Dafoe"
+  ],
+  "universe": "raimi",
+  "identity": "norman-osborn",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "harry-osborn-raimi",
+    "Father"
+   ],
+   [
+    "peter-parker-raimi",
+    "Enemy"
+   ]
+  ],
+  "arcs": [],
+  "status": "Returned home",
+  "upcoming": [],
+  "bio": "Oscorp's founder, driven mad by the performance enhancer; pulled into Earth-616 in No Way Home."
+ },
+ {
+  "id": "otto-octavius-raimi",
+  "name": "Otto Octavius (Raimi universe)",
+  "alias": "Doctor Octopus",
+  "actors": [
+   "Alfred Molina"
+  ],
+  "universe": "raimi",
+  "identity": "otto-octavius",
+  "appearances": [
+   "spider-man-2",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Mentor turned enemy"
+   ]
+  ],
+  "arcs": [],
+  "status": "Returned home",
+  "upcoming": [],
+  "bio": "A fusion scientist fused to his own mechanical arms; pulled into Earth-616 in No Way Home."
+ },
+ {
+  "id": "flint-marko-raimi",
+  "name": "Flint Marko (Raimi universe)",
+  "alias": "Sandman",
+  "actors": [
+   "Thomas Haden Church"
+  ],
+  "universe": "raimi",
+  "identity": "flint-marko",
+  "appearances": [
+   "spider-man-3",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Enemy"
+   ]
+  ],
+  "arcs": [],
+  "status": "Returned home",
+  "upcoming": [],
+  "bio": "An escaped convict turned to sand; pulled into Earth-616 in No Way Home."
+ },
+ {
+  "id": "eddie-brock-raimi",
+  "name": "Eddie Brock (Raimi universe)",
+  "alias": "Venom",
+  "actors": [
+   "Topher Grace"
+  ],
+  "universe": "raimi",
+  "identity": "eddie-brock",
+  "appearances": [
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Rival"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "A rival photographer at the Daily Bugle who bonds with the symbiote. Not the Eddie Brock of Sony's Spider-Man Universe."
+ },
+ {
+  "id": "curt-connors-raimi",
+  "name": "Curt Connors (Raimi universe)",
+  "alias": "",
+  "actors": [
+   "Dylan Baker"
+  ],
+  "universe": "raimi",
+  "identity": "curt-connors",
+  "appearances": [
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Teacher"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Peter's physics professor at Columbia University."
+ },
+ {
+  "id": "j-jonah-jameson-raimi",
+  "name": "J. Jonah Jameson (Raimi universe)",
+  "alias": "",
+  "actors": [
+   "J. K. Simmons"
+  ],
+  "universe": "raimi",
+  "identity": "j-jonah-jameson",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Employer"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "The Daily Bugle's editor-in-chief and Spider-Man's loudest critic."
+ },
+ {
+  "id": "may-parker-raimi",
+  "name": "May Parker (Raimi universe)",
+  "alias": "Aunt May",
+  "actors": [
+   "Rosemary Harris"
+  ],
+  "universe": "raimi",
+  "identity": "may-parker",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Aunt"
+   ],
+   [
+    "ben-parker-raimi",
+    "Wife"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Peter's aunt, who raises him."
+ },
+ {
+  "id": "ben-parker-raimi",
+  "name": "Ben Parker (Raimi universe)",
+  "alias": "Uncle Ben",
+  "actors": [
+   "Cliff Robertson"
+  ],
+  "universe": "raimi",
+  "identity": "ben-parker",
+  "appearances": [
+   "spider-man-2002",
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "relationships": [
+   [
+    "peter-parker-raimi",
+    "Uncle"
+   ],
+   [
+    "may-parker-raimi",
+    "Husband"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "Peter's uncle, whose death shapes him; seen in flashbacks in the sequels."
+ },
+ {
+  "id": "gwen-stacy-webb",
+  "name": "Gwen Stacy (Webb universe)",
+  "alias": "",
+  "actors": [
+   "Emma Stone"
+  ],
+  "universe": "webb",
+  "identity": "gwen-stacy",
+  "appearances": [
+   "amazing-spider-man",
+   "amazing-spider-man-2"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Love interest"
+   ],
+   [
+    "george-stacy-webb",
+    "Daughter"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "Peter's girlfriend and an Oscorp intern."
+ },
+ {
+  "id": "harry-osborn-webb",
+  "name": "Harry Osborn (Webb universe)",
+  "alias": "Green Goblin",
+  "actors": [
+   "Dane DeHaan"
+  ],
+  "universe": "webb",
+  "identity": "harry-osborn",
+  "appearances": [
+   "amazing-spider-man-2"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Childhood friend"
+   ]
+  ],
+  "arcs": [],
+  "status": "Imprisoned",
+  "upcoming": [],
+  "bio": "Peter's childhood friend, who becomes the Green Goblin."
+ },
+ {
+  "id": "max-dillon-webb",
+  "name": "Max Dillon (Webb universe)",
+  "alias": "Electro",
+  "actors": [
+   "Jamie Foxx"
+  ],
+  "universe": "webb",
+  "identity": "max-dillon",
+  "appearances": [
+   "amazing-spider-man-2",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Enemy"
+   ]
+  ],
+  "arcs": [],
+  "status": "Returned home",
+  "upcoming": [],
+  "bio": "An Oscorp electrician turned into a being of electricity; pulled into Earth-616 in No Way Home."
+ },
+ {
+  "id": "curt-connors-webb",
+  "name": "Curt Connors (Webb universe)",
+  "alias": "Lizard",
+  "actors": [
+   "Rhys Ifans"
+  ],
+  "universe": "webb",
+  "identity": "curt-connors",
+  "appearances": [
+   "amazing-spider-man",
+   "no-way-home"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Enemy"
+   ],
+   [
+    "richard-parker-webb",
+    "Colleague"
+   ]
+  ],
+  "arcs": [],
+  "status": "Returned home",
+  "upcoming": [],
+  "bio": "Richard Parker's former partner, who becomes the Lizard; pulled into Earth-616 in No Way Home."
+ },
+ {
+  "id": "aleksei-sytsevich-webb",
+  "name": "Aleksei Sytsevich (Webb universe)",
+  "alias": "Rhino",
+  "actors": [
+   "Paul Giamatti"
+  ],
+  "universe": "webb",
+  "identity": "aleksei-sytsevich",
+  "appearances": [
+   "amazing-spider-man-2"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Enemy"
+   ]
+  ],
+  "arcs": [],
+  "status": "Unknown",
+  "upcoming": [],
+  "bio": "A Russian mobster who returns in an armoured Rhino suit."
+ },
+ {
+  "id": "richard-parker-webb",
+  "name": "Richard Parker (Webb universe)",
+  "alias": "",
+  "actors": [
+   "Campbell Scott"
+  ],
+  "universe": "webb",
+  "identity": "richard-parker",
+  "appearances": [
+   "amazing-spider-man",
+   "amazing-spider-man-2"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Father"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "Peter's father, an Oscorp scientist whose research is central to both films."
+ },
+ {
+  "id": "george-stacy-webb",
+  "name": "George Stacy (Webb universe)",
+  "alias": "Captain Stacy",
+  "actors": [
+   "Denis Leary"
+  ],
+  "universe": "webb",
+  "identity": "george-stacy",
+  "appearances": [
+   "amazing-spider-man",
+   "amazing-spider-man-2"
+  ],
+  "relationships": [
+   [
+    "gwen-stacy-webb",
+    "Father"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "Gwen's father, an NYPD captain; appears to Peter in visions in the sequel."
+ },
+ {
+  "id": "may-parker-webb",
+  "name": "May Parker (Webb universe)",
+  "alias": "Aunt May",
+  "actors": [
+   "Sally Field"
+  ],
+  "universe": "webb",
+  "identity": "may-parker",
+  "appearances": [
+   "amazing-spider-man",
+   "amazing-spider-man-2"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Aunt"
+   ],
+   [
+    "ben-parker-webb",
+    "Wife"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [],
+  "bio": "Peter's aunt, who raises him."
+ },
+ {
+  "id": "ben-parker-webb",
+  "name": "Ben Parker (Webb universe)",
+  "alias": "Uncle Ben",
+  "actors": [
+   "Martin Sheen"
+  ],
+  "universe": "webb",
+  "identity": "ben-parker",
+  "appearances": [
+   "amazing-spider-man"
+  ],
+  "relationships": [
+   [
+    "peter-parker-webb",
+    "Uncle"
+   ],
+   [
+    "may-parker-webb",
+    "Husband"
+   ]
+  ],
+  "arcs": [],
+  "status": "Deceased",
+  "upcoming": [],
+  "bio": "Peter's uncle, killed by a thief Peter let go."
+ },
+ {
+  "id": "ultron",
+  "name": "Ultron",
+  "alias": "",
+  "actors": [
+   "James Spader"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "age-of-ultron",
+   "visionquest"
+  ],
+  "relationships": [
+   [
+    "vision",
+    "Creation"
+   ]
+  ],
+  "arcs": [
+   "Built by Tony Stark and Bruce Banner as a peacekeeping program, he turned on humanity and was destroyed in Sokovia; he returns in VisionQuest."
+  ],
+  "status": "Active (VisionQuest)",
+  "upcoming": [],
+  "bio": "An artificial intelligence that tried to cause humanity's extinction, and whose design became the body of Vision."
+ },
+ {
+  "id": "tommy-maximoff",
+  "name": "Tommy Maximoff",
+  "alias": "Tommy Shepherd",
+  "actors": [
+   "Jett Klyne",
+   "Ruaridh Mollica"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wandavision",
+   "visionquest"
+  ],
+  "relationships": [
+   [
+    "billy-maximoff",
+    "Twin brother"
+   ],
+   [
+    "wanda-maximoff",
+    "Mother"
+   ],
+   [
+    "vision",
+    "Father"
+   ]
+  ],
+  "arcs": [
+   "One of the twins Wanda created in Westview; he returns, older, as Thomas Shepherd in VisionQuest."
+  ],
+  "status": "Active (VisionQuest)",
+  "upcoming": [],
+  "bio": "Wanda and Vision's son from WandaVision, with super-speed."
+ },
+ {
+  "id": "simon-williams",
+  "name": "Simon Williams",
+  "alias": "Wonder Man",
+  "actors": [
+   "Yahya Abdul-Mateen II"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wonder-man"
+  ],
+  "relationships": [
+   [
+    "trevor-slattery",
+    "Friend and co-star"
+   ]
+  ],
+  "arcs": [
+   "A struggling actor with ionic powers who lands the lead in a Wonder Man remake while hiding his abilities."
+  ],
+  "status": "Active",
+  "upcoming": [],
+  "bio": "An actor in Hollywood whose powers he keeps secret; the lead of Wonder Man (2026)."
+ },
+ {
+  "id": "trevor-slattery",
+  "name": "Trevor Slattery",
+  "alias": "The Mandarin (impersonation)",
+  "actors": [
+   "Ben Kingsley"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "iron-man-3",
+   "all-hail-the-king",
+   "shang-chi",
+   "wonder-man"
+  ],
+  "relationships": [
+   [
+    "simon-williams",
+    "Friend and co-star"
+   ]
+  ],
+  "arcs": [
+   "The actor hired to play the Mandarin in Iron Man 3; later a captive of the Ten Rings, and Simon Williams's co-star in Wonder Man."
+  ],
+  "status": "Active",
+  "upcoming": [],
+  "bio": "A British actor hired by Aldrich Killian to impersonate 'the Mandarin', later a captive of the real Ten Rings who joins Shang-Chi, and then an actor in Hollywood again."
+ },
+ {
+  "id": "ben-reilly-noir",
+  "name": "Ben Reilly (Spider-Noir)",
+  "alias": "The Spider",
+  "actors": [
+   "Nicolas Cage"
+  ],
+  "universe": "noir",
+  "identity": "ben-reilly",
+  "appearances": [
+   "spider-noir"
+  ],
+  "relationships": [],
+  "arcs": [
+   "An ageing 1930s New York private investigator, once the masked hero called the Spider, pulled back into that life."
+  ],
+  "status": "Active",
+  "upcoming": [],
+  "bio": "The live-action Spider-Noir's hero: Ben Reilly, not Peter Parker, and a different character from the Spider-Man Noir Nicolas Cage voiced in the Spider-Verse films."
+ },
+ {
+  "id": "johnny-storm",
+  "name": "Johnny Storm",
+  "alias": "Human Torch",
+  "actors": [
+   "Joseph Quinn"
+  ],
+  "universe": "earth-828",
+  "appearances": [
+   "fantastic-four-first-steps"
+  ],
+  "relationships": [
+   [
+    "sue-storm",
+    "Sister"
+   ],
+   [
+    "reed-richards",
+    "Brother-in-law"
+   ],
+   [
+    "ben-grimm",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "Flies and flames as one of Earth-828's Fantastic Four."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "The youngest of the Fantastic Four, able to engulf himself in flame and fly."
+ },
+ {
+  "id": "ben-grimm",
+  "name": "Ben Grimm",
+  "alias": "The Thing",
+  "actors": [
+   "Ebon Moss-Bachrach"
+  ],
+  "universe": "earth-828",
+  "appearances": [
+   "fantastic-four-first-steps"
+  ],
+  "relationships": [
+   [
+    "reed-richards",
+    "Best friend"
+   ],
+   [
+    "johnny-storm",
+    "Teammate"
+   ],
+   [
+    "sue-storm",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "The Fantastic Four's rock-skinned strongman."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Reed Richards's oldest friend, transformed by cosmic rays into a living mass of rock."
+ },
+ {
+  "id": "alexei-shostakov",
+  "name": "Alexei Shostakov",
+  "alias": "Red Guardian",
+  "actors": [
+   "David Harbour"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "black-widow",
+   "thunderbolts"
+  ],
+  "relationships": [
+   [
+    "yelena-belova",
+    "Adoptive daughter"
+   ]
+  ],
+  "arcs": [
+   "Soviet super-soldier turned reluctant member of the Thunderbolts."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "The Soviet Union's answer to Captain America, and the father figure of Yelena Belova."
+ },
+ {
+  "id": "bob-reynolds",
+  "name": "Bob Reynolds",
+  "alias": "Sentry",
+  "actors": [
+   "Lewis Pullman"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "thunderbolts"
+  ],
+  "relationships": [
+   [
+    "yelena-belova",
+    "Friend"
+   ]
+  ],
+  "arcs": [
+   "A test subject of the O.X.E. Group's super-soldier programme."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A man given enormous power by a secret experiment, along with a darkness of his own."
+ },
+ {
+  "id": "cassie-lang",
+  "name": "Cassie Lang",
+  "alias": "",
+  "actors": [
+   "Kathryn Newton",
+   "Emma Fuhrmann",
+   "Abby Ryder Fortson"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "ant-man",
+   "ant-man-and-the-wasp",
+   "endgame",
+   "quantumania"
+  ],
+  "relationships": [
+   [
+    "scott-lang",
+    "Father"
+   ]
+  ],
+  "arcs": [
+   "Grows up during the Blip and builds a suit of her own."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Scott Lang's daughter, a scientist and activist with a shrinking suit of her own."
+ },
+ {
+  "id": "m-baku",
+  "name": "M'Baku",
+  "alias": "",
+  "actors": [
+   "Winston Duke"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "black-panther",
+   "infinity-war",
+   "endgame",
+   "wakanda-forever"
+  ],
+  "relationships": [
+   [
+    "shuri",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "Rival turned ally of Wakanda's throne."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Leader of Wakanda's Jabari Tribe."
+ },
+ {
+  "id": "joaquin-torres",
+  "name": "Joaquin Torres",
+  "alias": "Falcon",
+  "actors": [
+   "Danny Ramirez"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "falcon-and-winter-soldier",
+   "brave-new-world"
+  ],
+  "relationships": [
+   [
+    "sam-wilson",
+    "Partner"
+   ]
+  ],
+  "arcs": [
+   "Air Force officer who takes up the Falcon mantle."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "Sam Wilson's partner in the field, flying as the new Falcon."
+ },
+ {
+  "id": "ava-starr",
+  "name": "Ava Starr",
+  "alias": "Ghost",
+  "actors": [
+   "Hannah John-Kamen"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "ant-man-and-the-wasp",
+   "thunderbolts"
+  ],
+  "relationships": [
+   [
+    "yelena-belova",
+    "Teammate"
+   ]
+  ],
+  "arcs": [
+   "From quantum-scarred assassin to member of the Thunderbolts."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A former assassin whose molecular instability lets her phase through solid matter."
+ },
+ {
+  "id": "namor",
+  "name": "Namor",
+  "alias": "",
+  "actors": [
+   "Tenoch Huerta Mejía"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wakanda-forever"
+  ],
+  "relationships": [
+   [
+    "shuri",
+    "Rival"
+   ]
+  ],
+  "arcs": [
+   "Ruler of Talokan, who clashed with Wakanda and then made peace."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "The long-lived ruler of the hidden undersea kingdom of Talokan."
+ },
+ {
+  "id": "namora",
+  "name": "Namora",
+  "alias": "",
+  "actors": [
+   "Mabel Cadena"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wakanda-forever"
+  ],
+  "relationships": [
+   [
+    "namor",
+    "Ruler"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "One of Talokan's fiercest warriors."
+ },
+ {
+  "id": "attuma",
+  "name": "Attuma",
+  "alias": "",
+  "actors": [
+   "Alex Livinalli"
+  ],
+  "universe": "earth-616",
+  "appearances": [
+   "wakanda-forever"
+  ],
+  "relationships": [
+   [
+    "namor",
+    "Ruler"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A general of Talokan's warriors."
+ },
+ {
+  "id": "scott-summers",
+  "name": "Scott Summers",
+  "alias": "Cyclops",
+  "actors": [
+   "James Marsden"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men",
+   "x2",
+   "x-men-last-stand",
+   "days-of-future-past"
+  ],
+  "relationships": [
+   [
+    "charles-xavier",
+    "Mentor"
+   ]
+  ],
+  "arcs": [
+   "Field leader of Xavier's X-Men."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "The X-Men's field leader, whose eyes fire uncontrollable optic blasts."
+ },
+ {
+  "id": "hank-mccoy",
+  "name": "Hank McCoy",
+  "alias": "Beast",
+  "actors": [
+   "Kelsey Grammer",
+   "Nicholas Hoult"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men-first-class",
+   "x-men-last-stand",
+   "days-of-future-past",
+   "x-men-apocalypse",
+   "dark-phoenix",
+   "the-marvels"
+  ],
+  "relationships": [
+   [
+    "charles-xavier",
+    "Mentor"
+   ]
+  ],
+  "arcs": [
+   "Scientist and X-Man; Grammer's older Hank appears in The Marvels' mid-credits scene."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A brilliant scientist whose mutation gave him blue fur and great strength."
+ },
+ {
+  "id": "kurt-wagner",
+  "name": "Kurt Wagner",
+  "alias": "Nightcrawler",
+  "actors": [
+   "Alan Cumming",
+   "Kodi Smit-McPhee"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x2",
+   "x-men-apocalypse",
+   "dark-phoenix"
+  ],
+  "relationships": [
+   [
+    "charles-xavier",
+    "Mentor"
+   ]
+  ],
+  "arcs": [],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A devout teleporting mutant."
+ },
+ {
+  "id": "raven-darkholme",
+  "name": "Raven Darkhölme",
+  "alias": "Mystique",
+  "actors": [
+   "Rebecca Romijn",
+   "Jennifer Lawrence"
+  ],
+  "universe": "earth-10005",
+  "appearances": [
+   "x-men",
+   "x2",
+   "x-men-last-stand",
+   "x-men-first-class",
+   "days-of-future-past",
+   "x-men-apocalypse",
+   "dark-phoenix"
+  ],
+  "relationships": [
+   [
+    "erik-lehnsherr",
+    "Ally"
+   ],
+   [
+    "charles-xavier",
+    "Foster brother"
+   ]
+  ],
+  "arcs": [],
+  "status": "Varies by timeline",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A shapeshifter who can take on anyone's appearance."
+ },
+ {
+  "id": "remy-lebeau",
+  "name": "Remy LeBeau",
+  "alias": "Gambit",
+  "actors": [
+   "Channing Tatum"
+  ],
+  "universe": "unassigned",
+  "appearances": [
+   "deadpool-and-wolverine"
+  ],
+  "relationships": [
+   [
+    "wade-wilson",
+    "Ally"
+   ],
+   [
+    "logan",
+    "Ally"
+   ]
+  ],
+  "arcs": [
+   "First seen stranded in the Void in Deadpool & Wolverine."
+  ],
+  "status": "Alive",
+  "upcoming": [
+   [
+    "avengers-doomsday",
+    "confirmed"
+   ]
+  ],
+  "bio": "A mutant who charges objects with kinetic energy. His home universe has not been stated on screen, so he is not placed in one."
+ }
+]

@@ -1,0 +1,1970 @@
+[
+ {
+  "id": "iron-man",
+  "page": "Iron Man (2008 film)",
+  "kind": "film",
+  "release": "2008-05-02",
+  "last": null,
+  "runtime": 126,
+  "director": "Jon Favreau",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2008-05-02",
+   "runtime": "126 min"
+  }
+ },
+ {
+  "id": "incredible-hulk",
+  "page": "The Incredible Hulk (film)",
+  "kind": "film",
+  "release": "2008-06-13",
+  "last": null,
+  "runtime": 112,
+  "director": "Louis Leterrier",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2008-06-13",
+   "runtime": "112 min"
+  }
+ },
+ {
+  "id": "iron-man-2",
+  "page": "Iron Man 2",
+  "kind": "film",
+  "release": "2010-05-07",
+  "last": null,
+  "runtime": 125,
+  "director": "Jon Favreau",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2010-05-07",
+   "runtime": "124 min"
+  }
+ },
+ {
+  "id": "thor",
+  "page": "Thor (film)",
+  "kind": "film",
+  "release": "2011-05-06",
+  "last": null,
+  "runtime": 114,
+  "director": "Kenneth Branagh",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2011-05-06",
+   "runtime": "115 min"
+  }
+ },
+ {
+  "id": "captain-america-first-avenger",
+  "page": "Captain America: The First Avenger",
+  "kind": "film",
+  "release": "2011-07-22",
+  "last": null,
+  "runtime": 124,
+  "director": "Joe Johnston",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2011-07-22",
+   "runtime": "124 min"
+  }
+ },
+ {
+  "id": "the-avengers",
+  "page": "The Avengers (2012 film)",
+  "kind": "film",
+  "release": "2012-05-04",
+  "last": null,
+  "runtime": 143,
+  "director": "Joss Whedon",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2012-05-04",
+   "runtime": "143 min"
+  }
+ },
+ {
+  "id": "iron-man-3",
+  "page": "Iron Man 3",
+  "kind": "film",
+  "release": "2013-05-03",
+  "last": null,
+  "runtime": 130,
+  "director": "Shane Black",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2013-05-03",
+   "runtime": "130 min"
+  }
+ },
+ {
+  "id": "thor-dark-world",
+  "page": "Thor: The Dark World",
+  "kind": "film",
+  "release": "2013-11-08",
+  "last": null,
+  "runtime": 112,
+  "director": "Alan Taylor",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2013-11-08",
+   "runtime": "112 min"
+  }
+ },
+ {
+  "id": "winter-soldier",
+  "page": "Captain America: The Winter Soldier",
+  "kind": "film",
+  "release": "2014-04-04",
+  "last": null,
+  "runtime": 136,
+  "director": "",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2014-04-04",
+   "runtime": "136 min"
+  }
+ },
+ {
+  "id": "guardians-of-the-galaxy",
+  "page": "Guardians of the Galaxy (film)",
+  "kind": "film",
+  "release": "2014-08-01",
+  "last": null,
+  "runtime": 122,
+  "director": "James Gunn",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2014-08-01",
+   "runtime": "121 min"
+  }
+ },
+ {
+  "id": "age-of-ultron",
+  "page": "Avengers: Age of Ultron",
+  "kind": "film",
+  "release": "2015-05-01",
+  "last": null,
+  "runtime": 141,
+  "director": "Joss Whedon",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2015-05-01",
+   "runtime": "141 min"
+  }
+ },
+ {
+  "id": "ant-man",
+  "page": "Ant-Man (film)",
+  "kind": "film",
+  "release": "2015-07-17",
+  "last": null,
+  "runtime": 117,
+  "director": "Peyton Reed",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2015-07-17",
+   "runtime": "117 min"
+  }
+ },
+ {
+  "id": "civil-war",
+  "page": "Captain America: Civil War",
+  "kind": "film",
+  "release": "2016-05-06",
+  "last": null,
+  "runtime": 147,
+  "director": "",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2016-05-06",
+   "runtime": "147 min"
+  }
+ },
+ {
+  "id": "doctor-strange",
+  "page": "Doctor Strange (2016 film)",
+  "kind": "film",
+  "release": "2016-11-04",
+  "last": null,
+  "runtime": 115,
+  "director": "Scott Derrickson",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2016-11-04",
+   "runtime": "115 min"
+  }
+ },
+ {
+  "id": "guardians-vol-2",
+  "page": "Guardians of the Galaxy Vol. 2",
+  "kind": "film",
+  "release": "2017-05-05",
+  "last": null,
+  "runtime": 136,
+  "director": "James Gunn",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2017-05-05",
+   "runtime": "136 min"
+  }
+ },
+ {
+  "id": "homecoming",
+  "page": "Spider-Man: Homecoming",
+  "kind": "film",
+  "release": "2017-07-07",
+  "last": null,
+  "runtime": 133,
+  "director": "Jon Watts",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2017-07-07",
+   "runtime": "133 min"
+  }
+ },
+ {
+  "id": "thor-ragnarok",
+  "page": "Thor: Ragnarok",
+  "kind": "film",
+  "release": "2017-11-03",
+  "last": null,
+  "runtime": 130,
+  "director": "Taika Waititi",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2017-11-03",
+   "runtime": "130 min"
+  }
+ },
+ {
+  "id": "black-panther",
+  "page": "Black Panther (film)",
+  "kind": "film",
+  "release": "2018-02-16",
+  "last": null,
+  "runtime": 134,
+  "director": "Ryan Coogler",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-02-16",
+   "runtime": "134 min"
+  }
+ },
+ {
+  "id": "infinity-war",
+  "page": "Avengers: Infinity War",
+  "kind": "film",
+  "release": "2018-04-27",
+  "last": null,
+  "runtime": 149,
+  "director": "Anthony Russo, Joe Russo",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-04-27",
+   "runtime": "149 min"
+  }
+ },
+ {
+  "id": "ant-man-and-the-wasp",
+  "page": "Ant-Man and the Wasp",
+  "kind": "film",
+  "release": "2018-07-06",
+  "last": null,
+  "runtime": 118,
+  "director": "Peyton Reed",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-07-06",
+   "runtime": "118 min"
+  }
+ },
+ {
+  "id": "captain-marvel",
+  "page": "Captain Marvel (film)",
+  "kind": "film",
+  "release": "2019-03-08",
+  "last": null,
+  "runtime": 124,
+  "director": "Anna Boden, Ryan Fleck",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2019-03-08",
+   "runtime": "124 min"
+  }
+ },
+ {
+  "id": "endgame",
+  "page": "Avengers: Endgame",
+  "kind": "film",
+  "release": "2019-04-26",
+  "last": null,
+  "runtime": 181,
+  "director": "Anthony Russo, Joe Russo",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2019-04-26",
+   "runtime": "181 min"
+  }
+ },
+ {
+  "id": "far-from-home",
+  "page": "Spider-Man: Far From Home",
+  "kind": "film",
+  "release": "2019-07-02",
+  "last": null,
+  "runtime": 129,
+  "director": "Jon Watts",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2019-07-02",
+   "runtime": "129 min"
+  }
+ },
+ {
+  "id": "black-widow",
+  "page": "Black Widow (2021 film)",
+  "kind": "film",
+  "release": "2021-07-09",
+  "last": null,
+  "runtime": 134,
+  "director": "Cate Shortland",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-07-09",
+   "runtime": "134 min"
+  }
+ },
+ {
+  "id": "shang-chi",
+  "page": "Shang-Chi and the Legend of the Ten Rings",
+  "kind": "film",
+  "release": "2021-09-03",
+  "last": null,
+  "runtime": 132,
+  "director": "Destin Daniel Cretton",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-09-03",
+   "runtime": "132 min"
+  }
+ },
+ {
+  "id": "eternals",
+  "page": "Eternals (film)",
+  "kind": "film",
+  "release": "2021-11-05",
+  "last": null,
+  "runtime": 156,
+  "director": "Chloé Zhao",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-11-05",
+   "runtime": "156 min"
+  }
+ },
+ {
+  "id": "no-way-home",
+  "page": "Spider-Man: No Way Home",
+  "kind": "film",
+  "release": "2021-12-17",
+  "last": null,
+  "runtime": 148,
+  "director": "Jon Watts",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-12-17",
+   "runtime": "148 min"
+  }
+ },
+ {
+  "id": "multiverse-of-madness",
+  "page": "Doctor Strange in the Multiverse of Madness",
+  "kind": "film",
+  "release": "2022-05-06",
+  "last": null,
+  "runtime": 126,
+  "director": "Sam Raimi",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2022-05-06",
+   "runtime": "126 min"
+  }
+ },
+ {
+  "id": "love-and-thunder",
+  "page": "Thor: Love and Thunder",
+  "kind": "film",
+  "release": "2022-07-08",
+  "last": null,
+  "runtime": 119,
+  "director": "Taika Waititi",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2022-07-08",
+   "runtime": "119 min"
+  }
+ },
+ {
+  "id": "wakanda-forever",
+  "page": "Black Panther: Wakanda Forever",
+  "kind": "film",
+  "release": "2022-11-11",
+  "last": null,
+  "runtime": 161,
+  "director": "Ryan Coogler",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2022-11-11",
+   "runtime": "161 min"
+  }
+ },
+ {
+  "id": "quantumania",
+  "page": "Ant-Man and the Wasp: Quantumania",
+  "kind": "film",
+  "release": "2023-02-17",
+  "last": null,
+  "runtime": 124,
+  "director": "Peyton Reed",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2023-02-17",
+   "runtime": "125 min"
+  }
+ },
+ {
+  "id": "guardians-vol-3",
+  "page": "Guardians of the Galaxy Vol. 3",
+  "kind": "film",
+  "release": "2023-05-05",
+  "last": null,
+  "runtime": 150,
+  "director": "James Gunn",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2023-05-05",
+   "runtime": "150 min"
+  }
+ },
+ {
+  "id": "the-marvels",
+  "page": "The Marvels",
+  "kind": "film",
+  "release": "2023-11-10",
+  "last": null,
+  "runtime": 105,
+  "director": "Nia DaCosta",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2023-11-10",
+   "runtime": "105 min"
+  }
+ },
+ {
+  "id": "deadpool-and-wolverine",
+  "page": "Deadpool & Wolverine",
+  "kind": "film",
+  "release": "2024-07-26",
+  "last": null,
+  "runtime": 128,
+  "director": "Shawn Levy",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2024-07-26",
+   "runtime": "128 min"
+  }
+ },
+ {
+  "id": "brave-new-world",
+  "page": "Captain America: Brave New World",
+  "kind": "film",
+  "release": "2025-02-14",
+  "last": null,
+  "runtime": 118,
+  "director": "Julius Onah",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2025-02-14",
+   "runtime": "118 min"
+  }
+ },
+ {
+  "id": "thunderbolts",
+  "page": "Thunderbolts*",
+  "kind": "film",
+  "release": "2025-05-02",
+  "last": null,
+  "runtime": 127,
+  "director": "Jake Schreier",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2025-05-02",
+   "runtime": "127 min"
+  }
+ },
+ {
+  "id": "fantastic-four-first-steps",
+  "page": "The Fantastic Four: First Steps",
+  "kind": "film",
+  "release": "2025-07-25",
+  "last": null,
+  "runtime": 114,
+  "director": "Matt Shakman",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2025-07-25",
+   "runtime": "115 min"
+  }
+ },
+ {
+  "id": "brand-new-day",
+  "page": "Spider-Man: Brand New Day",
+  "kind": "film",
+  "release": "2026-07-31",
+  "last": null,
+  "runtime": 145,
+  "director": "Destin Daniel Cretton",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2026-07-31",
+   "runtime": "145 min"
+  }
+ },
+ {
+  "id": "wandavision",
+  "page": "WandaVision",
+  "kind": "television",
+  "release": "2021-01-15",
+  "last": "2021-03-05",
+  "runtime": 50,
+  "director": "Matt Shakman",
+  "seasons": "1",
+  "episodes": "9",
+  "parsedEpisodes": 9,
+  "ours": {
+   "release": "2021-01-15",
+   "runtime": "9 episodes"
+  }
+ },
+ {
+  "id": "falcon-and-winter-soldier",
+  "page": "The Falcon and the Winter Soldier",
+  "kind": "television",
+  "release": "2021-03-19",
+  "last": "2021-04-23",
+  "runtime": 61,
+  "director": "Kari Skogland",
+  "seasons": "1",
+  "episodes": "6",
+  "parsedEpisodes": 6,
+  "ours": {
+   "release": "2021-03-19",
+   "runtime": "6 episodes"
+  }
+ },
+ {
+  "id": "loki",
+  "page": "Loki (TV series)",
+  "kind": "television",
+  "release": "2021-06-09",
+  "last": "2023-11-09",
+  "runtime": 56,
+  "director": "",
+  "seasons": "2",
+  "episodes": "12",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-06-09",
+   "runtime": "2 seasons · 12 episodes"
+  }
+ },
+ {
+  "id": "what-if",
+  "page": "What If...? (TV series)",
+  "kind": "television",
+  "release": "2021-08-11",
+  "last": "2024-12-29",
+  "runtime": 37,
+  "director": "",
+  "seasons": "3",
+  "episodes": "26",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-08-11",
+   "runtime": "3 seasons · 26 episodes"
+  }
+ },
+ {
+  "id": "hawkeye",
+  "page": "Hawkeye (miniseries)",
+  "kind": "television",
+  "release": "2021-11-24",
+  "last": "2021-12-22",
+  "runtime": 62,
+  "director": "",
+  "seasons": "1",
+  "episodes": "6",
+  "parsedEpisodes": 6,
+  "ours": {
+   "release": "2021-11-24",
+   "runtime": "6 episodes"
+  }
+ },
+ {
+  "id": "moon-knight",
+  "page": "Moon Knight (miniseries)",
+  "kind": "television",
+  "release": "2022-03-30",
+  "last": "2022-05-04",
+  "runtime": 53,
+  "director": "Mohamed Diab, Justin Benson and Aaron Moorhead, Justin Benso",
+  "seasons": "1",
+  "episodes": "6",
+  "parsedEpisodes": 6,
+  "ours": {
+   "release": "2022-03-30",
+   "runtime": "6 episodes"
+  }
+ },
+ {
+  "id": "ms-marvel",
+  "page": "Ms. Marvel (miniseries)",
+  "kind": "television",
+  "release": "2022-06-08",
+  "last": "2022-07-13",
+  "runtime": 50,
+  "director": "",
+  "seasons": "1",
+  "episodes": "6",
+  "parsedEpisodes": 6,
+  "ours": {
+   "release": "2022-06-08",
+   "runtime": "6 episodes"
+  }
+ },
+ {
+  "id": "she-hulk",
+  "page": "She-Hulk: Attorney at Law",
+  "kind": "television",
+  "release": "2022-08-18",
+  "last": "2022-10-13",
+  "runtime": 38,
+  "director": "",
+  "seasons": "1",
+  "episodes": "9",
+  "parsedEpisodes": 9,
+  "ours": {
+   "release": "2022-08-18",
+   "runtime": "9 episodes"
+  }
+ },
+ {
+  "id": "werewolf-by-night",
+  "page": "Werewolf by Night (TV special)",
+  "kind": "television",
+  "release": "2022-10-07",
+  "last": null,
+  "runtime": 53,
+  "director": "Michael Giacchino",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2022-10-07",
+   "runtime": "53 min"
+  }
+ },
+ {
+  "id": "guardians-holiday-special",
+  "page": "The Guardians of the Galaxy Holiday Special",
+  "kind": "television",
+  "release": "2022-11-25",
+  "last": null,
+  "runtime": 42,
+  "director": "James Gunn",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2022-11-25",
+   "runtime": "44 min"
+  }
+ },
+ {
+  "id": "secret-invasion",
+  "page": "Secret Invasion (miniseries)",
+  "kind": "television",
+  "release": "2023-06-21",
+  "last": "2023-07-26",
+  "runtime": 58,
+  "director": "Ali Selim",
+  "seasons": "1",
+  "episodes": "6",
+  "parsedEpisodes": 6,
+  "ours": {
+   "release": "2023-06-21",
+   "runtime": "6 episodes"
+  }
+ },
+ {
+  "id": "echo",
+  "page": "Echo (miniseries)",
+  "kind": "television",
+  "release": "2024-01-09",
+  "last": null,
+  "runtime": 51,
+  "director": "",
+  "seasons": "1",
+  "episodes": "5",
+  "parsedEpisodes": 5,
+  "ours": {
+   "release": "2024-01-09",
+   "runtime": "5 episodes"
+  }
+ },
+ {
+  "id": "agatha-all-along",
+  "page": "Agatha All Along",
+  "kind": "television",
+  "release": "2024-09-18",
+  "last": "2024-10-30",
+  "runtime": 49,
+  "director": "",
+  "seasons": "1",
+  "episodes": "9",
+  "parsedEpisodes": 9,
+  "ours": {
+   "release": "2024-09-18",
+   "runtime": "9 episodes"
+  }
+ },
+ {
+  "id": "daredevil-born-again",
+  "page": "Daredevil: Born Again",
+  "kind": "television",
+  "release": "2025-03-04",
+  "last": null,
+  "runtime": 60,
+  "director": "",
+  "seasons": "2",
+  "episodes": "17",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2025-03-04",
+   "runtime": "2 seasons · 17 episodes (season 3 announced)"
+  }
+ },
+ {
+  "id": "ironheart",
+  "page": "Ironheart (miniseries)",
+  "kind": "television",
+  "release": "2025-06-24",
+  "last": "2025-07-01",
+  "runtime": 60,
+  "director": "",
+  "seasons": "1",
+  "episodes": "6",
+  "parsedEpisodes": 6,
+  "ours": {
+   "release": "2025-06-24",
+   "runtime": "6 episodes"
+  }
+ },
+ {
+  "id": "wonder-man",
+  "page": "Wonder Man (TV series)",
+  "kind": "television",
+  "release": "2026-01-27",
+  "last": null,
+  "runtime": 36,
+  "director": "",
+  "seasons": "1",
+  "episodes": "8",
+  "parsedEpisodes": 8,
+  "ours": {
+   "release": "2026-01-27",
+   "runtime": "8 episodes"
+  }
+ },
+ {
+  "id": "punisher-one-last-kill",
+  "page": "The Punisher: One Last Kill",
+  "kind": "television",
+  "release": "2026-05-12",
+  "last": null,
+  "runtime": 51,
+  "director": "Reinaldo Marcus Green",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2026-05-12",
+   "runtime": "About 50 min"
+  }
+ },
+ {
+  "id": "visionquest",
+  "page": "VisionQuest",
+  "kind": "television",
+  "release": "2026-10-13",
+  "last": "2026-11-10",
+  "runtime": 72,
+  "director": "",
+  "seasons": "1",
+  "episodes": "8",
+  "parsedEpisodes": 8,
+  "ours": {
+   "release": "2026-10-13",
+   "runtime": "8 episodes"
+  }
+ },
+ {
+  "id": "i-am-groot",
+  "page": "I Am Groot",
+  "kind": "television",
+  "release": "2022-08-10",
+  "last": "2023-09-06",
+  "runtime": 6,
+  "director": "Kirsten Lepore",
+  "seasons": "2",
+  "episodes": "10",
+  "parsedEpisodes": 10,
+  "ours": {
+   "release": "2022-08-10",
+   "runtime": "2 seasons · 10 shorts"
+  }
+ },
+ {
+  "id": "eyes-of-wakanda",
+  "page": "Eyes of Wakanda",
+  "kind": "television",
+  "release": "2025-08-01",
+  "last": null,
+  "runtime": 32,
+  "director": "",
+  "seasons": "1",
+  "episodes": "4",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2025-08-01",
+   "runtime": "4 episodes"
+  }
+ },
+ {
+  "id": "marvel-zombies",
+  "page": "Marvel Zombies (TV series)",
+  "kind": "television",
+  "release": "2025-09-24",
+  "last": null,
+  "runtime": 37,
+  "director": "Bryan Andrews",
+  "seasons": "1",
+  "episodes": "4",
+  "parsedEpisodes": 10,
+  "ours": {
+   "release": "2025-09-24",
+   "runtime": "4 episodes"
+  }
+ },
+ {
+  "id": "your-friendly-neighborhood-spider-man",
+  "page": "Your Friendly Neighborhood Spider-Man",
+  "kind": "television",
+  "release": "2025-01-29",
+  "last": null,
+  "runtime": 33,
+  "director": "",
+  "seasons": "1",
+  "episodes": "10",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2025-01-29",
+   "runtime": "1 season · 10 episodes (season 2 dated)"
+  }
+ },
+ {
+  "id": "x-men-97",
+  "page": "X-Men '97",
+  "kind": "television",
+  "release": "2024-03-20",
+  "last": null,
+  "runtime": 43,
+  "director": "",
+  "seasons": "2",
+  "episodes": "19",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2024-03-20",
+   "runtime": "2 seasons · 19 episodes"
+  }
+ },
+ {
+  "id": "daredevil-netflix",
+  "page": "Daredevil (TV series)",
+  "kind": "television",
+  "release": "2015-04-10",
+  "last": "2018-10-19",
+  "runtime": 61,
+  "director": "",
+  "seasons": "3",
+  "episodes": "39",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2015-04-10",
+   "runtime": "3 seasons · 39 episodes"
+  }
+ },
+ {
+  "id": "jessica-jones",
+  "page": "Jessica Jones (TV series)",
+  "kind": "television",
+  "release": "2015-11-20",
+  "last": "2019-06-14",
+  "runtime": 56,
+  "director": "",
+  "seasons": "3",
+  "episodes": "39",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2015-11-20",
+   "runtime": "3 seasons · 39 episodes"
+  }
+ },
+ {
+  "id": "luke-cage",
+  "page": "Luke Cage (TV series)",
+  "kind": "television",
+  "release": "2016-09-30",
+  "last": "2018-06-22",
+  "runtime": 69,
+  "director": "",
+  "seasons": "2",
+  "episodes": "26",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2016-09-30",
+   "runtime": "2 seasons · 26 episodes"
+  }
+ },
+ {
+  "id": "iron-fist",
+  "page": "Iron Fist (TV series)",
+  "kind": "television",
+  "release": "2017-03-17",
+  "last": "2018-09-07",
+  "runtime": 61,
+  "director": "",
+  "seasons": "2",
+  "episodes": "23",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2017-03-17",
+   "runtime": "2 seasons · 23 episodes"
+  }
+ },
+ {
+  "id": "the-defenders",
+  "page": "The Defenders (miniseries)",
+  "kind": "television",
+  "release": "2017-08-18",
+  "last": null,
+  "runtime": 55,
+  "director": "",
+  "seasons": "1",
+  "episodes": "8",
+  "parsedEpisodes": 8,
+  "ours": {
+   "release": "2017-08-18",
+   "runtime": "8 episodes"
+  }
+ },
+ {
+  "id": "punisher-netflix",
+  "page": "The Punisher (TV series)",
+  "kind": "television",
+  "release": "2017-11-17",
+  "last": "2019-01-18",
+  "runtime": 58,
+  "director": "",
+  "seasons": "2",
+  "episodes": "26",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2017-11-17",
+   "runtime": "2 seasons · 26 episodes"
+  }
+ },
+ {
+  "id": "agents-of-shield",
+  "page": "Agents of S.H.I.E.L.D.",
+  "kind": "television",
+  "release": "2013-09-24",
+  "last": "2020-08-12",
+  "runtime": 44,
+  "director": "",
+  "seasons": "7",
+  "episodes": "136",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2013-09-24",
+   "runtime": "7 seasons · 136 episodes"
+  }
+ },
+ {
+  "id": "agent-carter",
+  "page": "Agent Carter (TV series)",
+  "kind": "television",
+  "release": "2015-01-06",
+  "last": "2016-03-01",
+  "runtime": 43,
+  "director": "",
+  "seasons": "2",
+  "episodes": "18",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2015-01-06",
+   "runtime": "2 seasons · 18 episodes"
+  }
+ },
+ {
+  "id": "inhumans",
+  "page": "Inhumans (TV series)",
+  "kind": "television",
+  "release": "2017-09-29",
+  "last": "2017-11-10",
+  "runtime": 42,
+  "director": "",
+  "seasons": "1",
+  "episodes": "8",
+  "parsedEpisodes": 8,
+  "ours": {
+   "release": "2017-09-29",
+   "runtime": "8 episodes"
+  }
+ },
+ {
+  "id": "runaways",
+  "page": "Runaways (TV series)",
+  "kind": "television",
+  "release": "2017-11-21",
+  "last": "2019-12-13",
+  "runtime": 54,
+  "director": "",
+  "seasons": "3",
+  "episodes": "33",
+  "parsedEpisodes": 33,
+  "ours": {
+   "release": "2017-11-21",
+   "runtime": "3 seasons · 33 episodes"
+  }
+ },
+ {
+  "id": "cloak-and-dagger",
+  "page": "Cloak & Dagger (TV series)",
+  "kind": "television",
+  "release": "2018-06-07",
+  "last": "2019-05-30",
+  "runtime": 49,
+  "director": "",
+  "seasons": "2",
+  "episodes": "20",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-06-07",
+   "runtime": "2 seasons · 20 episodes"
+  }
+ },
+ {
+  "id": "helstrom",
+  "page": "Helstrom (TV series)",
+  "kind": "television",
+  "release": "2020-10-16",
+  "last": null,
+  "runtime": 55,
+  "director": "",
+  "seasons": "1",
+  "episodes": "10",
+  "parsedEpisodes": 10,
+  "ours": {
+   "release": "2020-10-16",
+   "runtime": "10 episodes"
+  }
+ },
+ {
+  "id": "x-men-animated-series",
+  "page": "X-Men: The Animated Series",
+  "kind": "television",
+  "release": "1992-10-31",
+  "last": "1997-09-20",
+  "runtime": 22,
+  "director": "",
+  "seasons": "5",
+  "episodes": "76",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "1992-10-31",
+   "runtime": "5 seasons · 76 episodes"
+  }
+ },
+ {
+  "id": "x-men",
+  "page": "X-Men (film)",
+  "kind": "film",
+  "release": "2000-07-14",
+  "last": null,
+  "runtime": 104,
+  "director": "Bryan Singer",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2000-07-14",
+   "runtime": "104 min"
+  }
+ },
+ {
+  "id": "x2",
+  "page": "X2 (film)",
+  "kind": "film",
+  "release": "2003-05-02",
+  "last": null,
+  "runtime": 133,
+  "director": "Bryan Singer",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2003-05-02",
+   "runtime": "134 min"
+  }
+ },
+ {
+  "id": "x-men-last-stand",
+  "page": "X-Men: The Last Stand",
+  "kind": "film",
+  "release": "2006-05-26",
+  "last": null,
+  "runtime": 104,
+  "director": "Brett Ratner",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2006-05-26",
+   "runtime": "104 min"
+  }
+ },
+ {
+  "id": "x-men-origins-wolverine",
+  "page": "X-Men Origins: Wolverine",
+  "kind": "film",
+  "release": "2009-05-01",
+  "last": null,
+  "runtime": 107,
+  "director": "Gavin Hood",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2009-05-01",
+   "runtime": "107 min"
+  }
+ },
+ {
+  "id": "x-men-first-class",
+  "page": "X-Men: First Class",
+  "kind": "film",
+  "release": "2011-06-03",
+  "last": null,
+  "runtime": 132,
+  "director": "Matthew Vaughn",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2011-06-03",
+   "runtime": "131 min"
+  }
+ },
+ {
+  "id": "the-wolverine",
+  "page": "The Wolverine (film)",
+  "kind": "film",
+  "release": "2013-07-26",
+  "last": null,
+  "runtime": 126,
+  "director": "James Mangold",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2013-07-26",
+   "runtime": "126 min"
+  }
+ },
+ {
+  "id": "days-of-future-past",
+  "page": "X-Men: Days of Future Past",
+  "kind": "film",
+  "release": "2014-05-23",
+  "last": null,
+  "runtime": 131,
+  "director": "Bryan Singer",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2014-05-23",
+   "runtime": "132 min"
+  }
+ },
+ {
+  "id": "x-men-apocalypse",
+  "page": "X-Men: Apocalypse",
+  "kind": "film",
+  "release": "2016-05-27",
+  "last": null,
+  "runtime": 144,
+  "director": "Bryan Singer",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2016-05-27",
+   "runtime": "144 min"
+  }
+ },
+ {
+  "id": "dark-phoenix",
+  "page": "Dark Phoenix (film)",
+  "kind": "film",
+  "release": "2019-06-07",
+  "last": null,
+  "runtime": 114,
+  "director": "Simon Kinberg",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2019-06-07",
+   "runtime": "114 min"
+  }
+ },
+ {
+  "id": "deadpool",
+  "page": "Deadpool (film)",
+  "kind": "film",
+  "release": "2016-02-12",
+  "last": null,
+  "runtime": 108,
+  "director": "Tim Miller",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2016-02-12",
+   "runtime": "108 min"
+  }
+ },
+ {
+  "id": "deadpool-2",
+  "page": "Deadpool 2",
+  "kind": "film",
+  "release": "2018-05-18",
+  "last": null,
+  "runtime": 119,
+  "director": "David Leitch",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-05-18",
+   "runtime": "119 min"
+  }
+ },
+ {
+  "id": "logan",
+  "page": "Logan (film)",
+  "kind": "film",
+  "release": "2017-03-03",
+  "last": null,
+  "runtime": 137,
+  "director": "James Mangold",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2017-03-03",
+   "runtime": "137 min"
+  }
+ },
+ {
+  "id": "new-mutants",
+  "page": "The New Mutants (film)",
+  "kind": "film",
+  "release": "2020-08-28",
+  "last": null,
+  "runtime": 94,
+  "director": "Josh Boone",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2020-08-28",
+   "runtime": "94 min"
+  }
+ },
+ {
+  "id": "spider-man-2002",
+  "page": "Spider-Man (2002 film)",
+  "kind": "film",
+  "release": "2002-05-03",
+  "last": null,
+  "runtime": 121,
+  "director": "Sam Raimi",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2002-05-03",
+   "runtime": "121 min"
+  }
+ },
+ {
+  "id": "spider-man-2",
+  "page": "Spider-Man 2",
+  "kind": "film",
+  "release": "2004-06-30",
+  "last": null,
+  "runtime": 127,
+  "director": "Sam Raimi",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2004-06-30",
+   "runtime": "127 min"
+  }
+ },
+ {
+  "id": "spider-man-3",
+  "page": "Spider-Man 3",
+  "kind": "film",
+  "release": "2007-05-04",
+  "last": null,
+  "runtime": 139,
+  "director": "Sam Raimi",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2007-05-04",
+   "runtime": "139 min"
+  }
+ },
+ {
+  "id": "amazing-spider-man",
+  "page": "The Amazing Spider-Man (film)",
+  "kind": "film",
+  "release": "2012-07-03",
+  "last": null,
+  "runtime": 136,
+  "director": "Marc Webb",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2012-07-03",
+   "runtime": "136 min"
+  }
+ },
+ {
+  "id": "amazing-spider-man-2",
+  "page": "The Amazing Spider-Man 2",
+  "kind": "film",
+  "release": "2014-05-02",
+  "last": null,
+  "runtime": 142,
+  "director": "Marc Webb",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2014-05-02",
+   "runtime": "142 min"
+  }
+ },
+ {
+  "id": "venom",
+  "page": "Venom (2018 film)",
+  "kind": "film",
+  "release": "2018-10-05",
+  "last": null,
+  "runtime": 112,
+  "director": "Ruben Fleischer",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-10-05",
+   "runtime": "112 min"
+  }
+ },
+ {
+  "id": "venom-let-there-be-carnage",
+  "page": "Venom: Let There Be Carnage",
+  "kind": "film",
+  "release": "2021-10-01",
+  "last": null,
+  "runtime": 97,
+  "director": "Andy Serkis",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2021-10-01",
+   "runtime": "97 min"
+  }
+ },
+ {
+  "id": "venom-the-last-dance",
+  "page": "Venom: The Last Dance",
+  "kind": "film",
+  "release": "2024-10-25",
+  "last": null,
+  "runtime": 109,
+  "director": "Kelly Marcel",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2024-10-25",
+   "runtime": "109 min"
+  }
+ },
+ {
+  "id": "morbius",
+  "page": "Morbius (film)",
+  "kind": "film",
+  "release": "2022-04-01",
+  "last": null,
+  "runtime": 104,
+  "director": "Daniel Espinosa",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2022-04-01",
+   "runtime": "104 min"
+  }
+ },
+ {
+  "id": "madame-web",
+  "page": "Madame Web (film)",
+  "kind": "film",
+  "release": "2024-02-14",
+  "last": null,
+  "runtime": 116,
+  "director": "S. J. Clarkson",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2024-02-14",
+   "runtime": "116 min"
+  }
+ },
+ {
+  "id": "kraven-the-hunter",
+  "page": "Kraven the Hunter (film)",
+  "kind": "film",
+  "release": "2024-12-13",
+  "last": null,
+  "runtime": 127,
+  "director": "J.C. Chandor",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2024-12-13",
+   "runtime": "127 min"
+  }
+ },
+ {
+  "id": "into-the-spider-verse",
+  "page": "Spider-Man: Into the Spider-Verse",
+  "kind": "film",
+  "release": "2018-12-14",
+  "last": null,
+  "runtime": 117,
+  "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2018-12-14",
+   "runtime": "117 min"
+  }
+ },
+ {
+  "id": "across-the-spider-verse",
+  "page": "Spider-Man: Across the Spider-Verse",
+  "kind": "film",
+  "release": "2023-06-02",
+  "last": null,
+  "runtime": 140,
+  "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2023-06-02",
+   "runtime": "140 min"
+  }
+ },
+ {
+  "id": "blade",
+  "page": "Blade (1998 film)",
+  "kind": "film",
+  "release": "1998-08-21",
+  "last": null,
+  "runtime": 120,
+  "director": "Stephen Norrington",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "1998-08-21",
+   "runtime": "120 min"
+  }
+ },
+ {
+  "id": "blade-ii",
+  "page": "Blade II",
+  "kind": "film",
+  "release": "2002-03-22",
+  "last": null,
+  "runtime": 117,
+  "director": "Guillermo del Toro",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2002-03-22",
+   "runtime": "117 min"
+  }
+ },
+ {
+  "id": "blade-trinity",
+  "page": "Blade: Trinity",
+  "kind": "film",
+  "release": "2004-12-08",
+  "last": null,
+  "runtime": 113,
+  "director": "David S. Goyer",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2004-12-08",
+   "runtime": "113 min"
+  }
+ },
+ {
+  "id": "daredevil-2003",
+  "page": "Daredevil (film)",
+  "kind": "film",
+  "release": "2003-02-14",
+  "last": null,
+  "runtime": 103,
+  "director": "Mark Steven Johnson",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2003-02-14",
+   "runtime": "103 min"
+  }
+ },
+ {
+  "id": "elektra",
+  "page": "Elektra (2005 film)",
+  "kind": "film",
+  "release": "2005-01-14",
+  "last": null,
+  "runtime": 97,
+  "director": "Rob Bowman",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2005-01-14",
+   "runtime": "97 min"
+  }
+ },
+ {
+  "id": "hulk-2003",
+  "page": "Hulk (film)",
+  "kind": "film",
+  "release": "2003-06-20",
+  "last": null,
+  "runtime": 138,
+  "director": "Ang Lee",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2003-06-20",
+   "runtime": "138 min"
+  }
+ },
+ {
+  "id": "ghost-rider",
+  "page": "Ghost Rider (2007 film)",
+  "kind": "film",
+  "release": "2007-02-16",
+  "last": null,
+  "runtime": 110,
+  "director": "Mark Steven Johnson",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2007-02-16",
+   "runtime": "110 min"
+  }
+ },
+ {
+  "id": "ghost-rider-spirit-of-vengeance",
+  "page": "Ghost Rider: Spirit of Vengeance",
+  "kind": "film",
+  "release": "2012-02-17",
+  "last": null,
+  "runtime": 95,
+  "director": "Neveldine/Taylor",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2012-02-17",
+   "runtime": "96 min"
+  }
+ },
+ {
+  "id": "punisher-2004",
+  "page": "The Punisher (2004 film)",
+  "kind": "film",
+  "release": "2004-04-16",
+  "last": null,
+  "runtime": 123,
+  "director": "Jonathan Hensleigh",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2004-04-16",
+   "runtime": "124 min"
+  }
+ },
+ {
+  "id": "punisher-war-zone",
+  "page": "Punisher: War Zone",
+  "kind": "film",
+  "release": "2008-12-05",
+  "last": null,
+  "runtime": 103,
+  "director": "Lexi Alexander",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2008-12-05",
+   "runtime": "103 min"
+  }
+ },
+ {
+  "id": "fantastic-four-2005",
+  "page": "Fantastic Four (2005 film)",
+  "kind": "film",
+  "release": "2005-07-08",
+  "last": null,
+  "runtime": 106,
+  "director": "Tim Story",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2005-07-08",
+   "runtime": "106 min"
+  }
+ },
+ {
+  "id": "rise-of-the-silver-surfer",
+  "page": "Fantastic Four: Rise of the Silver Surfer",
+  "kind": "film",
+  "release": "2007-06-15",
+  "last": null,
+  "runtime": 92,
+  "director": "Tim Story",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2007-06-15",
+   "runtime": "92 min"
+  }
+ },
+ {
+  "id": "fantastic-four-2015",
+  "page": "Fantastic Four (2015 film)",
+  "kind": "film",
+  "release": "2015-08-07",
+  "last": null,
+  "runtime": 100,
+  "director": "Josh Trank",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2015-08-07",
+   "runtime": "100 min"
+  }
+ },
+ {
+  "id": "avengers-doomsday",
+  "page": "Avengers: Doomsday",
+  "kind": "film",
+  "release": "2026-12-18",
+  "last": null,
+  "runtime": 165,
+  "director": "Anthony Russo (director), Anthony Russo, Joe Russo (director",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2026-12-18",
+   "runtime": "Not officially announced"
+  }
+ },
+ {
+  "id": "avengers-secret-wars",
+  "page": "Marvel Cinematic Universe: Phase Six",
+  "kind": "film",
+  "release": null,
+  "last": null,
+  "runtime": null,
+  "director": "",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2027-12-17",
+   "runtime": "Not announced"
+  }
+ },
+ {
+  "id": "daredevil-born-again-s3",
+  "page": "Daredevil: Born Again",
+  "kind": "television",
+  "release": "2025-03-04",
+  "last": null,
+  "runtime": 60,
+  "director": "",
+  "seasons": "2",
+  "episodes": "17",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": null,
+   "runtime": "8 episodes"
+  }
+ },
+ {
+  "id": "yfnsm-season-2",
+  "page": "Your Friendly Neighborhood Spider-Man",
+  "kind": "television",
+  "release": "2025-01-29",
+  "last": null,
+  "runtime": 33,
+  "director": "",
+  "seasons": "1",
+  "episodes": "10",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2027-01-13",
+   "runtime": "Not announced"
+  }
+ },
+ {
+  "id": "marvel-zombies-winter-soldier",
+  "page": "Marvel Zombies (TV series)",
+  "kind": "television",
+  "release": "2025-09-24",
+  "last": null,
+  "runtime": 37,
+  "director": "Bryan Andrews",
+  "seasons": "1",
+  "episodes": "4",
+  "parsedEpisodes": 10,
+  "ours": {
+   "release": null,
+   "runtime": "Two-part special"
+  }
+ },
+ {
+  "id": "x-men-mcu",
+  "page": "List of Marvel Cinematic Universe films",
+  "kind": "film",
+  "release": null,
+  "last": null,
+  "runtime": null,
+  "director": "",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2028-05-05",
+   "runtime": "Not announced"
+  }
+ },
+ {
+  "id": "ghost-rider-2028",
+  "page": "List of Marvel Cinematic Universe films",
+  "kind": "film",
+  "release": null,
+  "last": null,
+  "runtime": null,
+  "director": "",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2028-07-28",
+   "runtime": "Not announced"
+  }
+ },
+ {
+  "id": "black-panther-3",
+  "page": "Black Panther: Wakanda Forever",
+  "kind": "film",
+  "release": "2022-11-11",
+  "last": null,
+  "runtime": 161,
+  "director": "Ryan Coogler",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": "2028-12-15",
+   "runtime": "Not announced"
+  }
+ },
+ {
+  "id": "armor-wars",
+  "page": "List of Marvel Cinematic Universe films",
+  "kind": "film",
+  "release": null,
+  "last": null,
+  "runtime": null,
+  "director": "",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": null,
+   "runtime": "Not announced"
+  }
+ },
+ {
+  "id": "shang-chi-2",
+  "page": "Shang-Chi and the Legend of the Ten Rings",
+  "kind": "film",
+  "release": "2021-09-03",
+  "last": null,
+  "runtime": 132,
+  "director": "Destin Daniel Cretton",
+  "seasons": "",
+  "episodes": "",
+  "parsedEpisodes": 0,
+  "ours": {
+   "release": null,
+   "runtime": "Not announced"
+  }
+ }
+]

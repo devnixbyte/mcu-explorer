@@ -1,0 +1,254 @@
+{
+ "conflicts": [
+  {
+   "id": "conflict-1-avengers-doomsday",
+   "detected": "2026-12-03",
+   "entity": "project",
+   "ref": "avengers-doomsday",
+   "field": "runtime",
+   "current": "151 min",
+   "proposed": "150 min",
+   "proposedSource": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+   "note": "Runtime differs from the reference."
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Untitled Wakanda series",
+   "page": "Untitled Wakanda series",
+   "detected": "2026-11-14",
+   "from": "https://en.wikipedia.org/wiki/Category:Marvel_Cinematic_Universe_television_series",
+   "note": "Announced in February 2023 as part of Ryan Coogler's Proximity Media deal; no production update found as of 27 November 2026. Needs an official status before it is added."
+  }
+ ],
+ "unverified": [
+  {
+   "ref": "blade-mcu",
+   "claim": "Status: cancelled",
+   "reason": "Re-checked 27 Nov 2026: Mahershala Ali confirmed his exit (GQ, 31 July 2026) and Kevin Feige called it a failure, but no formal Marvel or Disney announcement was found."
+  },
+  {
+   "ref": "avengers-secret-wars",
+   "claim": "Filming start",
+   "reason": "Re-checked 27 Nov 2026: reports still conflict (filming reportedly began after SDCC 2026 then paused; one insider says February 2027). No official statement."
+  },
+  {
+   "ref": "endgame-encore",
+   "claim": "Runtime ~185 min and Disney+ availability",
+   "reason": "From a cinema listing and secondary coverage; no official runtime or streaming date found."
+  },
+  {
+   "ref": "one-shots",
+   "claim": "Placement on Disney+'s MCU timeline",
+   "reason": "Reported by SYFY WIRE; marvel.com and Disney+ pages could not be read by our tools."
+  },
+  {
+   "ref": "daredevil-born-again-s3",
+   "claim": "Episode count",
+   "reason": "Eight episodes reported by press; not announced officially. Re-checked 27 Nov 2026."
+  },
+  {
+   "ref": "marvel.com",
+   "claim": "Primary-source verification",
+   "reason": "marvel.com returns HTTP 403 to automated clients, so official pages were cited but not machine-checked."
+  },
+  {
+   "ref": "earth-616",
+   "claim": "The official timeline book's Earth-616 wording",
+   "reason": "dk.com rate-limited and marvel.com returned 403 to our tools; only a fan-news report was found."
+  },
+  {
+   "ref": "earth-616 / earth-10005 / spider-verse / ssu",
+   "claim": "On-screen designations",
+   "reason": "Films cannot be inspected by our tools; each is corroborated by consistent reliable reporting, so marked corroborated rather than inspected."
+  },
+  {
+   "ref": "fox-original-timeline",
+   "claim": "Earth-41578",
+   "reason": "Proposed for the original timeline but not found in any source, official or fan; not recorded."
+  },
+  {
+   "ref": "fox-logan-future",
+   "claim": "Earth-17315 / separate Earth",
+   "reason": "Fan-database number only; Deadpool & Wolverine places Logan's death in Earth-10005, so it is shown as a period of Earth-10005."
+  },
+  {
+   "ref": "new-mutants",
+   "claim": "Revised-timeline placement",
+   "reason": "Only loosely tied to the Fox X-Men setting and its year is never stated."
+  },
+  {
+   "ref": "raimi",
+   "claim": "Earth-96283 publication",
+   "reason": "Recorded as a published reference designation; the Marvel Database's source handbook could not be identified (marvel.fandom.com refused automated access)."
+  },
+  {
+   "ref": "webb",
+   "claim": "Earth-120703 publication",
+   "reason": "Recorded as a published reference designation; the publication that made it official is not named in the sources reached."
+  },
+  {
+   "ref": "wonder-man",
+   "claim": "Season 2 cancellation",
+   "reason": "Reported by Variety and TVLine and acknowledged by the lead actor; Disney+ made no formal press release. One later report (showrunner) conflicts with Variety on whether a writers' room opened."
+  },
+  {
+   "ref": "avengers-doomsday",
+   "claim": "US rating PG-13 (violence/action, bloody images, and language)",
+   "reason": "Reported by the press on 3 Dec 2026; the MPA's ratings site (filmratings.com) has no entry for the film yet."
+  },
+  {
+   "ref": "avengers-doomsday",
+   "claim": "World premiere in Los Angeles on 14 December 2026",
+   "reason": "Reported from an events listing; not confirmed by Marvel, and another report names the El Capitan Theatre on 18 December."
+  },
+  {
+   "ref": "avengers-doomsday",
+   "claim": "Mark Ruffalo, Owen Wilson, Ke Huy Quan, Eugene Cordero and Tara Strong are in the cast",
+   "reason": "Based on Endgame Encore's added scenes, reported as Doomsday footage. No Marvel cast confirmation; the Russos declined to confirm Ruffalo."
+  },
+  {
+   "ref": "avengers-doomsday",
+   "claim": "Elizabeth Olsen returns as Wanda Maximoff",
+   "reason": "Based on VisionQuest's post-credits tease. Marvel has not confirmed her for Doomsday."
+  },
+  {
+   "ref": "avengers-doomsday",
+   "claim": "James Dryden appears as Ralph (TVA)",
+   "reason": "Named only by Wikipedia; no press or official source found."
+  },
+  {
+   "ref": "avengers-doomsday",
+   "claim": "Benedict Cumberbatch and Benedict Wong are in the cast",
+   "reason": "Based on their scene in Brand New Day's extended re-release. No Marvel cast confirmation."
+  },
+  {
+   "ref": "iron-man-2",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70111470",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "thor-ragnarok",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/80186608",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "shang-chi",
+   "claim": "Streaming link: google-play https://play.google.com/store/movies/details?id=4F9A55AA3D1437C1MV",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "x-men",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/60000890",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "x2",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/60027685",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "x-men-last-stand",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70043307",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "x-men-origins-wolverine",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70103522",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "x-men-first-class",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70170269",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "the-wolverine",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70268928",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "days-of-future-past",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70298249",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "x-men-apocalypse",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/80092417",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "deadpool",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/80075562",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "deadpool-2",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/80223791",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "logan",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/80149316",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "ghost-rider-spirit-of-vengeance",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70178615",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "fantastic-four-2005",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70021645",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "rise-of-the-silver-surfer",
+   "claim": "Streaming link: netflix https://www.netflix.com/title/70047104",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "spider-noir",
+   "claim": "Streaming link: prime-video https://www.primevideo.com/detail/B0FVGCDZ7Q",
+   "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  }
+ ],
+ "dismissed": [
+  {
+   "page": "Marvel Studios: Assembled",
+   "reason": "Documentary or non-narrative programme; outside this site's scope."
+  },
+  {
+   "page": "Marvel Studios: Legends",
+   "reason": "Documentary or non-narrative programme; outside this site's scope."
+  },
+  {
+   "page": "MPower (TV series)",
+   "reason": "Documentary or non-narrative programme; outside this site's scope."
+  },
+  {
+   "page": "Voices Rising: The Music of Wakanda Forever",
+   "reason": "Documentary or non-narrative programme; outside this site's scope."
+  },
+  {
+   "page": "Untitled Doctor Strange in the Multiverse of Madness sequel",
+   "reason": "Not officially announced by Marvel Studios; the reference page only redirects. Re-raise if Marvel announces it."
+  },
+  {
+   "page": "Untitled Eternals sequel",
+   "reason": "Not officially announced; reported development only. Re-raise if Marvel announces it."
+  },
+  {
+   "page": "Inhumans (film)",
+   "reason": "Unproduced film removed from the slate in 2016, before this database's scope for cancelled projects (projects cancelled from the post-2019 slate)."
+  },
+  {
+   "page": "Runaways (film)",
+   "reason": "Unproduced film shelved before the Hulu series; outside the scope for cancelled projects."
+  },
+  {
+   "page": "Ghost Rider (TV series)",
+   "reason": "Hulu series dropped during development in 2019; never released and outside the scope for cancelled projects."
+  }
+ ]
+}

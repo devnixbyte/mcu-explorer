@@ -1,0 +1,335 @@
+{
+ "lastVerified": "2026-11-14",
+ "classifications": [
+  {
+   "continuity": "mcu-sacred-timeline",
+   "confidence": "officially-confirmed",
+   "basis": "official",
+   "source": "timeline-book",
+   "explanation": "A Marvel Studios production set on the Sacred Timeline (Earth-616), placed there by Marvel's official timeline book or the Disney+ timeline order.",
+   "projects": [
+    "iron-man",
+    "incredible-hulk",
+    "iron-man-2",
+    "thor",
+    "captain-america-first-avenger",
+    "the-avengers",
+    "iron-man-3",
+    "thor-dark-world",
+    "winter-soldier",
+    "guardians-of-the-galaxy",
+    "age-of-ultron",
+    "ant-man",
+    "civil-war",
+    "doctor-strange",
+    "guardians-vol-2",
+    "homecoming",
+    "thor-ragnarok",
+    "black-panther",
+    "infinity-war",
+    "ant-man-and-the-wasp",
+    "captain-marvel",
+    "endgame",
+    "far-from-home",
+    "black-widow",
+    "shang-chi",
+    "eternals",
+    "no-way-home",
+    "multiverse-of-madness",
+    "love-and-thunder",
+    "wakanda-forever",
+    "quantumania",
+    "guardians-vol-3",
+    "the-marvels",
+    "brave-new-world",
+    "thunderbolts",
+    "brand-new-day",
+    "wandavision",
+    "falcon-and-winter-soldier",
+    "loki",
+    "hawkeye",
+    "moon-knight",
+    "ms-marvel",
+    "she-hulk",
+    "werewolf-by-night",
+    "guardians-holiday-special",
+    "secret-invasion",
+    "echo",
+    "agatha-all-along",
+    "daredevil-born-again",
+    "ironheart",
+    "wonder-man",
+    "punisher-one-last-kill",
+    "visionquest",
+    "i-am-groot",
+    "eyes-of-wakanda",
+    "avengers-doomsday",
+    "avengers-secret-wars",
+    "daredevil-born-again-s3"
+   ]
+  },
+  {
+   "continuity": "mcu-multiverse",
+   "confidence": "officially-confirmed",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "A Marvel Studios Phase 5 film set mostly on Earth-10005 and in the Void; the TVA and a visit to Earth-616 tie it into the MCU multiverse.",
+   "projects": [
+    "deadpool-and-wolverine"
+   ]
+  },
+  {
+   "continuity": "fantastic-four",
+   "confidence": "officially-connected",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "Marvel Studios film set on Earth-828, a separate universe; Thunderbolts* and Avengers: Doomsday bring its heroes into the main continuity.",
+   "projects": [
+    "fantastic-four-first-steps"
+   ]
+  },
+  {
+   "continuity": "mcu-sacred-timeline",
+   "confidence": "officially-confirmed",
+   "basis": "official",
+   "source": "encore-screencrush",
+   "explanation": "A Marvel Studios re-release of Avengers: Endgame whose new scenes lead into Avengers: Doomsday.",
+   "projects": [
+    "endgame-encore"
+   ]
+  },
+  {
+   "continuity": "mcu-sacred-timeline",
+   "confidence": "strongly-supported",
+   "basis": "official",
+   "source": "one-shots-syfy",
+   "explanation": "Marvel Studios short films set in the MCU and reportedly added to Disney+'s MCU timeline order. We could not confirm their placement in Marvel's official timeline book.",
+   "projects": [
+    "the-consultant",
+    "a-funny-thing-thors-hammer",
+    "item-47",
+    "agent-carter-one-shot",
+    "all-hail-the-king"
+   ]
+  },
+  {
+   "continuity": "mcu-alternate-timeline",
+   "confidence": "officially-confirmed",
+   "basis": "official",
+   "source": "marvel-tv",
+   "explanation": "Marvel Studios animation set in alternate realities that branch from MCU events.",
+   "projects": [
+    "what-if",
+    "marvel-zombies",
+    "marvel-zombies-winter-soldier",
+    "marvel-zombies-fist-of-khonshu",
+    "marvel-zombies-last-guardian"
+   ]
+  },
+  {
+   "continuity": "mcu-alternate-timeline",
+   "confidence": "officially-confirmed",
+   "basis": "official",
+   "source": "yfnsm-s2-wiki",
+   "explanation": "Marvel Studios Animation describes the series as set in an alternate timeline from the main MCU films and series.",
+   "projects": [
+    "your-friendly-neighborhood-spider-man",
+    "yfnsm-season-2",
+    "yfnsm-season-3"
+   ]
+  },
+  {
+   "continuity": "other-marvel",
+   "confidence": "unconfirmed",
+   "basis": "official",
+   "source": "marvel-tv",
+   "explanation": "The continuity of X-Men: The Animated Series and its revival; not connected to the MCU.",
+   "projects": [
+    "x-men-97",
+    "x-men-animated-series",
+    "x-men-97-season-3",
+    "x-men-97-season-4"
+   ]
+  },
+  {
+   "continuity": "mcu-sacred-timeline",
+   "confidence": "officially-confirmed",
+   "basis": "official",
+   "source": "disney-timeline",
+   "explanation": "Originally made for Netflix. Disney+ added the Defenders Saga to its MCU timeline in January 2024, Marvel's Brad Winderbaum said in March 2024 that the shows are on the Sacred Timeline, and Daredevil: Born Again continues them.",
+   "projects": [
+    "daredevil-netflix",
+    "jessica-jones",
+    "luke-cage",
+    "iron-fist",
+    "the-defenders",
+    "punisher-netflix"
+   ]
+  },
+  {
+   "continuity": "marvel-tv-legacy",
+   "confidence": "unconfirmed",
+   "basis": "interpretation",
+   "source": "timeline-book",
+   "explanation": "Made by Marvel Television as an MCU tie-in, but left out of Marvel Studios' official timeline book and the Disney+ timeline. Its canon status has not been established.",
+   "projects": [
+    "agents-of-shield",
+    "agent-carter",
+    "inhumans",
+    "runaways",
+    "cloak-and-dagger",
+    "helstrom"
+   ]
+  },
+  {
+   "continuity": "fox-x-men",
+   "confidence": "officially-connected",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "20th Century Fox's X-Men continuity (Earth-10005), linked to the MCU on screen by Deadpool & Wolverine and through the cast of Avengers: Doomsday.",
+   "projects": [
+    "x-men",
+    "x2",
+    "x-men-last-stand",
+    "x-men-origins-wolverine",
+    "x-men-first-class",
+    "the-wolverine",
+    "days-of-future-past",
+    "x-men-apocalypse",
+    "dark-phoenix",
+    "deadpool",
+    "deadpool-2",
+    "logan"
+   ]
+  },
+  {
+   "continuity": "fox-x-men",
+   "confidence": "strongly-supported",
+   "basis": "interpretation",
+   "source": "legacy-wiki",
+   "explanation": "A loosely connected spin-off of 20th Century Fox's X-Men films; never shown on screen in contact with the MCU.",
+   "projects": [
+    "new-mutants"
+   ]
+  },
+  {
+   "continuity": "raimi",
+   "confidence": "officially-connected",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "A Sony continuity whose Spider-Man and villains crossed into the MCU in Spider-Man: No Way Home.",
+   "projects": [
+    "spider-man-2002",
+    "spider-man-2",
+    "spider-man-3"
+   ]
+  },
+  {
+   "continuity": "webb",
+   "confidence": "officially-connected",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "A Sony continuity whose Spider-Man and villains crossed into the MCU in Spider-Man: No Way Home.",
+   "projects": [
+    "amazing-spider-man",
+    "amazing-spider-man-2"
+   ]
+  },
+  {
+   "continuity": "sony-spider-man-universe",
+   "confidence": "officially-connected",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "Sony's Spider-Man Universe, linked to the MCU on screen through brief crossovers (Eddie Brock, Adrian Toomes).",
+   "projects": [
+    "venom",
+    "venom-let-there-be-carnage",
+    "venom-the-last-dance",
+    "morbius"
+   ]
+  },
+  {
+   "continuity": "sony-spider-man-universe",
+   "confidence": "unconfirmed",
+   "basis": "interpretation",
+   "source": "sony",
+   "explanation": "Part of Sony's Spider-Man Universe slate with no on-screen link to the MCU.",
+   "projects": [
+    "madame-web",
+    "kraven-the-hunter"
+   ]
+  },
+  {
+   "continuity": "spider-verse",
+   "confidence": "unconfirmed",
+   "basis": "interpretation",
+   "source": "sony",
+   "explanation": "Sony Pictures Animation's own multiverse. It nods to MCU events but neither studio places it in MCU continuity.",
+   "projects": [
+    "into-the-spider-verse",
+    "across-the-spider-verse",
+    "beyond-the-spider-verse"
+   ]
+  },
+  {
+   "continuity": "other-marvel",
+   "confidence": "officially-connected",
+   "basis": "on-screen",
+   "source": "on-screen",
+   "explanation": "An earlier adaptation in its own continuity. A version of its lead character appears in the Void in Deadpool & Wolverine, which acknowledges the film without making its story part of the MCU.",
+   "projects": [
+    "blade",
+    "blade-ii",
+    "blade-trinity",
+    "daredevil-2003",
+    "elektra",
+    "fantastic-four-2005",
+    "rise-of-the-silver-surfer"
+   ]
+  },
+  {
+   "continuity": "other-marvel",
+   "confidence": "unconfirmed",
+   "basis": "interpretation",
+   "source": "legacy-wiki",
+   "explanation": "A Marvel adaptation in its own continuity with no established link to the MCU.",
+   "projects": [
+    "hulk-2003",
+    "ghost-rider",
+    "ghost-rider-spirit-of-vengeance",
+    "punisher-2004",
+    "punisher-war-zone",
+    "fantastic-four-2015",
+    "spider-noir",
+    "legion",
+    "the-gifted"
+   ]
+  },
+  {
+   "continuity": "canon-unclear",
+   "confidence": "unconfirmed",
+   "basis": "interpretation",
+   "source": "editorial",
+   "explanation": "Announced by Marvel Studios, but which universe it is set in has not been established. Not assumed to be MCU canon.",
+   "projects": [
+    "x-men-mcu",
+    "ghost-rider-2028",
+    "zodiac",
+    "nova",
+    "blade-mcu"
+   ]
+  },
+  {
+   "continuity": "mcu-sacred-timeline",
+   "confidence": "strongly-supported",
+   "basis": "interpretation",
+   "source": "films-wiki",
+   "explanation": "A direct continuation of Sacred Timeline characters and stories; expected to be set there, though the studio has not said so explicitly.",
+   "projects": [
+    "black-panther-3",
+    "armor-wars",
+    "shang-chi-2"
+   ]
+  }
+ ]
+}

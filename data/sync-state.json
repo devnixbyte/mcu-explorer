@@ -1,0 +1,14 @@
+{
+ "lastRun": "2026-12-07T19:22:22Z",
+ "ok": true,
+ "durationMs": 68798,
+ "summary": {
+  "pagesFetched": 171,
+  "episodesChanged": 0,
+  "statusChanges": 0,
+  "projectsVerified": 136,
+  "candidates": 0,
+  "conflicts": 1,
+  "changes": 0
+ }
+}
