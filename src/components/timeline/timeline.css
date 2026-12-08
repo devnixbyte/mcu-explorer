@@ -1,0 +1,80 @@
+/*
+ * Timeline canvas: level-of-detail rules only. Colours, panels and controls come from the shared
+ * design tokens and components (globals.css), exactly as on the Universe page.
+ */
+@layer components {
+  .tl-svg {
+    font-family: var(--ff-body), ui-sans-serif, system-ui, sans-serif;
+  }
+  .tl-svg .tl-node {
+    cursor: pointer;
+    outline: none;
+  }
+  .tl-svg .tl-node:focus-visible .tl-ring {
+    stroke: #fff;
+    stroke-width: 2.5;
+  }
+
+  /* Level of detail by zoom (data-detail on the svg). far: lanes and major records; mid: every
+   * record and its title where there is room; near: second-row titles, dates, episode ticks. */
+  .tl-svg .tl-lbl,
+  .tl-svg .tl-date,
+  .tl-svg .tl-ep-ring {
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+  }
+  .tl-svg .tl-pip {
+    display: none;
+  }
+  .tl-svg[data-detail="far"] .tl-minor .tl-art {
+    display: none;
+  }
+  .tl-svg[data-detail="far"] .tl-minor .tl-pip {
+    display: inline;
+  }
+  .tl-svg[data-detail="far"] .tl-l0,
+  .tl-svg[data-detail="mid"] .tl-l0,
+  .tl-svg[data-detail="mid"] .tl-l1,
+  .tl-svg[data-detail="near"] .tl-l0,
+  .tl-svg[data-detail="near"] .tl-l1,
+  .tl-svg[data-detail="near"] .tl-l2,
+  .tl-svg[data-detail="near"] .tl-date,
+  .tl-svg[data-detail="near"] .tl-ep-ring,
+  .tl-svg .tl-node:hover .tl-lbl,
+  .tl-svg .tl-node:focus-visible .tl-lbl,
+  .tl-svg .tl-selected .tl-lbl,
+  .tl-svg .tl-selected .tl-date,
+  .tl-svg .tl-selected .tl-ep-ring,
+  [data-labels="always"] .tl-svg .tl-lbl {
+    opacity: 1;
+  }
+  [data-labels="off"] .tl-svg .tl-lbl {
+    opacity: 0;
+  }
+
+  /* Zoomed out: the centre lane, major lanes and official crossings only. Secondary lanes and
+   * inferred relationships join at medium zoom; fan theories only close in. */
+  .tl-svg .tl-lvl3,
+  .tl-svg .tl-j-inferred,
+  .tl-svg .tl-j-theory {
+    transition: opacity 0.3s;
+  }
+  .tl-svg[data-detail="far"] .tl-lvl3,
+  .tl-svg[data-detail="far"] .tl-j-inferred,
+  .tl-svg[data-detail="far"] .tl-j-theory,
+  .tl-svg[data-detail="mid"] .tl-j-theory {
+    opacity: 0 !important;
+    pointer-events: none;
+  }
+}
+
+/* Touch screens: each record gets a finger-sized tap area; mouse users keep the precise one. */
+.tl-hit {
+  display: none;
+}
+@media (pointer: coarse) {
+  .tl-hit {
+    display: inline;
+  }
+}

@@ -1,0 +1,331 @@
+/*
+ * Loading screen. All motion is CSS (transform, opacity and stroke offsets), so it stays smooth on
+ * mid-range phones and costs nothing once the screen is gone.
+ */
+.app-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(60% 50% at 50% 42%, rgb(229 72 85 / 0.12), transparent 70%),
+    radial-gradient(40% 35% at 18% 80%, rgb(29 240 248 / 0.06), transparent 70%),
+    radial-gradient(40% 35% at 85% 18%, rgb(173 153 251 / 0.07), transparent 70%), var(--bg);
+  color: var(--text);
+  transition:
+    opacity 0.5s var(--ease),
+    visibility 0.5s;
+  /* Failsafe: if scripts never take over, the screen gets out of the way after 15 s. */
+  animation: app-loader-failsafe 0.4s 15s forwards;
+}
+html[data-loader-live] .app-loader {
+  animation: none;
+}
+.app-loader[data-state="done"] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+/* Same-session reloads: no loading screen at all (decided before first paint). */
+html[data-intro="none"] .app-loader {
+  display: none;
+}
+@keyframes app-loader-failsafe {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+.app-loader__glow {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(1px 1px at 20% 30%, rgb(255 255 255 / 0.35), transparent),
+    radial-gradient(1px 1px at 70% 20%, rgb(255 255 255 / 0.25), transparent),
+    radial-gradient(1px 1px at 85% 70%, rgb(255 255 255 / 0.3), transparent),
+    radial-gradient(1px 1px at 35% 85%, rgb(255 255 255 / 0.2), transparent),
+    radial-gradient(1px 1px at 55% 60%, rgb(255 255 255 / 0.18), transparent);
+  opacity: 0.8;
+}
+
+.app-loader__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(94vw, 44rem);
+  padding: 1rem;
+  text-align: center;
+}
+
+.app-loader__orrery {
+  width: min(52vmin, 300px);
+  height: auto;
+  margin-bottom: clamp(0.5rem, 2.5vh, 1.5rem);
+  overflow: visible;
+}
+@media (max-height: 560px) {
+  .app-loader__orrery {
+    width: min(38vmin, 200px);
+  }
+}
+
+.app-loader__title {
+  font-size: clamp(1.75rem, 6.2vw, 3.1rem);
+  letter-spacing: 0.04em;
+}
+.app-loader__title span {
+  color: var(--accent);
+}
+.app-loader__subtitle {
+  margin-top: 0.5rem;
+  font-family: var(--ff-mono), ui-monospace, monospace;
+  font-size: clamp(0.62rem, 1.8vw, 0.75rem);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.app-loader__status {
+  width: 100%;
+  margin-top: clamp(1rem, 3.5vh, 2rem);
+}
+.app-loader__stage {
+  font-family: var(--ff-mono), ui-monospace, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.app-loader__tasks {
+  display: grid;
+  gap: 0.2rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr));
+  margin: 0.85rem auto 0;
+  max-width: 38rem;
+  text-align: left;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+.app-loader__tasks li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  min-width: 0;
+  transition: color 0.3s var(--ease);
+}
+.app-loader__tasks li[data-state="done"] {
+  color: var(--text-muted);
+}
+.app-loader__tasks li[data-state="failed"] {
+  color: var(--accent-strong);
+}
+.app-loader__dot {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--line-strong);
+  transform: translateY(-1px);
+  transition: background 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+li[data-state="pending"] .app-loader__dot {
+  animation: app-loader-blink 1.2s ease-in-out infinite;
+}
+li[data-state="done"] .app-loader__dot {
+  background: #40daa6;
+  box-shadow: 0 0 8px rgb(64 218 166 / 0.6);
+}
+li[data-state="skipped"] .app-loader__dot {
+  background: var(--gold);
+}
+li[data-state="failed"] .app-loader__dot {
+  background: var(--accent);
+}
+.app-loader__label {
+  flex: 1 0 auto;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.app-loader__detail {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-left: auto;
+  font-family: var(--ff-mono), ui-monospace, monospace;
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+.app-loader__bar {
+  position: relative;
+  height: 2px;
+  margin: 1rem auto 0;
+  max-width: 20rem;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--line);
+}
+.app-loader__bar span {
+  position: absolute;
+  inset: 0;
+  transform-origin: left;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  transition: transform 0.4s var(--ease);
+}
+.app-loader__count {
+  margin-top: 0.5rem;
+  font-family: var(--ff-mono), ui-monospace, monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: var(--text-dim);
+}
+
+.app-loader__notes {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+  max-width: 28rem;
+}
+.app-loader__note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.app-loader__note--error {
+  color: var(--accent-strong);
+}
+.app-loader__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  margin-top: 0.85rem;
+}
+.app-loader__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  background: rgb(16 18 26 / 0.7);
+  transition:
+    border-color 0.15s,
+    color 0.15s,
+    background 0.15s;
+  animation: app-loader-in 0.4s var(--ease) both;
+}
+.app-loader__button:hover {
+  border-color: var(--text-dim);
+  color: var(--text);
+}
+.app-loader__button--primary {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+/* Motion: slow, restrained. */
+.app-loader__flow {
+  stroke-dasharray: 18 260;
+  stroke-dashoffset: 278;
+  animation: app-loader-flow 2.8s linear infinite;
+}
+.app-loader__rings {
+  transform-origin: 200px 200px;
+  animation: app-loader-turn 24s linear infinite;
+}
+.app-loader__core {
+  transform-origin: 200px 200px;
+  animation: app-loader-breathe 3.2s ease-in-out infinite;
+}
+.app-loader__node {
+  transition: r 0.35s var(--ease), fill 0.35s var(--ease);
+}
+.app-loader__node[data-state="done"] {
+  filter: drop-shadow(0 0 4px currentColor);
+}
+.app-loader__inner > * {
+  animation: app-loader-in 0.7s var(--ease) both;
+}
+.app-loader__inner > :nth-child(2) {
+  animation-delay: 0.12s;
+}
+.app-loader__inner > :nth-child(3) {
+  animation-delay: 0.22s;
+}
+.app-loader__inner > :nth-child(4) {
+  animation-delay: 0.32s;
+}
+html[data-intro="short"] .app-loader__inner > * {
+  animation-duration: 0.25s;
+  animation-delay: 0s;
+}
+@keyframes app-loader-flow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes app-loader-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes app-loader-breathe {
+  50% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+}
+@keyframes app-loader-blink {
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes app-loader-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* The site rises into place as the screen fades. */
+html[data-app-ready] #main,
+html[data-app-ready] header {
+  animation: app-reveal 0.6s var(--ease) both;
+}
+@keyframes app-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-loader__flow,
+  .app-loader__rings,
+  .app-loader__core,
+  li[data-state="pending"] .app-loader__dot,
+  .app-loader__inner > *,
+  html[data-app-ready] #main,
+  html[data-app-ready] header {
+    animation: none;
+  }
+  .app-loader__flow {
+    stroke-dasharray: none;
+    stroke-opacity: 0.55;
+  }
+}
