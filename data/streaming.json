@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-03",
+ "lastChecked": "2026-12-17",
  "regions": [
   [
    "IN",
@@ -786,10 +786,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q76448600#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -804,11 +804,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q108837156#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -823,10 +822,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q14171368#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -841,11 +840,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q14171368#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -860,10 +858,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q14171368#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -878,11 +876,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16860023#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -897,11 +894,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16860023#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -916,10 +914,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16860023#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -934,11 +932,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18636695#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -953,10 +950,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q537911#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -971,11 +968,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q537911#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -990,11 +986,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q537911#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -1009,10 +1006,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q537911#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1027,10 +1024,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q537911#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1045,11 +1042,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q19961245#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1064,10 +1060,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q229808#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1082,11 +1078,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q229808#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1101,11 +1096,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q229808#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1120,10 +1114,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q229808#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1138,10 +1132,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q229808#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1156,10 +1150,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4254026#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1174,11 +1168,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4254026#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1193,11 +1186,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4254026#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1212,10 +1204,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4254026#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1230,10 +1222,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5901134#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1248,11 +1240,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5901134#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1267,11 +1258,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5901134#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1286,10 +1276,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5901134#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1304,10 +1294,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22957393#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1322,11 +1312,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22957393#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1341,11 +1330,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22957393#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1360,10 +1348,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22957393#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1378,10 +1366,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23780734#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1396,11 +1384,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23780734#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1415,10 +1402,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23780734#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1433,10 +1420,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23894626#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1451,11 +1438,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23894626#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1470,10 +1456,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23894626#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1488,10 +1474,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q3429263#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1506,11 +1492,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q3429263#P6466",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -1525,10 +1512,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q3429263#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1543,10 +1530,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q159638#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1561,10 +1548,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q159638#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1579,10 +1566,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217008#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1597,11 +1584,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217008#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1616,10 +1602,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217008#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1634,10 +1620,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q113244935#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1652,10 +1638,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q112322116#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1670,11 +1656,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q112322116#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1689,10 +1674,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q275120#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1707,11 +1692,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q275120#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1726,11 +1710,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q275120#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1745,10 +1728,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q275120#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1763,10 +1746,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q275120#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1781,10 +1764,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781129#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1799,11 +1782,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781129#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1818,11 +1800,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781129#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1837,10 +1818,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781129#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1855,10 +1836,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18407657#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1873,11 +1854,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18407657#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1892,10 +1872,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18407657#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1910,10 +1890,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18407657#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1928,11 +1908,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28736747#P7596",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1947,11 +1926,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28736747#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -1966,10 +1946,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28736747#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -1984,10 +1964,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q751805#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2002,11 +1982,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q751805#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2021,11 +2000,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q751805#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2040,10 +2018,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q751805#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2058,10 +2036,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q751805#P14462",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2076,11 +2054,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q113244844#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2095,10 +2072,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16977365#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2113,11 +2090,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16977365#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2132,10 +2108,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16977365#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2150,10 +2126,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16977365#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2168,10 +2144,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q31188935#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2186,11 +2162,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q31188935#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2205,11 +2180,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q31188935#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2224,10 +2198,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q31188935#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2242,10 +2216,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4985891#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2260,11 +2234,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4985891#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2279,11 +2252,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4985891#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2298,10 +2270,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4985891#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2316,12 +2288,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q4985891#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2336,10 +2306,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q19347291#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2354,11 +2324,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q19347291#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2373,11 +2342,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q19347291#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2392,12 +2360,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q19347291#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2412,10 +2378,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q25431158#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2430,11 +2396,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q25431158#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2449,11 +2414,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q25431158#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2468,12 +2432,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q25431158#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2488,10 +2450,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q102180106#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2506,11 +2468,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q102180106#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2525,11 +2486,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q102180106#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2544,10 +2504,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18406872#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2562,11 +2522,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18406872#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2581,11 +2540,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18406872#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2600,10 +2558,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18406872#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2618,10 +2576,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18406872#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2636,11 +2594,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111676994#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2655,11 +2612,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111676994#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -2674,10 +2632,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q610159#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2692,11 +2650,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q610159#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "No response"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2711,11 +2668,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q610159#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2730,10 +2686,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q610159#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2748,10 +2704,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q610159#P14462",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2766,10 +2722,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781155#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2784,11 +2740,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781155#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2803,11 +2758,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781155#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2822,10 +2776,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781155#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2840,10 +2794,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23894629#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2858,11 +2812,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23894629#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2877,10 +2830,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23894629#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2895,11 +2848,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q123953931#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2914,10 +2866,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65979734#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2932,11 +2884,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65979734#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2951,10 +2902,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65979734#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2969,10 +2920,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q224130#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -2987,11 +2938,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q224130#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3006,11 +2956,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q224130#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3025,10 +2974,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q224130#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3043,12 +2992,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q224130#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3063,10 +3010,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16795448#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3081,11 +3028,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16795448#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3100,10 +3046,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q16795448#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3118,10 +3064,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q105105219#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3136,11 +3082,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q105105219#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3155,10 +3100,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27985819#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3173,11 +3118,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27985819#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3192,11 +3136,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27985819#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3211,10 +3154,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27985819#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3229,10 +3172,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q41754#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3247,11 +3190,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q41754#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3266,10 +3208,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q41754#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3284,10 +3226,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q41854#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3302,11 +3244,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q41854#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3321,12 +3262,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q41854#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3341,10 +3280,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106729096#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3359,11 +3298,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106729096#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3378,10 +3316,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5887360#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3396,11 +3334,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5887360#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3415,11 +3352,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5887360#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3434,10 +3370,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5887360#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3452,10 +3388,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q5887360#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3470,10 +3406,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20001199#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3488,11 +3424,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20001199#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3507,10 +3442,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20001199#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3525,10 +3460,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20001199#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3543,10 +3478,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29226331#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3561,11 +3496,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29226331#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3580,11 +3514,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980843#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3599,10 +3532,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980843#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3617,11 +3550,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q70209134#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3636,11 +3568,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q70209134#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3655,10 +3586,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23010088#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3673,11 +3604,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23010088#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3692,11 +3622,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23010088#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3711,10 +3640,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23010088#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3729,10 +3658,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23010088#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3747,10 +3676,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q696042#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3765,11 +3694,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q696042#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3784,10 +3712,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q696042#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3802,10 +3730,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q696042#P14440",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3820,11 +3748,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q108170999#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3839,10 +3766,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q466611#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3857,11 +3784,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q466611#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3876,11 +3802,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q466611#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3895,10 +3820,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q466611#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3913,10 +3838,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23780914#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3931,11 +3856,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23780914#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3950,10 +3874,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23780914#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3968,11 +3892,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781164#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -3987,10 +3910,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23781164#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4005,10 +3928,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29588607#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4023,11 +3946,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29588607#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4042,10 +3964,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29588607#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4060,11 +3982,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q21148896#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4079,10 +4000,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q21148896#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4097,10 +4018,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q21148896#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4115,10 +4036,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q192724#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4133,11 +4054,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q192724#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4152,11 +4072,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q192724#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4171,10 +4090,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q192724#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4189,10 +4108,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q192724#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4207,10 +4126,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q205028#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4225,11 +4144,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q205028#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4244,11 +4162,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q205028#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4263,11 +4180,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q205028#P6466",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -4282,10 +4200,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q205028#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4300,12 +4218,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q205028#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4320,10 +4236,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q209538#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4338,11 +4254,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q209538#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4357,11 +4272,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q209538#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4376,10 +4290,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q209538#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4394,10 +4308,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q209538#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4412,11 +4326,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q108124282#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4431,11 +4344,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20022630#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4450,10 +4362,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18605540#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4468,11 +4380,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18605540#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4487,10 +4398,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18605540#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4505,10 +4416,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q18605540#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4523,10 +4434,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q107390449#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4541,10 +4452,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24279305#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4559,11 +4470,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24279305#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4578,11 +4488,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24279305#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4597,10 +4506,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24053263#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4615,11 +4524,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24053263#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4634,11 +4542,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24053263#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4653,12 +4560,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q24053263#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4673,10 +4578,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q64349029#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4691,11 +4596,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q64349029#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4710,10 +4614,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q64349029#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4728,10 +4632,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768604#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4746,11 +4650,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768604#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4765,10 +4668,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768604#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4783,11 +4686,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20646602#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4802,10 +4704,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20646602#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4820,10 +4722,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q20646602#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4838,10 +4740,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111677117#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4856,10 +4758,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111677117#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4874,11 +4776,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111382701#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4893,11 +4794,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q84712802#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4912,10 +4812,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q84712802#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4930,10 +4830,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q55405369#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4948,11 +4848,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q84712813#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4967,10 +4866,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q84712813#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -4985,10 +4884,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q64211112#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5003,11 +4902,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q64211112#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5022,10 +4920,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q64211112#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5040,10 +4938,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28912376#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5058,11 +4956,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28912376#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5077,10 +4974,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q68934496#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5095,11 +4992,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q68934496#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5114,10 +5010,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q909802#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5132,11 +5028,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q909802#P6466",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -5151,10 +5048,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q909802#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5169,11 +5066,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27089570#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5188,10 +5084,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27089570#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5206,10 +5102,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q27089570#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5224,11 +5120,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q135411818#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5243,10 +5138,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1065829#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5261,11 +5156,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1065829#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5280,11 +5174,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1065829#P6466",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -5299,10 +5194,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1065829#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5317,10 +5212,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q105359456#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5335,11 +5230,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q105359456#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5354,10 +5248,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q390063#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5372,11 +5266,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q390063#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5391,11 +5284,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q390063#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5410,10 +5302,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q390063#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5428,12 +5320,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q390063#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5448,11 +5338,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28746336#P7596",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5467,11 +5356,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q28746336#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -5486,11 +5376,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q108441863#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5505,10 +5394,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768589#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5523,11 +5412,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768589#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5542,12 +5430,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768589#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -5562,10 +5450,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65768589#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5580,11 +5468,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q84712806#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5599,10 +5486,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q84712806#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5617,10 +5504,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q190145#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5635,11 +5522,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q190145#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5654,11 +5540,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q190145#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5673,10 +5558,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q190145#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5691,10 +5576,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q190145#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5709,10 +5594,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q484442#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5727,11 +5612,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q484442#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5746,11 +5630,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q484442#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5765,11 +5648,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q484442#P6466",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -5784,10 +5668,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q484442#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5802,10 +5686,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q484442#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5820,10 +5704,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182212#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5838,11 +5722,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182212#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5857,11 +5740,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182212#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5876,10 +5758,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182212#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5894,10 +5776,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182212#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5912,12 +5794,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q123956515#P14440",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5932,10 +5812,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182218#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5950,11 +5830,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182218#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5969,11 +5848,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182218#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -5988,10 +5866,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182218#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6006,10 +5884,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q182218#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6024,11 +5902,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22988401#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6043,10 +5920,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22988401#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6061,10 +5938,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22988401#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6079,11 +5956,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29018745#P7596",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6098,11 +5974,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q29018745#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6117,10 +5992,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q89474225#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6135,11 +6010,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q89474225#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6154,11 +6028,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q89474225#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6173,10 +6046,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q197491#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6191,11 +6064,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q197491#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6210,10 +6082,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q197491#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6228,12 +6100,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q197491#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6248,10 +6118,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217020#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6266,11 +6136,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217020#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6285,11 +6154,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217020#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6304,10 +6172,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217020#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6322,10 +6190,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217020#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6340,10 +6208,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1201853#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6358,11 +6226,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1201853#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6377,11 +6244,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1201853#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6396,10 +6262,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1201853#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6414,10 +6280,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1201853#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6432,10 +6298,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22665878#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6450,11 +6316,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22665878#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6469,11 +6334,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22665878#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6488,10 +6352,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22665878#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6506,12 +6370,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q22665878#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6526,10 +6388,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q112322474#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6544,11 +6406,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q112322474#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6563,10 +6424,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23006268#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6581,11 +6442,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23006268#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6600,11 +6460,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23006268#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6619,10 +6478,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23006268#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6637,10 +6496,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q23006268#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6655,10 +6514,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q60498064#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6673,10 +6532,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q113371337#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6691,11 +6550,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q126092795#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6710,10 +6568,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q54860489#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6728,11 +6586,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q54860489#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6747,10 +6604,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q54860489#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6765,10 +6622,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980217#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6783,11 +6640,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980217#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6802,10 +6658,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980217#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6820,10 +6676,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111426635#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6838,11 +6694,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111426635#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6857,10 +6712,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q111426635#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6875,11 +6730,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980671#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6894,10 +6748,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q65980671#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6912,10 +6766,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1765358#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6930,11 +6784,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1765358#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6949,11 +6802,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1765358#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6968,10 +6820,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1765358#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -6986,10 +6838,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1765358#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7004,11 +6856,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q114779504#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7023,11 +6874,12 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q114779504#P6467",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "missing",
+    "from": "US",
+    "checked": "2026-12-17",
+    "note": "HTTP 404 from US"
    }
   },
   {
@@ -7042,10 +6894,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106182#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7060,11 +6912,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106182#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7079,11 +6930,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106182#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7098,10 +6948,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106182#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7116,12 +6966,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q106182#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7136,11 +6984,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q109558622#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7155,11 +7002,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q1340065#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7174,10 +7020,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q17042878#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7192,11 +7038,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q17042878#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7211,11 +7056,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q17042878#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7230,10 +7074,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q17042878#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7248,12 +7092,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q17042878#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7268,10 +7110,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q223596#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7286,11 +7128,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q223596#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7305,11 +7146,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q223596#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7324,10 +7164,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q223596#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7342,12 +7182,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q223596#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7362,10 +7200,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q221168#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7380,11 +7218,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q221168#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7399,11 +7236,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q221168#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7418,10 +7254,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q221168#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7436,12 +7272,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q221168#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7456,10 +7290,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217552#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7474,11 +7308,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217552#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7493,11 +7326,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217552#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7512,10 +7344,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217552#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7530,12 +7362,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q217552#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7550,10 +7380,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q219776#P9586",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7568,11 +7398,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q219776#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7587,11 +7416,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q219776#P6562",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "HTTP 403"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7606,10 +7434,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q219776#P11049",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7624,12 +7452,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q219776#P1874",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "missing",
-    "checked": "2026-12-03",
-    "note": "HTTP 404 from IN",
-    "from": "IN"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7644,10 +7470,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q113005299#P9751",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
     "status": "ok",
-    "checked": "2026-12-03"
+    "checked": "2026-12-17"
    }
   },
   {
@@ -7662,11 +7488,10 @@
    "verification": "listed",
    "source": "wikidata",
    "sourceUrl": "https://www.wikidata.org/wiki/Q113005299#P13902",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "linkCheck": {
-    "status": "unverifiable",
-    "checked": "2026-12-03",
-    "note": "Redirected to www.hotstar.com from the checking location"
+    "status": "ok",
+    "checked": "2026-12-17"
    }
   }
  ],

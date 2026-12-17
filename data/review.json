@@ -19,6 +19,13 @@
    "detected": "2026-11-14",
    "from": "https://en.wikipedia.org/wiki/Category:Marvel_Cinematic_Universe_television_series",
    "note": "Announced in February 2023 as part of Ryan Coogler's Proximity Media deal; no production update found as of 27 November 2026. Needs an official status before it is added."
+  },
+  {
+   "title": "Untitled Deadpool film",
+   "page": "Untitled Deadpool film",
+   "detected": "2026-12-17",
+   "from": "https://en.wikipedia.org/wiki/Category:Marvel_Cinematic_Universe_films",
+   "note": "Listed by the reference but not in this database."
   }
  ],
  "unverified": [
@@ -211,6 +218,61 @@
    "ref": "spider-noir",
    "claim": "Streaming link: prime-video https://www.primevideo.com/detail/B0FVGCDZ7Q",
    "reason": "Title page not found from IN (HTTP 404 from IN). It may not be offered there, or the link may be dead. Hidden for IN until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "iron-man-2",
+   "claim": "Streaming link: hulu https://www.hulu.com/movie/85c5529d-c053-4fa4-9957-4906eb5aedc6",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "echo",
+   "claim": "Streaming link: hulu https://www.hulu.com/series/41c5abe9-cbe0-4c10-8aa6-c8286593b1b9",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "wonder-man",
+   "claim": "Streaming link: hulu https://www.hulu.com/series/25ee768f-06e3-491c-ad8f-876b4c87ac42",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "agents-of-shield",
+   "claim": "Streaming link: hulu https://www.hulu.com/series/bf575dc0-e24b-45ca-b037-1f18ac2f1778",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "agent-carter",
+   "claim": "Streaming link: hulu https://www.hulu.com/series/a78991c2-db7f-48eb-9228-5c94759488da",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "runaways",
+   "claim": "Streaming link: hulu https://www.hulu.com/series/47b48273-0bac-444e-8b20-4d4a9153eeb7",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "cloak-and-dagger",
+   "claim": "Streaming link: hulu https://www.hulu.com/series/ad2911c4-31a3-4694-8e91-950646a0ed11",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "spider-man-2002",
+   "claim": "Streaming link: hulu https://www.hulu.com/movie/f82b95f5-13da-4acd-b378-7d3f6864919f",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "blade",
+   "claim": "Streaming link: hulu https://www.hulu.com/movie/a75d72b2-8259-4d07-92d0-ea74d6d7c641",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "punisher-2004",
+   "claim": "Streaming link: hulu https://www.hulu.com/movie/d75dbedc-edea-4691-bac1-b9206d63d6c9",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
+  },
+  {
+   "ref": "punisher-war-zone",
+   "claim": "Streaming link: hulu https://www.hulu.com/movie/32faedd8-755a-46fa-81ae-182ca26b8c51",
+   "reason": "Title page not found from US (HTTP 404 from US). It may not be offered there, or the link may be dead. Hidden for US until reviewed; set linkCheck.status to \"broken\" if it is gone everywhere."
   }
  ],
  "dismissed": [

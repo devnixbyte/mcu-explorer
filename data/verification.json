@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-17",
  "projects": {
   "iron-man": {
    "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
-   "revision": "2026-12-06T08:29:33Z",
+   "revision": "2026-12-16T17:24:59Z",
    "checks": {
     "release": {
      "status": "match",
@@ -72,7 +72,7 @@
   },
   "thor": {
    "url": "https://en.wikipedia.org/wiki/Thor_(film)",
-   "revision": "2026-12-07T08:32:57Z",
+   "revision": "2026-12-16T20:22:08Z",
    "checks": {
     "release": {
      "status": "match",
@@ -118,7 +118,7 @@
   },
   "the-avengers": {
    "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
-   "revision": "2026-12-03T20:27:10Z",
+   "revision": "2026-12-09T23:36:58Z",
    "checks": {
     "release": {
      "status": "match",
@@ -141,7 +141,7 @@
   },
   "iron-man-3": {
    "url": "https://en.wikipedia.org/wiki/Iron_Man_3",
-   "revision": "2026-12-03T20:42:20Z",
+   "revision": "2026-12-13T19:21:57Z",
    "checks": {
     "release": {
      "status": "match",
@@ -334,7 +334,7 @@
   },
   "homecoming": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Homecoming",
-   "revision": "2026-12-05T00:27:57Z",
+   "revision": "2026-12-16T23:17:31Z",
    "checks": {
     "release": {
      "status": "match",
@@ -380,7 +380,7 @@
   },
   "black-panther": {
    "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)",
-   "revision": "2026-12-03T20:53:34Z",
+   "revision": "2026-12-17T00:03:09Z",
    "checks": {
     "release": {
      "status": "match",
@@ -450,7 +450,7 @@
   },
   "captain-marvel": {
    "url": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)",
-   "revision": "2026-12-05T18:40:14Z",
+   "revision": "2026-12-08T18:13:46Z",
    "checks": {
     "release": {
      "status": "match",
@@ -474,7 +474,7 @@
   },
   "endgame": {
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
-   "revision": "2026-12-06T16:26:03Z",
+   "revision": "2026-12-16T09:51:51Z",
    "checks": {
     "release": {
      "status": "match",
@@ -498,7 +498,7 @@
   },
   "far-from-home": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home",
-   "revision": "2026-12-04T06:11:27Z",
+   "revision": "2026-12-10T11:14:44Z",
    "checks": {
     "release": {
      "status": "match",
@@ -521,7 +521,7 @@
   },
   "black-widow": {
    "url": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)",
-   "revision": "2026-12-03T21:11:45Z",
+   "revision": "2026-12-14T00:15:04Z",
    "checks": {
     "release": {
      "status": "match",
@@ -590,7 +590,7 @@
   },
   "no-way-home": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
-   "revision": "2026-12-06T11:03:07Z",
+   "revision": "2026-12-08T15:03:18Z",
    "checks": {
     "release": {
      "status": "match",
@@ -613,7 +613,7 @@
   },
   "multiverse-of-madness": {
    "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
-   "revision": "2026-12-04T23:27:18Z",
+   "revision": "2026-12-17T01:34:47Z",
    "checks": {
     "release": {
      "status": "match",
@@ -705,7 +705,7 @@
   },
   "guardians-vol-3": {
    "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
-   "revision": "2026-12-05T23:59:15Z",
+   "revision": "2026-12-16T00:00:19Z",
    "checks": {
     "release": {
      "status": "match",
@@ -751,7 +751,7 @@
   },
   "deadpool-and-wolverine": {
    "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
-   "revision": "2026-12-04T21:20:32Z",
+   "revision": "2026-12-17T05:17:15Z",
    "checks": {
     "release": {
      "status": "match",
@@ -797,7 +797,7 @@
   },
   "thunderbolts": {
    "url": "https://en.wikipedia.org/wiki/Thunderbolts*",
-   "revision": "2026-12-04T21:20:46Z",
+   "revision": "2026-12-09T16:27:11Z",
    "checks": {
     "release": {
      "status": "match",
@@ -820,7 +820,7 @@
   },
   "fantastic-four-first-steps": {
    "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four%3A_First_Steps",
-   "revision": "2026-12-05T23:59:15Z",
+   "revision": "2026-12-13T08:18:14Z",
    "checks": {
     "release": {
      "status": "match",
@@ -843,7 +843,7 @@
   },
   "brand-new-day": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
-   "revision": "2026-12-07T18:20:40Z",
+   "revision": "2026-12-17T08:25:26Z",
    "checks": {
     "release": {
      "status": "match",
@@ -866,12 +866,12 @@
   },
   "the-consultant": {
    "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
-   "revision": "2026-08-08T03:07:23Z",
+   "revision": "2026-12-07T19:29:56Z",
    "checks": {}
   },
   "a-funny-thing-thors-hammer": {
    "url": "https://en.wikipedia.org/wiki/Marvel_One-Shots",
-   "revision": "2026-08-08T03:07:23Z",
+   "revision": "2026-12-07T19:29:56Z",
    "checks": {}
   },
   "item-47": {
@@ -909,7 +909,7 @@
   },
   "wandavision": {
    "url": "https://en.wikipedia.org/wiki/WandaVision",
-   "revision": "2026-12-03T21:13:16Z",
+   "revision": "2026-12-15T05:00:07Z",
    "checks": {
     "release": {
      "status": "match",
@@ -925,7 +925,7 @@
   },
   "falcon-and-winter-soldier": {
    "url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
-   "revision": "2026-12-03T21:13:37Z",
+   "revision": "2026-12-15T21:59:27Z",
    "checks": {
     "release": {
      "status": "match",
@@ -941,7 +941,7 @@
   },
   "loki": {
    "url": "https://en.wikipedia.org/wiki/Loki_(TV_series)",
-   "revision": "2026-12-05T12:28:12Z",
+   "revision": "2026-12-15T05:51:03Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1021,7 +1021,7 @@
   },
   "she-hulk": {
    "url": "https://en.wikipedia.org/wiki/She-Hulk%3A_Attorney_at_Law",
-   "revision": "2026-12-03T21:16:22Z",
+   "revision": "2026-12-12T00:07:44Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1202,7 +1202,7 @@
   },
   "visionquest": {
    "url": "https://en.wikipedia.org/wiki/VisionQuest",
-   "revision": "2026-12-07T18:33:08Z",
+   "revision": "2026-12-15T05:37:14Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1255,7 +1255,7 @@
   },
   "your-friendly-neighborhood-spider-man": {
    "url": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
-   "revision": "2026-12-05T14:47:55Z",
+   "revision": "2026-12-16T16:41:14Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1271,7 +1271,7 @@
   },
   "x-men-97": {
    "url": "https://en.wikipedia.org/wiki/X-Men_'97",
-   "revision": "2026-12-04T21:38:38Z",
+   "revision": "2026-12-09T17:05:47Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1383,7 +1383,7 @@
   },
   "agents-of-shield": {
    "url": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
-   "revision": "2026-12-04T21:56:55Z",
+   "revision": "2026-12-10T08:41:20Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1495,7 +1495,7 @@
   },
   "x-men": {
    "url": "https://en.wikipedia.org/wiki/X-Men_(film)",
-   "revision": "2026-11-28T10:58:18Z",
+   "revision": "2026-12-15T15:27:38Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1518,7 +1518,7 @@
   },
   "x2": {
    "url": "https://en.wikipedia.org/wiki/X2_(film)",
-   "revision": "2026-11-22T06:14:46Z",
+   "revision": "2026-12-15T19:46:34Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1541,7 +1541,7 @@
   },
   "x-men-last-stand": {
    "url": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
-   "revision": "2026-12-07T08:29:27Z",
+   "revision": "2026-12-15T19:45:50Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1564,7 +1564,7 @@
   },
   "x-men-origins-wolverine": {
    "url": "https://en.wikipedia.org/wiki/X-Men_Origins%3A_Wolverine",
-   "revision": "2026-12-06T09:24:41Z",
+   "revision": "2026-12-15T23:42:01Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1610,7 +1610,7 @@
   },
   "the-wolverine": {
    "url": "https://en.wikipedia.org/wiki/The_Wolverine_(film)",
-   "revision": "2026-11-28T10:40:59Z",
+   "revision": "2026-12-12T08:15:26Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1633,7 +1633,7 @@
   },
   "days-of-future-past": {
    "url": "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
-   "revision": "2026-12-02T20:53:58Z",
+   "revision": "2026-12-13T22:39:52Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1656,7 +1656,7 @@
   },
   "x-men-apocalypse": {
    "url": "https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse",
-   "revision": "2026-11-23T23:48:16Z",
+   "revision": "2026-12-11T11:22:50Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1679,7 +1679,7 @@
   },
   "dark-phoenix": {
    "url": "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)",
-   "revision": "2026-12-06T08:13:44Z",
+   "revision": "2026-12-16T22:18:53Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1702,7 +1702,7 @@
   },
   "deadpool": {
    "url": "https://en.wikipedia.org/wiki/Deadpool_(film)",
-   "revision": "2026-12-03T18:32:36Z",
+   "revision": "2026-12-11T02:05:37Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1725,7 +1725,7 @@
   },
   "deadpool-2": {
    "url": "https://en.wikipedia.org/wiki/Deadpool_2",
-   "revision": "2026-12-06T11:27:14Z",
+   "revision": "2026-12-11T02:03:26Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1748,7 +1748,7 @@
   },
   "logan": {
    "url": "https://en.wikipedia.org/wiki/Logan_(film)",
-   "revision": "2026-12-02T07:03:44Z",
+   "revision": "2026-12-16T03:14:34Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1771,7 +1771,7 @@
   },
   "new-mutants": {
    "url": "https://en.wikipedia.org/wiki/The_New_Mutants_(film)",
-   "revision": "2026-12-02T03:35:38Z",
+   "revision": "2026-12-14T13:41:23Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1794,7 +1794,7 @@
   },
   "spider-man-2002": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
-   "revision": "2026-12-07T07:19:03Z",
+   "revision": "2026-12-17T10:15:02Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1817,7 +1817,7 @@
   },
   "spider-man-2": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man_2",
-   "revision": "2026-12-03T17:24:37Z",
+   "revision": "2026-12-17T05:20:45Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1840,7 +1840,7 @@
   },
   "spider-man-3": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man_3",
-   "revision": "2026-12-06T09:10:34Z",
+   "revision": "2026-12-17T05:20:56Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1863,7 +1863,7 @@
   },
   "amazing-spider-man": {
    "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)",
-   "revision": "2026-11-28T10:32:45Z",
+   "revision": "2026-12-16T14:36:29Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1909,7 +1909,7 @@
   },
   "venom": {
    "url": "https://en.wikipedia.org/wiki/Venom_(2018_film)",
-   "revision": "2026-12-06T09:20:51Z",
+   "revision": "2026-12-10T17:05:33Z",
    "checks": {
     "release": {
      "status": "match",
@@ -1955,7 +1955,7 @@
   },
   "venom-the-last-dance": {
    "url": "https://en.wikipedia.org/wiki/Venom%3A_The_Last_Dance",
-   "revision": "2026-12-05T19:08:53Z",
+   "revision": "2026-12-10T02:02:41Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2001,7 +2001,7 @@
   },
   "madame-web": {
    "url": "https://en.wikipedia.org/wiki/Madame_Web_(film)",
-   "revision": "2026-11-23T21:33:05Z",
+   "revision": "2026-12-14T06:25:01Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2047,7 +2047,7 @@
   },
   "into-the-spider-verse": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse",
-   "revision": "2026-11-30T18:25:06Z",
+   "revision": "2026-12-14T05:53:52Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2058,7 +2058,7 @@
   },
   "across-the-spider-verse": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Across_the_Spider-Verse",
-   "revision": "2026-12-06T07:57:35Z",
+   "revision": "2026-12-14T18:26:42Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2069,7 +2069,7 @@
   },
   "blade": {
    "url": "https://en.wikipedia.org/wiki/Blade_(1998_film)",
-   "revision": "2026-12-05T16:13:54Z",
+   "revision": "2026-12-11T01:13:43Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2092,7 +2092,7 @@
   },
   "blade-ii": {
    "url": "https://en.wikipedia.org/wiki/Blade_II",
-   "revision": "2026-11-19T20:20:59Z",
+   "revision": "2026-12-11T01:16:19Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2138,7 +2138,7 @@
   },
   "daredevil-2003": {
    "url": "https://en.wikipedia.org/wiki/Daredevil_(film)",
-   "revision": "2026-11-28T03:43:24Z",
+   "revision": "2026-12-09T19:20:05Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2161,7 +2161,7 @@
   },
   "elektra": {
    "url": "https://en.wikipedia.org/wiki/Elektra_(2005_film)",
-   "revision": "2026-11-26T09:47:35Z",
+   "revision": "2026-12-16T16:45:39Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2230,7 +2230,7 @@
   },
   "ghost-rider-spirit-of-vengeance": {
    "url": "https://en.wikipedia.org/wiki/Ghost_Rider%3A_Spirit_of_Vengeance",
-   "revision": "2026-11-21T21:19:38Z",
+   "revision": "2026-12-09T17:05:17Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2300,7 +2300,7 @@
   },
   "fantastic-four-2005": {
    "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)",
-   "revision": "2026-12-07T12:03:45Z",
+   "revision": "2026-12-08T19:42:01Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2346,7 +2346,7 @@
   },
   "fantastic-four-2015": {
    "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)",
-   "revision": "2026-12-04T10:01:16Z",
+   "revision": "2026-12-11T22:32:51Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2369,7 +2369,7 @@
   },
   "spider-noir": {
    "url": "https://en.wikipedia.org/wiki/Spider-Noir",
-   "revision": "2026-12-07T18:59:00Z",
+   "revision": "2026-12-17T07:35:29Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2385,7 +2385,7 @@
   },
   "legion": {
    "url": "https://en.wikipedia.org/wiki/Legion_(TV_series)",
-   "revision": "2026-11-26T00:57:26Z",
+   "revision": "2026-12-07T23:28:26Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2417,7 +2417,7 @@
   },
   "avengers-doomsday": {
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-   "revision": "2026-12-07T15:06:19Z",
+   "revision": "2026-12-17T11:42:16Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2441,7 +2441,7 @@
   },
   "daredevil-born-again-s3": {
    "url": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again_season_3",
-   "revision": "2026-12-07T18:59:46Z",
+   "revision": "2026-12-15T22:21:40Z",
    "checks": {
     "release": {
      "status": "missing",
@@ -2452,7 +2452,7 @@
   },
   "yfnsm-season-2": {
    "url": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_2",
-   "revision": "2026-12-05T14:47:05Z",
+   "revision": "2026-12-16T14:16:57Z",
    "checks": {
     "release": {
      "status": "missing",
@@ -2468,12 +2468,12 @@
   },
   "x-men-mcu": {
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "revision": "2026-12-06T19:26:23Z",
+   "revision": "2026-12-16T01:11:28Z",
    "checks": {}
   },
   "ghost-rider-2028": {
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "revision": "2026-12-06T19:26:23Z",
+   "revision": "2026-12-16T01:11:28Z",
    "checks": {}
   },
   "black-panther-3": {
@@ -2483,7 +2483,7 @@
   },
   "armor-wars": {
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "revision": "2026-12-06T19:26:23Z",
+   "revision": "2026-12-16T01:11:28Z",
    "checks": {}
   },
   "shang-chi-2": {
@@ -2493,7 +2493,7 @@
   },
   "beyond-the-spider-verse": {
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Beyond_the_Spider-Verse",
-   "revision": "2026-12-07T18:34:38Z",
+   "revision": "2026-12-14T23:08:09Z",
    "checks": {
     "release": {
      "status": "match",
@@ -2514,12 +2514,12 @@
   },
   "zodiac": {
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios)",
-   "revision": "2026-11-05T15:31:11Z",
+   "revision": "2026-12-11T19:49:31Z",
    "checks": {}
   },
   "nova": {
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "revision": "2026-12-06T19:26:23Z",
+   "revision": "2026-12-16T01:11:28Z",
    "checks": {}
   },
   "blade-mcu": {
